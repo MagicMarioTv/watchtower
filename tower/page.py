@@ -4,12 +4,11 @@ from datetime import datetime
 from html import escape as e
 from pathlib import Path
 
-from tower import board, records, status
+from tower import board, compare, records, scene, status
 
 HERE = Path(__file__).resolve().parent
 RESULTS = records.ROOT / "trial" / "results"
 WAY = {"real": "Real AI", "code": "Code only", "rehearsal": "Rehearsal"}
-GLYPH = {"slipping": "&#8595;", "watch": "?", "steady": "&#10003;", "better": "&#8593;", "first": "1", "few": "&#8230;", "none": ""}
 LOW = 40                      # the left end of the scale, in percent
 RULES = ["watchtower", "a mark of its own", "same mark for all", "five points down"]
 NAMES = {"watchtower": "The watchtower", "a mark of its own": "The smartest pass mark", "same mark for all": "The same 90% mark for all", "five points down": "Five points down"}
@@ -26,8 +25,10 @@ def at(share):
     return max(0.0, (share * 100 - LOW) / (100 - LOW) * 100)
 
 
-def lamp(light, big=False):
-    return f'<i class="lamp {light}{" big" if big else ""}" aria-hidden="true">{GLYPH[light]}</i>'
+def names(rows):
+    """'A', 'A and B', 'A, B and C'"""
+    some = [r["name"] for r in rows]
+    return " and ".join([", ".join(some[:-1]), some[-1]] if len(some) > 1 else some)
 
 
 # ------------------------------------------------------------------ the top
@@ -48,7 +49,53 @@ def under(rows):
 
 
 def lamps(rows):
-    return "".join(f'<a href="#{r["id"]}">{lamp(r["light"], True)}<b>{e(r["name"])}</b><span>{status.LIGHTS[r["light"]]}</span></a>' for r in rows)
+    return "".join(f'<a href="#{r["id"]}" style="--n:{n}">{scene.niche(r["light"])}<b>{e(r["name"])}</b><span>{status.LIGHTS[r["light"]]}</span></a>' for n, r in enumerate(rows))
+
+
+def beacon(rows):
+    """The fire on the tower says what the headline says and never more: it follows the worst lamp on the board."""
+    worst = min((r["light"] for r in rows), key=board.ORDER.index)
+    if worst == "slipping":
+        return "slipping", "The beacon burns red because an agent is slipping."
+    if worst == "watch":
+        return "watch", "The beacon burns yellow until that test has been run again."
+    return "calm", "The beacon burns gold while no agent is slipping. It turns red when one does."
+
+
+# ------------------------------------------------------------------ the tools above the board
+def chips(rows):
+    """One button per lamp that is on the board right now, with how many agents have it."""
+    some = [(k, sum(r["light"] == k for r in rows)) for k in board.ORDER]
+    return (f'<button type="button" data-light="" aria-pressed="true">All <b>{len(rows)}</b></button>' +
+            "".join(f'<button type="button" data-light="{k}" aria-pressed="false">{scene.lantern(k)}{status.LIGHTS[k]} <b>{n}</b></button>' for k, n in some if n))
+
+
+def report(rows):
+    """The board as plain text, for a message or a note."""
+    out = [f"{headline(rows)}. The watchtower's board, drawn on {today()}.", ""]
+    for r in rows:
+        out.append(f"{r['name']}: {status.LIGHTS[r['light']]}")
+        out += [f"  {WAY[t['way']]}{', small sample' if t['small'] else ''}: {t['right']} of {t['total']}, likely {span(t)} ({t['about']}, {t['day']})" for t in r["real"] + r["rehearsed"]]
+        out += [f"  {r['no_data']}"] if r["no_data"] else []
+    return "\n".join(out)
+
+
+def waiting(rows):
+    """What each lamp that can't say much yet is waiting for."""
+    of = lambda light: [r for r in rows if r["light"] == light]
+    out = []
+    if of("slipping"):
+        out.append(("slipping", names(of("slipping")), "Find out what changed since the last good run. The reason is in its row."))
+    if of("watch"):
+        out.append(("watch", names(of("watch")), "Run the same test once more."))
+    if of("first"):
+        out.append(("first", names(of("first")), "Run the same test a second time. Then there's something to compare with."))
+    for r in of("few"):
+        left = max((t["not_asked"] for t in r["real"]), default=0)
+        out.append(("few", r["name"], f"Ask at least {compare.FEW} cases." + (f" {left} cases of its test haven't been asked yet." if left else "")))
+    if of("none"):
+        out.append(("none", names(of("none")), "They need results from a test with known right answers." if len(of("none")) > 1 else "It needs results from a test with known right answers."))
+    return "".join(f"<li>{scene.lantern(light)}<div><b>{e(who)}.</b> {e(what)}</div></li>" for light, who, what in out)
 
 
 # ------------------------------------------------------------------ the board
@@ -60,18 +107,27 @@ def trend(track):
     x = [6 + n * 108 / (len(some) - 1) for n in range(len(some))]
     y = [31 - at(h["right"] / h["total"]) * 0.27 for h in some]
     line = " ".join(f"{a:.1f},{b:.1f}" for a, b in zip(x, y))
-    dots = "".join(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="{3.5 if n == len(some) - 1 else 2.2}" fill="#5b8fbd"/>' for n, (a, b) in enumerate(zip(x, y)))
+    dots = "".join(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="{3.5 if n == len(some) - 1 else 2.2}"/>' for n, (a, b) in enumerate(zip(x, y)))
     words = ", ".join(f"{h['day']}: {h['right']} of {h['total']}" for h in some)
-    return f'<svg class="trend" viewBox="0 0 120 36" width="120" height="36" role="img" aria-label="Every run, oldest first. {e(words)}"><title>{e(words)}</title><polyline points="{line}" fill="none" stroke="#5b8fbd"/>{dots}</svg><span class="soft">{len(track["history"])} runs since {some[0]["day"] if len(track["history"]) <= 12 else track["history"][0]["day"]}</span>'
+    return f'<svg class="trend" viewBox="0 0 120 36" width="120" height="36" role="img" aria-label="Every run, oldest first. {e(words)}"><title>{e(words)}</title><polyline pathLength="1" points="{line}"/>{dots}</svg><span class="soft">{len(track["history"])} runs since {some[0]["day"] if len(track["history"]) <= 12 else track["history"][0]["day"]}</span>'
+
+
+def span(t):
+    return f"{t['low'] * 100:.0f} to {t['high'] * 100:.0f}%"
 
 
 def track_row(t):
-    share = t["right"] / t["total"]
-    span = f"{t['low'] * 100:.0f} to {t['high'] * 100:.0f}%"
+    share, likely = t["right"] / t["total"], span(t)
     marks = [WAY[t["way"]]] + (["small sample"] if t["small"] else [])
-    return (f'<div class="track {t["way"]}{" small" if t["small"] else ""}"><div class="what"><b>{" &middot; ".join(marks)}</b><span class="soft">{e(t["about"])}, {t["day"].replace(" ", "&nbsp;")}</span></div>'
-            f'<div class="scale" role="img" aria-label="{t["right"]} of {t["total"]} right. Likely between {span}" title="{t["right"]} of {t["total"]} right. Likely between {span}"><u style="left:{at(t["low"]):.1f}%;right:{100 - at(t["high"]):.1f}%"></u><s style="left:{at(share):.1f}%"></s></div>'
-            f'<div class="score"><b>{t["right"]} of {t["total"]}</b><span class="soft">likely {span}</span></div><div class="line">{trend(t)}</div></div>')
+    return (f'<div class="track {t["way"]}{" small" if t["small"] else ""}"><div class="what"><b>{" &middot; ".join(marks)}</b><span class="soft">{e(t["about"])}, <time datetime="{t["when"][:10]}">{t["day"].replace(" ", "&nbsp;")}</time></span></div>'
+            f'<div class="scale" role="img" aria-label="{t["right"]} of {t["total"]} right. Likely between {likely}" title="{t["right"]} of {t["total"]} right. Likely between {likely}"><u style="left:{at(t["low"]):.1f}%;right:{100 - at(t["high"]):.1f}%"></u><s style="left:{at(share):.1f}%"></s></div>'
+            f'<div class="score"><b>{t["right"]} of {t["total"]}</b><span class="soft">likely {likely}</span></div><div class="line">{trend(t)}</div></div>')
+
+
+def runs(t):
+    """Every run of one test, newest first, with the version it was and what the lamp said that day."""
+    lines = "".join(f'<tr><td class="name"><time datetime="{h["when"][:10]}">{h["day"]}</time></td><td class="name">{e(h["version"])}</td><td>{h["right"]} of {h["total"]}</td><td class="name">{status.LIGHTS[h["seen"]]}</td></tr>' for h in reversed(t["history"]))
+    return f'<div class="runs"><table><caption>{"Every run, newest first" if len(t["history"]) > 1 else "The only run so far"}</caption><thead><tr><th scope="col">Day</th><th scope="col">Version</th><th scope="col">Right</th><th scope="col">Lamp</th></tr></thead><tbody>{lines}</tbody></table></div>'
 
 
 def inside(row):
@@ -88,19 +144,21 @@ def inside(row):
             facts.append(f"If everything got worse at once, the next run would notice a fall of about {t['notice']} points in 8 of 10 tries. A smaller fall can slip by.")
         if t["not_asked"]:
             facts.append(f"{t['not_asked']} more case{'s' * (t['not_asked'] != 1)} of this test {'were' if t['not_asked'] != 1 else 'was'} not asked. They count as nothing.")
-        if len(t["history"]) > 1:
-            facts.append("Runs: " + ", ".join(f"{h['day']} {h['right']}/{h['total']}" for h in t["history"]) + ".")
-        out.append(f'<div class="deep"><h4>{WAY[t["way"]]}: {e(t["about"])}</h4>' + (f'<ul class="kinds">{lines}</ul>' if lines else "") +
-                   (f'<p class="soft">All right: {e(", ".join(k["name"] + " (" + str(k["total"]) + ")" for k in fine))}.</p>' if fine else "") + "".join(f"<p>{e(f)}</p>" for f in facts) + "</div>")
+        out.append(f'<div class="deep {t["way"]}"><h4>{WAY[t["way"]]}: {e(t["about"])}</h4>' + (f'<ul class="kinds">{lines}</ul>' if lines else "") +
+                   (f'<p class="soft">All right: {e(", ".join(k["name"] + " (" + str(k["total"]) + ")" for k in fine))}.</p>' if fine else "") + "".join(f"<p>{e(f)}</p>" for f in facts) + runs(t) + "</div>")
     return "".join(out)
 
 
 def agent_row(row):
-    head = f'<div class="who">{lamp(row["light"])}<div><h3>{e(row["name"])}</h3><p>{e(row["does"])}</p><p class="state">{status.LIGHTS[row["light"]]}</p></div></div>'
+    head = f'<div class="who">{scene.lantern(row["light"])}<div><h3>{e(row["name"])}</h3><p>{e(row["does"])}</p><p class="state">{status.LIGHTS[row["light"]]}</p></div></div>'
+    # what the tools above the board sort and search by. The lowest likely rate is judged like in board.weakest
+    lows = [t["low"] for t in row["real"] if not t["small"]] or [t["low"] + 1 for t in row["real"]] or [9]
+    seen = max((t["when"] for t in row["real"] + row["rehearsed"]), default="")
+    keys = f'id="{row["id"]}" tabindex="-1" data-light="{row["light"]}" data-rank="{board.ORDER.index(row["light"])}" data-low="{min(lows):.4f}" data-when="{seen}"'
     if row["no_data"]:
-        return f'<article id="{row["id"]}" class="dark">{head}<div class="tracks"><p>{e(row["no_data"])}</p></div></article>'
+        return f'<article {keys} class="dark">{head}<div class="tracks"><p>{e(row["no_data"])}</p></div></article>'
     known = f'<p class="known">{e(row["known"])}</p>' if row["known"] else ""
-    return (f'<article id="{row["id"]}">{head}<div class="tracks">{"".join(track_row(t) for t in row["real"] + row["rehearsed"])}{known}'
+    return (f'<article {keys}{"" if row["real"] else " class=only"}>{head}<div class="tracks">{"".join(track_row(t) for t in row["real"] + row["rehearsed"])}{known}'
             f'<details><summary>Where it goes wrong, and every run</summary><div class="deeper">{inside(row)}</div></details></div></article>')
 
 
@@ -174,17 +232,23 @@ def dice():
     return calm, rows, table
 
 
+def today():
+    now = datetime.now()
+    return f"{now:%B} {now.day}, {now.year}"
+
+
 def write(path):
     rows, copies = board.rows(), planted()
     slips, hurt, trace, calm_copies = counts(copies)
     calm, falls, table = dice()
     got = sum(r["light"] == "slipping" for r in hurt)
-    fill = {"HEADLINE": headline(rows), "UNDER": under(rows), "DAY": f"{datetime.now():%B} {datetime.now().day}, {datetime.now().year}", "LAMPS": lamps(rows), "ROWS": "".join(map(agent_row, rows)), "WEAKEST": weakest(rows),
+    fill = {"HEADLINE": headline(rows), "UNDER": under(rows), "DAY": today(), "DRAWN": f"{datetime.now():%Y-%m-%d}", "BEACON": beacon(rows)[0], "BURNS": beacon(rows)[1], "CHIPS": chips(rows), "WAITING": waiting(rows),
+            "REPORT": json.dumps(report(rows), ensure_ascii=False).replace("<", "\\u003c"), "SKY": scene.sky(), "BEHIND": scene.tower()[0], "FRONT": scene.tower()[1], "SYMBOLS": scene.symbols(), "WALL": scene.wall(), "TOP": scene.battlement(), "LAMPS": lamps(rows), "ROWS": "".join(map(agent_row, rows)), "WEAKEST": weakest(rows),
             "MATRIX": matrix(copies), "COPIES": json.dumps(each(copies), ensure_ascii=False).replace("<", "\\u003c"), "ALL": str(len(copies)), "SLIPS": str(len(slips)), "HURT": str(len(hurt)), "GOT": str(got),
             "TRACE": str(len(trace)), "CALM_COPIES": str(len(calm_copies)), "OWN": str(sum(r["a mark of its own"] for r in hurt)), "CALM": calm, "FALLS": falls,
             "FALSE": f"{share(table['unchanged']['watchtower']):.1f}", "AGAIN": f"{share(table['unchanged']['watchtower'], True):.0f}",
             "TWICE": f"{share(table['10 points, all over']['with one repeat and a bar of two runs']):.0f}", "ONCE": f"{share(table['10 points, all over']['watchtower']):.0f}",
-            "KEY": "".join(f"<li>{lamp(k)}<div><b>{status.LIGHTS[k]}.</b> {e(board.MEANS[k])}</div></li>" for k in board.ORDER),
+            "KEY": "".join(f"<li>{scene.lantern(k)}<div><b>{status.LIGHTS[k]}.</b> {e(board.MEANS[k])}</div></li>" for k in board.ORDER),
             "LIST": "".join(f'<li><b>{e(c["agent"])}{"" if c["slip"] else ", harmless change"}.</b> {e(c["what"])} {c["before"][0]} right before, {c["after"][0]} of {c["after"][1]} after. {c["says"]}.</li>' for c in each(copies))}
     html = (HERE / "page.html").read_text(encoding="utf-8")
     for name, value in fill.items():

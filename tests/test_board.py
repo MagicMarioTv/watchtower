@@ -1,4 +1,5 @@
 """The records, the board and the page: nothing gets mixed up, dropped or guessed."""
+import html
 import json
 import re
 import tempfile
@@ -85,7 +86,34 @@ class Page(unittest.TestCase):
 
     def test_no_dashes_and_nothing_personal(self):
         self.assertIsNone(re.search("[\u2013\u2014]", self.html))
-        self.assertIsNone(re.search(r"@|gmail|c:\\|/home/|/mnt/", re.sub(r"@media|@import|wdth,wght@", "", self.html), re.I))
+        self.assertIsNone(re.search(r"@|gmail|c:\\|/home/|/mnt/", re.sub(r"@media|@import|@keyframes|wght@", "", self.html), re.I))
+
+    def test_the_beacon_says_what_the_headline_says_and_never_more(self):
+        lamps = lambda *lights: [{"name": f"Agent {n}", "light": light} for n, light in enumerate(lights)]
+        self.assertEqual(page.beacon(lamps("steady", "slipping", "watch"))[0], "slipping")
+        self.assertEqual(page.beacon(lamps("steady", "watch", "none"))[0], "watch")
+        self.assertEqual(page.beacon(lamps("better", "first", "few", "none"))[0], "calm")
+        rows = board.rows()
+        self.assertEqual("slipping" in {r["light"] for r in rows}, '<header class="slipping">' in self.html)
+
+    def test_every_run_is_in_its_table_with_its_version(self):
+        for r in board.rows():
+            for t in r["real"] + r["rehearsed"]:
+                for h in t["history"]:
+                    self.assertIn(f'<td class="name">{html.escape(h["version"])}</td><td>{h["right"]} of {h["total"]}</td>', self.html)
+
+    def test_without_scripts_no_agent_is_hidden(self):
+        found = re.findall(r"<article [^>]*>", self.html)
+        self.assertEqual(len(found), len(records.agents()))
+        self.assertFalse([a for a in found if "hidden" in a])
+
+    def test_the_text_report_has_every_agent_and_keeps_rehearsals_apart(self):
+        rows = board.rows()
+        text = page.report(rows)
+        for r in rows:
+            self.assertIn(f"{r['name']}: ", text)
+            for t in r["rehearsed"]:
+                self.assertIn(f"Rehearsal: {t['right']} of {t['total']}", text)
 
     def test_every_score_on_the_page_is_the_score_on_file(self):
         for r in board.rows():

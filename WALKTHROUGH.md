@@ -113,7 +113,11 @@ Try `demo T06` too. That one is a harmless tidy up, and the lamp should stay gre
 uv run watchtower.py page --open
 ```
 
-It opens the board in your browser. Click "Where it goes wrong, and every run" under the media request agent.
+It opens the board in your browser: a tower at night, with one lantern per agent on the wall below it. The fire follows the worst lamp on the board. It burns gold while no agent is slipping, yellow when a test should be run again, and red when an agent is slipping.
+
+Above the rows you can show only one kind of lamp, search, change the order, hide the rehearsals and copy the whole board as text. "Stop the motion" holds the fire and everything else still.
+
+Click "Where it goes wrong, and every run" under the media request agent.
 
 **Guess:** which kind of request does it get wrong most often?
 

@@ -55,7 +55,7 @@ def one_track(agent, key, steps):
     here = {"test": key[1], "about": agent["tests"].get(key[1], key[1]), "way": key[2], "light": lamp(steps, code_only), "right": right, "total": total, "low": low, "high": high,
             "when": run["when"], "day": day(run["when"]), "version": run["version"], "model": run.get("model", ""), "kinds": kinds, "tricks": run.get("tricks"), "unread": run.get("unread") or 0,
             "not_asked": run.get("not_asked") or 0, "source": run["source"], "note": run.get("note", ""), "small": total < compare.FEW,
-            "history": [{"day": day(s["run"]["when"]), "when": s["run"]["when"], "right": records.score(s["run"])[0], "total": records.score(s["run"])[1], "light": s["light"], "version": s["run"]["version"]} for s in steps]}
+            "history": [{"day": day(s["run"]["when"]), "when": s["run"]["when"], "right": records.score(s["run"])[0], "total": records.score(s["run"])[1], "light": s["light"], "seen": lamp(steps[:n + 1], code_only), "version": s["run"]["version"]} for n, s in enumerate(steps)]}
     here["why"] = why(agent, now, len(steps))
     here["notice"] = notice(key)
     return here
