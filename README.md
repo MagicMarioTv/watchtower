@@ -41,7 +41,7 @@ Nothing here asks an AI, goes online or costs anything, except the real test at 
 | Video checker | 37 of 44 | 71 and 92% | No slip seen. It's all code |
 | Ops agent, getting found agent, six private helpers | none | | No data |
 
-**The weakest right now is the video checker.** It got 37 of 44 made clips fully right, and 18 of 23 real videos. On 3 of 12 untouched real videos it raised a freeze alarm that was false. Of the agents that think with AI, the support agent has the lowest floor, mostly because its test is small. The tests differ in how hard they are, so this says where to look first, and not which agent is best.
+**The weakest right now is the video checker.** It got 37 of 44 made clips fully right, and 18 of 23 real videos. 5 of the 12 untouched real videos came out wrong. On 3 of them it raised a freeze alarm that was false. Of the agents that think with AI, the support agent has the lowest floor, mostly because its test is small. The tests differ in how hard they are, so this says where to look first, and not which agent is best.
 
 A real run, a rehearsal and a small sample never share a mark on the board, and they are never compared with each other.
 
