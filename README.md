@@ -194,6 +194,6 @@ The first line asks three questions, to see that it works. The second asks 1,524
 - **Mario** asked for it on December 25, 2026, and the agents on the board come from his projects. So far, that is his part.
 - **Claude** wrote the watchtower, the changed copies, the proof and this page, that same morning.
 - **Mario** gave the go for the test with a real AI, and Claude ran it on his PC the same day.
-- **Still Mario's:** whether the GitHub repo goes public, and whether this goes on his site.
+- **Still Mario's:** whether this goes on his site.
 
 Built with Python and its standard library. There is no database and no other company's service, with one exception: the page gets its two typefaces from Google Fonts when it opens. Without them it uses the ones on your computer.
