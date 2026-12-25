@@ -4,7 +4,11 @@ An AI agent doesn't crash when it gets worse. It keeps answering, only a bit mor
 
 The watchtower puts every agent on one board. Each one has a lamp, a score, the date of that score and a trend. The lamp turns red when an agent does worse than its own earlier runs and bad luck doesn't explain it.
 
-**Where it stands on December 25, 2026.** It works. No agent is slipping. Four of the seven agents with a score could be compared with an earlier run of their own. The other three have one full run or only a sample, so there's nothing to compare yet. In its own test it flagged 26 of 27 planted slips, with stand-ins playing the AI. With a real, wavering AI it flagged all 4 broken copies and left the unchanged one alone.
+**Where it stands on December 25, 2026.** It works. No agent is slipping. Four of the eight agents with a score could be compared with an earlier run of their own. The other four have one full run or only a sample, so there's nothing to compare yet. In its own test it flagged 26 of 27 planted slips, with stand-ins playing the AI. With a real, wavering AI it flagged all 4 broken copies and left the unchanged one alone.
+
+![The board: a dark tower with a burning beacon, and a wall with one lantern for each agent](pictures/board.jpg)
+
+The beacon is gold while no agent slips and turns red when one does. The page itself is `board.html`.
 
 ---
 
@@ -39,9 +43,10 @@ Nothing here asks an AI, goes online or costs anything, except the real test at 
 | Support agent | 44 of 48 | 80 and 97% | No slip seen. It was 47, and luck explains that |
 | On-call agent | 9 of 10 | 60 and 98% | Too few cases. Its rehearsal got 147 of 149 |
 | Video checker | 37 of 44 | 71 and 92% | No slip seen. It's all code |
-| Ops agent, getting found agent, six private helpers | none | | No data |
+| Ops agent | 18 of 20 | 70 and 97% | Too few cases. A second test, 18 other days, got 17 |
+| Getting found agent, six private helpers | none | | No data |
 
-**The weakest right now is the video checker.** It got 37 of 44 made clips fully right, and 18 of 23 real videos. 5 of the 12 untouched real videos came out wrong. On 3 of them it raised a freeze alarm that was false. Of the agents that think with AI, the support agent has the lowest floor, mostly because its test is small. The tests differ in how hard they are, so this says where to look first, and not which agent is best.
+**The weakest right now is the video checker.** It got 37 of 44 made clips fully right, and 18 of 23 real videos. 5 of the 12 untouched real videos came out wrong. On 3 of them it raised a freeze alarm that was false. Of the agents that think with AI and have taken a full test, the support agent has the lowest floor, mostly because its test is small. The tests differ in how hard they are, so this says where to look first, and not which agent is best.
 
 A real run, a rehearsal and a small sample never share a mark on the board, and they are never compared with each other.
 
@@ -189,6 +194,6 @@ The first line asks three questions, to see that it works. The second asks 1,524
 - **Mario** asked for it on December 25, 2026, and the agents on the board come from his projects. So far, that is his part.
 - **Claude** wrote the watchtower, the changed copies, the proof and this page, that same morning.
 - **Mario** gave the go for the test with a real AI, and Claude ran it on his PC the same day.
-- **Still Mario's:** whether the GitHub repo goes public, and whether this goes on his site.
+- **Still Mario's:** whether this goes on his site.
 
 Built with Python and its standard library. There is no database and no other company's service, with one exception: the page gets its two typefaces from Google Fonts when it opens. Without them it uses the ones on your computer.

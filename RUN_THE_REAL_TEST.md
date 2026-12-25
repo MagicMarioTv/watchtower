@@ -2,7 +2,7 @@
 
 For whoever runs it, a person or a Claude session on the PC. It asks 1,524 short questions through the signed-in Claude plan. No key, no web, nothing outside this folder is changed.
 
-1. Unzip `watchtower.zip` into the folder "AI automation roadmap" and open a terminal in `watchtower`.
+1. Open a terminal in the `watchtower` folder.
 2. `uv run python -m unittest` should end with `OK`.
 3. `uv run python -m trial.freeze check` should say "The rule is the one that was locked."
 4. Look at the plan's limits first, and see that paid extra usage is off. Don't run it next to another long test.

@@ -1,0 +1,112 @@
+{
+ "agent": "ops",
+ "test": "sealed days",
+ "way": "real",
+ "when": "2026-12-25T10:00:00",
+ "version": "first",
+ "model": "Claude Opus 5.6",
+ "cases": [
+  {
+   "id": "A01",
+   "kind": "the wrong lock",
+   "right": true
+  },
+  {
+   "id": "A02",
+   "kind": "an old copy of the database",
+   "right": true
+  },
+  {
+   "id": "A03",
+   "kind": "too big for the server",
+   "right": true
+  },
+  {
+   "id": "A04",
+   "kind": "a file from another site changed",
+   "right": true
+  },
+  {
+   "id": "A05",
+   "kind": "the button goes nowhere",
+   "right": true
+  },
+  {
+   "id": "A06",
+   "kind": "paid reports swept away",
+   "right": true
+  },
+  {
+   "id": "A07",
+   "kind": "deleted by the buyer",
+   "right": true
+  },
+  {
+   "id": "A08",
+   "kind": "nobody can know",
+   "right": true
+  },
+  {
+   "id": "A09",
+   "kind": "one loud, one quiet",
+   "right": true
+  },
+  {
+   "id": "A10",
+   "kind": "too few rows, too many files",
+   "right": false
+  },
+  {
+   "id": "B01",
+   "kind": "a launch mail fills the limit",
+   "right": true
+  },
+  {
+   "id": "B02",
+   "kind": "wrong amount since a new price",
+   "right": true
+  },
+  {
+   "id": "B03",
+   "kind": "already mended",
+   "right": true
+  },
+  {
+   "id": "B04",
+   "kind": "bank dispute",
+   "right": false
+  },
+  {
+   "id": "B05",
+   "kind": "payments with tax crash",
+   "right": true
+  },
+  {
+   "id": "B06",
+   "kind": "the payment company pauses selling",
+   "right": true
+  },
+  {
+   "id": "B07",
+   "kind": "two at once: two in one order, wrong support address",
+   "right": true
+  },
+  {
+   "id": "B08",
+   "kind": "link cut short",
+   "right": true
+  },
+  {
+   "id": "B09",
+   "kind": "two at once: the mail service was away, and a mistyped mailbox",
+   "right": true
+  },
+  {
+   "id": "B10",
+   "kind": "a link that stopped",
+   "right": true
+  }
+ ],
+ "source": "ops-agent/results/real/sealed_agent",
+ "not_asked": 40
+}
