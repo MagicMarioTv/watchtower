@@ -1,0 +1,7 @@
+{
+ "id": "V10",
+ "slip": true,
+ "what": "The picture is measured in 10 bit, where black is 64, but the limit for black is still the 8 bit number 24, so black is never seen.",
+ "how_it_happens": "The checker is made ready for 10 bit masters, and nobody thinks of the limit in the other file.",
+ "guess": "some"
+}

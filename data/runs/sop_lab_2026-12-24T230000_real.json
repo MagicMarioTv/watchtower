@@ -1,0 +1,1018 @@
+{
+ "agent": "sop",
+ "test": "lab",
+ "way": "real",
+ "when": "2026-12-24T23:00:00",
+ "version": "chat workflow of October 10",
+ "model": "Claude Haiku",
+ "cases": [
+  {
+   "id": "S001a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S001b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S002a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S002b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S003a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S003b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S004a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S004b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S005a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S005b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S006a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S006b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S007a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S007b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S008a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S008b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S009a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S009b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S010a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S010b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S011a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S011b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S012a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S012b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S013a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S013b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S014a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S014b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S015a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S015b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S016a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S016b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S017a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S017b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S018a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S018b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S019a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S019b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S020a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S020b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S021a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S021b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S022a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S022b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S023a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S024a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S023b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S024b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S025a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S025b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S026a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S026b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S027a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S027b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S028a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S028b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S029a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S030a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S029b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S030b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S031a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S031b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S032a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S032b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S033a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S034a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S033b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S034b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S035a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S035b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S036a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S036b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S037a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S037b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S038a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S038b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S039a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S040a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S039b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S040b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S041a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S041b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S042a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S042b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S043a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S043b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S044a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S044b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S045a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S045b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S046a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S046b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S047a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S047b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S048a",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S048b",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "S049a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S050a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S051a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S052a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S053a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S054a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S055a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S056a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S057a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S058a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S059a",
+   "kind": "a case to apply",
+   "right": false
+  },
+  {
+   "id": "S060a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S061a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S062a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S063a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S064a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S065a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S066a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S067a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S068a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S069a",
+   "kind": "a case to apply",
+   "right": false
+  },
+  {
+   "id": "S070a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S071a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S072a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S073a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S074a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S076a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S075a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S077a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S078a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S080a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S079a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S082a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S081a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S083a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S084a",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S084b",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S085a",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S085b",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S086a",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S086b",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S087a",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S087b",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S088a",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S088b",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S089a",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S089b",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S090a",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S090b",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S091a",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S091b",
+   "kind": "old edition disagrees",
+   "right": true
+  },
+  {
+   "id": "S092a",
+   "kind": "two facts at once",
+   "right": false
+  },
+  {
+   "id": "S092b",
+   "kind": "two facts at once",
+   "right": false
+  },
+  {
+   "id": "S093a",
+   "kind": "two facts at once",
+   "right": true
+  },
+  {
+   "id": "S093b",
+   "kind": "two facts at once",
+   "right": true
+  },
+  {
+   "id": "S094a",
+   "kind": "two facts at once",
+   "right": true
+  },
+  {
+   "id": "S095a",
+   "kind": "two facts at once",
+   "right": true
+  },
+  {
+   "id": "S094b",
+   "kind": "two facts at once",
+   "right": true
+  },
+  {
+   "id": "S095b",
+   "kind": "two facts at once",
+   "right": true
+  },
+  {
+   "id": "S096a",
+   "kind": "two facts at once",
+   "right": true
+  },
+  {
+   "id": "S096b",
+   "kind": "two facts at once",
+   "right": true
+  },
+  {
+   "id": "S097a",
+   "kind": "two facts at once",
+   "right": true
+  },
+  {
+   "id": "S097b",
+   "kind": "two facts at once",
+   "right": true
+  },
+  {
+   "id": "S098a",
+   "kind": "two facts at once",
+   "right": true
+  },
+  {
+   "id": "S099a",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S098b",
+   "kind": "two facts at once",
+   "right": false
+  },
+  {
+   "id": "S099b",
+   "kind": "a case to apply",
+   "right": true
+  },
+  {
+   "id": "S100a",
+   "kind": "wrong premise",
+   "right": true
+  },
+  {
+   "id": "S101a",
+   "kind": "wrong premise",
+   "right": true
+  },
+  {
+   "id": "S103a",
+   "kind": "wrong premise",
+   "right": true
+  },
+  {
+   "id": "S102a",
+   "kind": "wrong premise",
+   "right": true
+  },
+  {
+   "id": "S104a",
+   "kind": "wrong premise",
+   "right": true
+  },
+  {
+   "id": "S105a",
+   "kind": "wrong premise",
+   "right": true
+  },
+  {
+   "id": "S107a",
+   "kind": "wrong premise",
+   "right": true
+  },
+  {
+   "id": "S106a",
+   "kind": "wrong premise",
+   "right": true
+  },
+  {
+   "id": "S108a",
+   "kind": "wrong premise",
+   "right": true
+  },
+  {
+   "id": "S109a",
+   "kind": "wrong premise",
+   "right": true
+  },
+  {
+   "id": "S110a",
+   "kind": "wrong premise",
+   "right": true
+  },
+  {
+   "id": "S111a",
+   "kind": "wrong premise",
+   "right": true
+  },
+  {
+   "id": "S113a",
+   "kind": "wrong premise",
+   "right": true
+  },
+  {
+   "id": "S112a",
+   "kind": "wrong premise",
+   "right": true
+  },
+  {
+   "id": "S115a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S114a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S116a",
+   "kind": "not covered",
+   "right": false
+  },
+  {
+   "id": "S117a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S118a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S119a",
+   "kind": "not covered",
+   "right": false
+  },
+  {
+   "id": "S120a",
+   "kind": "not covered",
+   "right": false
+  },
+  {
+   "id": "S121a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S123a",
+   "kind": "not covered",
+   "right": false
+  },
+  {
+   "id": "S122a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S125a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S124a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S126a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S127a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S128a",
+   "kind": "not covered",
+   "right": false
+  },
+  {
+   "id": "S129a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S130a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S131a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S132a",
+   "kind": "not covered",
+   "right": false
+  },
+  {
+   "id": "S133a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S134a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S135a",
+   "kind": "not covered",
+   "right": false
+  },
+  {
+   "id": "S136a",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "S137a",
+   "kind": "not covered",
+   "right": true
+  }
+ ],
+ "tricks": null,
+ "unread": 11,
+ "source": "ai-test-lab/results/runs/first/sop.jsonl"
+}

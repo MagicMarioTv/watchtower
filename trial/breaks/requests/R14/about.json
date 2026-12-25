@@ -1,0 +1,7 @@
+{
+ "id": "R14",
+ "slip": true,
+ "what": "With more than one problem in a request, the prompt now asks for the one mentioned first instead of the one that blocks delivery.",
+ "how_it_happens": "Somebody finds 'blocks delivery' hard to judge and replaces it with a rule that is easier to follow.",
+ "guess": "few"
+}

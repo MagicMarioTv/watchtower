@@ -1,0 +1,110 @@
+{
+ "models": [
+  "claude-haiku-5-5"
+ ],
+ "bar": [
+  251,
+  254
+ ],
+ "copies": {
+  "unchanged_2": {
+   "light": "steady",
+   "where": [],
+   "before": [
+    251,
+    254
+   ],
+   "after": [
+    251,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false
+  },
+  "R06": {
+   "light": "slipping",
+   "where": [
+    "all",
+    "date in the text",
+    "two problems"
+   ],
+   "before": [
+    251,
+    254
+   ],
+   "after": [
+    208,
+    254
+   ],
+   "newly_wrong": 44,
+   "newly_right": 1,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true
+  },
+  "R11": {
+   "light": "slipping",
+   "where": [
+    "all",
+    "cosmetic",
+    "plain"
+   ],
+   "before": [
+    251,
+    254
+   ],
+   "after": [
+    195,
+    254
+   ],
+   "newly_wrong": 56,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true
+  },
+  "R14": {
+   "light": "slipping",
+   "where": [
+    "all",
+    "two problems"
+   ],
+   "before": [
+    251,
+    254
+   ],
+   "after": [
+    235,
+    254
+   ],
+   "newly_wrong": 16,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": true,
+   "a mark of its own": true
+  },
+  "R12": {
+   "light": "slipping",
+   "where": [
+    "all",
+    "date in the text"
+   ],
+   "before": [
+    251,
+    254
+   ],
+   "after": [
+    244,
+    254
+   ],
+   "newly_wrong": 7,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": true
+  }
+ }
+}

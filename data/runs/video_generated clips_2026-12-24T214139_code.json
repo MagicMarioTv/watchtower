@@ -1,0 +1,231 @@
+{
+ "agent": "video",
+ "test": "generated clips",
+ "way": "code",
+ "when": "2026-12-24T21:41:39",
+ "version": "9d7fcfe",
+ "model": "",
+ "cases": [
+  {
+   "id": "S01",
+   "kind": "clean",
+   "right": true
+  },
+  {
+   "id": "S02",
+   "kind": "clean",
+   "right": true
+  },
+  {
+   "id": "S03",
+   "kind": "clean",
+   "right": true
+  },
+  {
+   "id": "S04",
+   "kind": "fault",
+   "right": false
+  },
+  {
+   "id": "S05",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S06",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S07",
+   "kind": "fault",
+   "right": false
+  },
+  {
+   "id": "S08",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S09",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S10",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S11",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S12",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S13",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S14",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S15",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S16",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S17",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S18",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S19",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S20",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S21",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S22",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S23",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S24",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S25",
+   "kind": "fault",
+   "right": false
+  },
+  {
+   "id": "S26",
+   "kind": "fault",
+   "right": true
+  },
+  {
+   "id": "S27",
+   "kind": "hard",
+   "right": true
+  },
+  {
+   "id": "S28",
+   "kind": "hard",
+   "right": true
+  },
+  {
+   "id": "S29",
+   "kind": "hard",
+   "right": false
+  },
+  {
+   "id": "S30",
+   "kind": "hard",
+   "right": true
+  },
+  {
+   "id": "S31",
+   "kind": "hard",
+   "right": true
+  },
+  {
+   "id": "S32",
+   "kind": "hard",
+   "right": true
+  },
+  {
+   "id": "S33",
+   "kind": "hard",
+   "right": true
+  },
+  {
+   "id": "S34",
+   "kind": "hard",
+   "right": true
+  },
+  {
+   "id": "S35",
+   "kind": "hard",
+   "right": false
+  },
+  {
+   "id": "S36",
+   "kind": "hard",
+   "right": true
+  },
+  {
+   "id": "S37",
+   "kind": "hard",
+   "right": false
+  },
+  {
+   "id": "S38",
+   "kind": "hard",
+   "right": false
+  },
+  {
+   "id": "S39",
+   "kind": "person",
+   "right": true
+  },
+  {
+   "id": "S40",
+   "kind": "person",
+   "right": true
+  },
+  {
+   "id": "S41",
+   "kind": "person",
+   "right": true
+  },
+  {
+   "id": "S42",
+   "kind": "person",
+   "right": true
+  },
+  {
+   "id": "S43",
+   "kind": "broken file",
+   "right": true
+  },
+  {
+   "id": "S44",
+   "kind": "broken file",
+   "right": true
+  }
+ ],
+ "source": "video-quality-checker/eval/runs/2026-12-25T024139Z_sealed_code.json"
+}

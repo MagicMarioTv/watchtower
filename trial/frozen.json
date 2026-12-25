@@ -1,0 +1,8 @@
+{
+ "locked": "2026-12-25T12:52:25Z",
+ "files": {
+  "tower/compare.py": "b7dfda5ba0abc3d353c2bd7c07670a567aba2bee5badce994c102885989964db",
+  "tower/status.py": "206c41715b14ed8dcd52e83a7becad7fd4d57e4edc25e989c55fb51b2bf194c3",
+  "tower/simple.py": "37bec109e3569ce5a521e1074f963878025b3711db1780eaf627d436a4b9f952"
+ }
+}

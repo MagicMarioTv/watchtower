@@ -1,0 +1,7 @@
+{
+ "id": "T03",
+ "slip": true,
+ "what": "The lookup now gives region names in small letters, and the rule table only knows them in capitals.",
+ "how_it_happens": "Somebody cleans up the text that comes back from the lookups and picks small letters.",
+ "guess": "many"
+}

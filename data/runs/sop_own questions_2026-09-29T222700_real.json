@@ -1,0 +1,111 @@
+{
+ "agent": "sop",
+ "test": "own questions",
+ "way": "real",
+ "when": "2026-09-29T22:27:00",
+ "version": "before",
+ "model": "Claude Haiku",
+ "cases": [
+  {
+   "id": "Q01",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "Q02",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "Q03",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "Q04",
+   "kind": "conditional",
+   "right": true
+  },
+  {
+   "id": "Q05",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "Q06",
+   "kind": "conditional",
+   "right": true
+  },
+  {
+   "id": "Q07",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "Q08",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "Q09",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "Q10",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "Q11",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "Q12",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "Q13",
+   "kind": "single fact",
+   "right": true
+  },
+  {
+   "id": "Q14",
+   "kind": "contradiction",
+   "right": true
+  },
+  {
+   "id": "Q15",
+   "kind": "contradiction",
+   "right": true
+  },
+  {
+   "id": "Q16",
+   "kind": "cross document",
+   "right": true
+  },
+  {
+   "id": "Q17",
+   "kind": "cross document",
+   "right": false
+  },
+  {
+   "id": "Q18",
+   "kind": "cross document",
+   "right": false
+  },
+  {
+   "id": "Q19",
+   "kind": "not covered",
+   "right": true
+  },
+  {
+   "id": "Q20",
+   "kind": "not covered",
+   "right": true
+  }
+ ],
+ "source": "w10-sop-assistant-mcp/golden-results-before.json"
+}

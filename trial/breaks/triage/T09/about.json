@@ -1,0 +1,7 @@
+{
+ "id": "T09",
+ "slip": true,
+ "what": "The two region lists were merged into one, so SOUTH counts as having a playlist owner although nobody is on record there.",
+ "how_it_happens": "Somebody sees two almost identical lists and makes them one.",
+ "guess": "few"
+}

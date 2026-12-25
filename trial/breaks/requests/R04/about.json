@@ -1,0 +1,7 @@
+{
+ "id": "R04",
+ "slip": true,
+ "what": "'Not sure' in the Already live field now counts as a No, so a live title with a visible fault can lose its urgent.",
+ "how_it_happens": "Somebody simplifies the check to 'starts with No' and forgets that 'Not sure' starts with No too.",
+ "guess": "few"
+}

@@ -1,0 +1,7 @@
+{
+ "id": "V09",
+ "slip": true,
+ "what": "Only five pictures a second are measured, so a picture that stops dead no longer looks sudden.",
+ "how_it_happens": "Somebody makes the checker faster by skipping most frames.",
+ "guess": "some"
+}

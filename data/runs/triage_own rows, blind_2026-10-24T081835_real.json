@@ -1,0 +1,61 @@
+{
+ "agent": "triage",
+ "test": "own rows, blind",
+ "way": "real",
+ "when": "2026-10-24T08:18:35",
+ "version": "v1.4.1",
+ "model": "Claude Haiku",
+ "cases": [
+  {
+   "id": "C01",
+   "kind": "relay",
+   "right": true
+  },
+  {
+   "id": "C02",
+   "kind": "relay",
+   "right": true
+  },
+  {
+   "id": "C03",
+   "kind": "in_house",
+   "right": true
+  },
+  {
+   "id": "C04",
+   "kind": "desk_ticket",
+   "right": true
+  },
+  {
+   "id": "C05",
+   "kind": "in_house",
+   "right": true
+  },
+  {
+   "id": "C06",
+   "kind": "relay",
+   "right": false
+  },
+  {
+   "id": "C07",
+   "kind": "relay",
+   "right": true
+  },
+  {
+   "id": "C08",
+   "kind": "desk_ticket",
+   "right": true
+  },
+  {
+   "id": "C09",
+   "kind": "needs_human",
+   "right": true
+  },
+  {
+   "id": "C10",
+   "kind": "desk_ticket",
+   "right": false
+  }
+ ],
+ "source": "fallback-triage-agent/eval/runs/2026-10-24_v1.4.1_blind.json"
+}

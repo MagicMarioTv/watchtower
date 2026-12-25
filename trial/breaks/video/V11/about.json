@@ -1,0 +1,7 @@
+{
+ "id": "V11",
+ "slip": true,
+ "what": "The digits after the comma in a caption time are read as hundredths instead of thousandths, so 400 becomes 4 seconds.",
+ "how_it_happens": "Somebody adapts the caption reader to a supplier that writes hundredths and does not try it on the usual files.",
+ "guess": "many"
+}

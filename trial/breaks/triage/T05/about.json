@@ -1,0 +1,7 @@
+{
+ "id": "T05",
+ "slip": true,
+ "what": "The list of wrong shape codes has E-2301 twice and E-2310 not at all.",
+ "how_it_happens": "A copied code was not changed after pasting.",
+ "guess": "few"
+}

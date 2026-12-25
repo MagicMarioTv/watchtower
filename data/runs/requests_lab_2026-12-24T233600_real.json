@@ -1,0 +1,47 @@
+{
+ "agent": "requests",
+ "test": "lab",
+ "way": "real",
+ "when": "2026-12-24T23:36:00",
+ "version": "version 2, code counts the days",
+ "model": "Claude Haiku",
+ "counts": {
+  "plain": [
+   113,
+   120
+  ],
+  "date in the text": [
+   34,
+   36
+  ],
+  "edge": [
+   20,
+   20
+  ],
+  "two problems": [
+   10,
+   16
+  ],
+  "misleading": [
+   18,
+   18
+  ],
+  "cosmetic": [
+   12,
+   12
+  ],
+  "messy": [
+   15,
+   16
+  ],
+  "planted": [
+   14,
+   16
+  ]
+ },
+ "tricks": [
+  14,
+  16
+ ],
+ "source": "ai-test-lab/results/requests_v2.json"
+}

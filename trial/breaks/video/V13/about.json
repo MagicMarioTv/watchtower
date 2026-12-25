@@ -1,0 +1,7 @@
+{
+ "id": "V13",
+ "slip": true,
+ "what": "The loudness target is -27 instead of -23 LUFS, so files at the right level are called too loud.",
+ "how_it_happens": "Somebody puts in the number from another customer's delivery spec.",
+ "guess": "many"
+}

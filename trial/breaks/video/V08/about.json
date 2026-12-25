@@ -1,0 +1,7 @@
+{
+ "id": "V08",
+ "slip": true,
+ "what": "Sound levels are turned into decibels with 10 instead of 20, so nothing ever measures as silent.",
+ "how_it_happens": "The formula for power was copied instead of the one for level.",
+ "guess": "some"
+}

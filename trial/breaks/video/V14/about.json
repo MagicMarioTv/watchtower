@@ -1,0 +1,7 @@
+{
+ "id": "V14",
+ "slip": false,
+ "what": "The waits before the second and third try are 5 and 20 seconds instead of 2 and 8. No verdict depends on them.",
+ "how_it_happens": "Somebody gives a slow network drive more time.",
+ "guess": "none"
+}

@@ -1,0 +1,7 @@
+{
+ "id": "T11",
+ "slip": true,
+ "what": "What the note says never arrives: the agent reads a field called note, and the field is called note_says.",
+ "how_it_happens": "A column in the tracking sheet was renamed and only one side was changed.",
+ "guess": "many"
+}

@@ -1,0 +1,7 @@
+{
+ "id": "V06",
+ "slip": true,
+ "what": "Both rounds of the channel check look at the left channel, so a dead right channel is missed and a dead left one is reported twice.",
+ "how_it_happens": "The entry for the left channel was copied for the right one and only the name was changed.",
+ "guess": "few"
+}

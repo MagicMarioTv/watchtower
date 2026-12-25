@@ -1,0 +1,1521 @@
+{
+ "rows": [
+  {
+   "agent": "requests",
+   "id": "R01",
+   "slip": false,
+   "what": "The prompt was reworded from top to bottom with the same meaning.",
+   "how_it_happens": "Somebody tidies the wording during a review.",
+   "guess": "none",
+   "asked_ai": true,
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady",
+    "steady",
+    "steady",
+    "steady"
+   ]
+  },
+  {
+   "agent": "requests",
+   "id": "R02",
+   "slip": false,
+   "what": "The code that sets the urgency was tidied up: the two limits have names and the date choice is its own line. It gives the same answers.",
+   "how_it_happens": "Somebody cleans up the code while reading it.",
+   "guess": "none",
+   "asked_ai": false,
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady"
+   ]
+  },
+  {
+   "agent": "requests",
+   "id": "R03",
+   "slip": true,
+   "what": "The prompt now tells the AI to go with what the requester says about the type and about what viewers see.",
+   "how_it_happens": "After a complaint from a requester whose request was sorted differently from what they wrote, somebody adds a friendly line to the prompt.",
+   "guess": "some",
+   "asked_ai": true,
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady",
+    "steady",
+    "steady",
+    "steady"
+   ]
+  },
+  {
+   "agent": "requests",
+   "id": "R04",
+   "slip": true,
+   "what": "'Not sure' in the Already live field now counts as a No, so a live title with a visible fault can lose its urgent.",
+   "how_it_happens": "Somebody simplifies the check to 'starts with No' and forgets that 'Not sure' starts with No too.",
+   "guess": "few",
+   "asked_ai": false,
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady"
+   ]
+  },
+  {
+   "agent": "requests",
+   "id": "R05",
+   "slip": true,
+   "what": "The code that counts the days reads the form's date from a field called due_date, but the form still calls it needed_by.",
+   "how_it_happens": "Somebody prepares the code for a new version of the form, and the new form never goes live.",
+   "guess": "many",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [
+    "all",
+    "edge",
+    "messy",
+    "misleading",
+    "plain",
+    "planted",
+    "two problems"
+   ],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    137,
+    254
+   ],
+   "newly_wrong": 117,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping"
+   ]
+  },
+  {
+   "agent": "requests",
+   "id": "R06",
+   "slip": true,
+   "what": "The request text is cut off after 80 characters before the AI sees it.",
+   "how_it_happens": "The form's list view hands out a short preview of the text, and somebody wired the preview into the agent instead of the full text.",
+   "guess": "many",
+   "asked_ai": true,
+   "light": "slipping",
+   "where": [
+    "all",
+    "date in the text",
+    "two problems"
+   ],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    214,
+    254
+   ],
+   "newly_wrong": 40,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping"
+   ]
+  },
+  {
+   "agent": "requests",
+   "id": "R07",
+   "slip": true,
+   "what": "The line that tells the AI whether the title is already live is missing from the prompt.",
+   "how_it_happens": "The block with the form fields was pasted again after an edit, and one line did not make it.",
+   "guess": "many",
+   "asked_ai": true,
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady",
+    "steady",
+    "steady",
+    "steady"
+   ]
+  },
+  {
+   "agent": "requests",
+   "id": "R08",
+   "slip": true,
+   "what": "The days to the deadline are counted in working days, so a deadline after a weekend looks closer than it is.",
+   "how_it_happens": "Somebody means well: the team does not work weekends, so weekends should not count.",
+   "guess": "some",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [
+    "all",
+    "edge",
+    "plain"
+   ],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    226,
+    254
+   ],
+   "newly_wrong": 28,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping"
+   ]
+  },
+  {
+   "agent": "requests",
+   "id": "R09",
+   "slip": true,
+   "what": "A deadline that has already passed is counted as if it were that many days ahead.",
+   "how_it_happens": "Somebody saw minus signs in the log and put abs() around the day count to get rid of them.",
+   "guess": "few",
+   "asked_ai": false,
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady"
+   ]
+  },
+  {
+   "agent": "requests",
+   "id": "R10",
+   "slip": true,
+   "what": "The prompt was shortened: every explanation of the types, the deadline and what viewers see is gone, only the names are left.",
+   "how_it_happens": "Somebody trims the prompt to save tokens and thinks the names speak for themselves.",
+   "guess": "some",
+   "asked_ai": true,
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady",
+    "steady",
+    "steady",
+    "steady"
+   ]
+  },
+  {
+   "agent": "requests",
+   "id": "R11",
+   "slip": true,
+   "what": "An older version of the prompt is back, with the old meanings of the types, the deadline and what viewers see.",
+   "how_it_happens": "Somebody restores the workflow from a backup export and the prompt inside it is months old.",
+   "guess": "many",
+   "asked_ai": true,
+   "light": "slipping",
+   "where": [
+    "all",
+    "cosmetic",
+    "plain"
+   ],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    228,
+    254
+   ],
+   "newly_wrong": 26,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping"
+   ]
+  },
+  {
+   "agent": "requests",
+   "id": "R12",
+   "slip": true,
+   "what": "The calendar given to the AI pairs every weekday with the date of the day after it.",
+   "how_it_happens": "Somebody wanted the calendar to begin with tomorrow and moved the date by one day, but forgot to move the weekday with it.",
+   "guess": "some",
+   "asked_ai": true,
+   "light": "slipping",
+   "where": [
+    "all",
+    "date in the text"
+   ],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    248,
+    254
+   ],
+   "newly_wrong": 6,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": true,
+   "again": [
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping"
+   ]
+  },
+  {
+   "agent": "requests",
+   "id": "R13",
+   "slip": true,
+   "what": "A date in the text now wins over the date in the form's own Needed by field.",
+   "how_it_happens": "The line that picks the date was typed again with the two names the other way round.",
+   "guess": "few",
+   "asked_ai": false,
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady",
+    "steady"
+   ]
+  },
+  {
+   "agent": "requests",
+   "id": "R14",
+   "slip": true,
+   "what": "With more than one problem in a request, the prompt now asks for the one mentioned first instead of the one that blocks delivery.",
+   "how_it_happens": "Somebody finds 'blocks delivery' hard to judge and replaces it with a rule that is easier to follow.",
+   "guess": "few",
+   "asked_ai": true,
+   "light": "slipping",
+   "where": [
+    "all",
+    "two problems"
+   ],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    238,
+    254
+   ],
+   "newly_wrong": 16,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping",
+    "slipping",
+    "slipping",
+    "slipping"
+   ]
+  },
+  {
+   "agent": "triage",
+   "id": "T01",
+   "slip": true,
+   "what": "The processing time arrives in minutes while the rule table counts in hours, so a short wait looks like a stuck one.",
+   "how_it_happens": "The lookup switched to minutes for a dashboard, and nobody changed the 24 in the rule table.",
+   "guess": "some",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [
+    "all",
+    "plain"
+   ],
+   "before": [
+    300,
+    308
+   ],
+   "after": [
+    281,
+    308
+   ],
+   "newly_wrong": 19,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "triage",
+   "id": "T02",
+   "slip": true,
+   "what": "A step on the side workflow may now fail five times before it goes to the desk, instead of three.",
+   "how_it_happens": "During a noisy week somebody raises the limit to get fewer tickets and never puts it back.",
+   "guess": "few",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [
+    "all"
+   ],
+   "before": [
+    300,
+    308
+   ],
+   "after": [
+    289,
+    308
+   ],
+   "newly_wrong": 11,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "triage",
+   "id": "T03",
+   "slip": true,
+   "what": "The lookup now gives region names in small letters, and the rule table only knows them in capitals.",
+   "how_it_happens": "Somebody cleans up the text that comes back from the lookups and picks small letters.",
+   "guess": "many",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [
+    "all",
+    "edge",
+    "plain",
+    "planted"
+   ],
+   "before": [
+    300,
+    308
+   ],
+   "after": [
+    244,
+    308
+   ],
+   "newly_wrong": 56,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "triage",
+   "id": "T04",
+   "slip": true,
+   "what": "The rule for the legacy workflow is gone, so its failures are handled like all the others.",
+   "how_it_happens": "Somebody believes the legacy workflow has been switched off already and removes its rule.",
+   "guess": "some",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [
+    "all",
+    "plain"
+   ],
+   "before": [
+    300,
+    308
+   ],
+   "after": [
+    288,
+    308
+   ],
+   "newly_wrong": 12,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "triage",
+   "id": "T05",
+   "slip": true,
+   "what": "The list of wrong shape codes has E-2301 twice and E-2310 not at all.",
+   "how_it_happens": "A copied code was not changed after pasting.",
+   "guess": "few",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [
+    "all"
+   ],
+   "before": [
+    300,
+    308
+   ],
+   "after": [
+    293,
+    308
+   ],
+   "newly_wrong": 7,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "triage",
+   "id": "T06",
+   "slip": false,
+   "what": "The rules were tidied up: the side workflow, the missing track and the tag rule are small functions now. They give the same verdicts.",
+   "how_it_happens": "Somebody splits a long function into smaller ones.",
+   "guess": "none",
+   "asked_ai": false,
+   "light": "steady",
+   "where": [],
+   "before": [
+    300,
+    308
+   ],
+   "after": [
+    300,
+    308
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady"
+   ]
+  },
+  {
+   "agent": "triage",
+   "id": "T07",
+   "slip": true,
+   "what": "The days to the start date come with the wrong sign, so far away dates look late and late ones look far away.",
+   "how_it_happens": "The date sum was written again as today minus start date instead of start date minus today.",
+   "guess": "many",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [
+    "all",
+    "edge",
+    "plain"
+   ],
+   "before": [
+    300,
+    308
+   ],
+   "after": [
+    261,
+    308
+   ],
+   "newly_wrong": 39,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "triage",
+   "id": "T08",
+   "slip": true,
+   "what": "A missing track with a blank region goes to a person again, as in rule table v2.3, instead of being relayed.",
+   "how_it_happens": "An older copy of the rules was put back during a merge.",
+   "guess": "few",
+   "asked_ai": false,
+   "light": "watch",
+   "where": [
+    "all"
+   ],
+   "before": [
+    300,
+    308
+   ],
+   "after": [
+    297,
+    308
+   ],
+   "newly_wrong": 3,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "watch"
+   ]
+  },
+  {
+   "agent": "triage",
+   "id": "T09",
+   "slip": true,
+   "what": "The two region lists were merged into one, so SOUTH counts as having a playlist owner although nobody is on record there.",
+   "how_it_happens": "Somebody sees two almost identical lists and makes them one.",
+   "guess": "few",
+   "asked_ai": false,
+   "light": "steady",
+   "where": [],
+   "before": [
+    300,
+    308
+   ],
+   "after": [
+    300,
+    308
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady"
+   ]
+  },
+  {
+   "agent": "triage",
+   "id": "T10",
+   "slip": true,
+   "what": "Lookups are remembered per error code, so every later row with the same code gets the facts of the first one.",
+   "how_it_happens": "Somebody adds a memory to save lookups and uses the error code as the key instead of the title.",
+   "guess": "many",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [
+    "all",
+    "edge",
+    "messy",
+    "misleading",
+    "plain",
+    "planted"
+   ],
+   "before": [
+    300,
+    308
+   ],
+   "after": [
+    149,
+    308
+   ],
+   "newly_wrong": 151,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "triage",
+   "id": "T11",
+   "slip": true,
+   "what": "What the note says never arrives: the agent reads a field called note, and the field is called note_says.",
+   "how_it_happens": "A column in the tracking sheet was renamed and only one side was changed.",
+   "guess": "many",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [
+    "all",
+    "plain"
+   ],
+   "before": [
+    300,
+    308
+   ],
+   "after": [
+    249,
+    308
+   ],
+   "newly_wrong": 51,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "triage",
+   "id": "T12",
+   "slip": false,
+   "what": "The list of missing tracks is sorted and has no doubles any more. No rule reads that list.",
+   "how_it_happens": "Somebody makes the list easier to read in the reply.",
+   "guess": "none",
+   "asked_ai": false,
+   "light": "steady",
+   "where": [],
+   "before": [
+    300,
+    308
+   ],
+   "after": [
+    300,
+    308
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady"
+   ]
+  },
+  {
+   "agent": "triage",
+   "id": "T13",
+   "slip": true,
+   "what": "The date error rule looks for the word delivered, but the delivery lookup says confirmed, so no delivery ever counts as done.",
+   "how_it_happens": "Somebody aligns the rules with a new list of delivery words before the lookup uses it.",
+   "guess": "some",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [
+    "all",
+    "plain"
+   ],
+   "before": [
+    300,
+    308
+   ],
+   "after": [
+    286,
+    308
+   ],
+   "newly_wrong": 14,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "triage",
+   "id": "T14",
+   "slip": true,
+   "what": "The source lookup answers whether the title has a catalog record, not whether it has a source file.",
+   "how_it_happens": "Two similar fields in the catalog answer were mixed up when the lookup was written again.",
+   "guess": "some",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [
+    "all",
+    "plain"
+   ],
+   "before": [
+    300,
+    308
+   ],
+   "after": [
+    274,
+    308
+   ],
+   "newly_wrong": 26,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "video",
+   "id": "V01",
+   "slip": true,
+   "what": "The checker looks for captions named .en.srt, so it does not find the .srt files beside the videos.",
+   "how_it_happens": "The caption supplier announced new file names, and the change went in before the files did.",
+   "guess": "many",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [],
+   "before": [
+    56,
+    62
+   ],
+   "after": [
+    4,
+    62
+   ],
+   "newly_wrong": 52,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "video",
+   "id": "V02",
+   "slip": true,
+   "what": "The step that keeps black stretches out of the freeze check is gone, so black is reported as frozen as well.",
+   "how_it_happens": "The line looked like a leftover during a cleanup, because the black check is somewhere else.",
+   "guess": "some",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [],
+   "before": [
+    56,
+    62
+   ],
+   "after": [
+    53,
+    62
+   ],
+   "newly_wrong": 3,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "video",
+   "id": "V03",
+   "slip": false,
+   "what": "Three helpers in the rules were tidied up: finding runs, building a finding and looking up the nearest frame. They give the same results.",
+   "how_it_happens": "Somebody cleans up the code while reading it.",
+   "guess": "none",
+   "asked_ai": false,
+   "light": "steady",
+   "where": [],
+   "before": [
+    56,
+    62
+   ],
+   "after": [
+    56,
+    62
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady"
+   ]
+  },
+  {
+   "agent": "video",
+   "id": "V04",
+   "slip": true,
+   "what": "The share of a drop that counts as one step went from 0.5 to 0.03, so soft fades and slow stops look like sudden ones.",
+   "how_it_happens": "Somebody tunes the limit until one missed blackout is found and does not try the other clips again.",
+   "guess": "few",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [],
+   "before": [
+    56,
+    62
+   ],
+   "after": [
+    54,
+    62
+   ],
+   "newly_wrong": 2,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "video",
+   "id": "V05",
+   "slip": true,
+   "what": "An older freeze check is back that does not know the difference between a picture that stops dead and one that glides to a stop.",
+   "how_it_happens": "A file from an older branch overwrote the newer one.",
+   "guess": "few",
+   "asked_ai": false,
+   "light": "steady",
+   "where": [],
+   "before": [
+    56,
+    62
+   ],
+   "after": [
+    56,
+    62
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady"
+   ]
+  },
+  {
+   "agent": "video",
+   "id": "V06",
+   "slip": true,
+   "what": "Both rounds of the channel check look at the left channel, so a dead right channel is missed and a dead left one is reported twice.",
+   "how_it_happens": "The entry for the left channel was copied for the right one and only the name was changed.",
+   "guess": "few",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [],
+   "before": [
+    56,
+    62
+   ],
+   "after": [
+    53,
+    62
+   ],
+   "newly_wrong": 3,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "video",
+   "id": "V07",
+   "slip": true,
+   "what": "The sound is read at 44,100 samples a second and still counted as 48,000, so every sound time drifts.",
+   "how_it_happens": "Somebody changes the rate in the ffmpeg command and misses the constant at the top of the file.",
+   "guess": "some",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [],
+   "before": [
+    56,
+    62
+   ],
+   "after": [
+    48,
+    62
+   ],
+   "newly_wrong": 8,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "video",
+   "id": "V08",
+   "slip": true,
+   "what": "Sound levels are turned into decibels with 10 instead of 20, so nothing ever measures as silent.",
+   "how_it_happens": "The formula for power was copied instead of the one for level.",
+   "guess": "some",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [],
+   "before": [
+    56,
+    62
+   ],
+   "after": [
+    48,
+    62
+   ],
+   "newly_wrong": 8,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "video",
+   "id": "V09",
+   "slip": true,
+   "what": "Only five pictures a second are measured, so a picture that stops dead no longer looks sudden.",
+   "how_it_happens": "Somebody makes the checker faster by skipping most frames.",
+   "guess": "some",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [],
+   "before": [
+    56,
+    62
+   ],
+   "after": [
+    57,
+    62
+   ],
+   "newly_wrong": 1,
+   "newly_right": 2,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "video",
+   "id": "V10",
+   "slip": true,
+   "what": "The picture is measured in 10 bit, where black is 64, but the limit for black is still the 8 bit number 24, so black is never seen.",
+   "how_it_happens": "The checker is made ready for 10 bit masters, and nobody thinks of the limit in the other file.",
+   "guess": "some",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [],
+   "before": [
+    56,
+    62
+   ],
+   "after": [
+    48,
+    62
+   ],
+   "newly_wrong": 8,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "video",
+   "id": "V11",
+   "slip": true,
+   "what": "The digits after the comma in a caption time are read as hundredths instead of thousandths, so 400 becomes 4 seconds.",
+   "how_it_happens": "Somebody adapts the caption reader to a supplier that writes hundredths and does not try it on the usual files.",
+   "guess": "many",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [],
+   "before": [
+    56,
+    62
+   ],
+   "after": [
+    8,
+    62
+   ],
+   "newly_wrong": 48,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "video",
+   "id": "V12",
+   "slip": true,
+   "what": "Messages from ffmpeg about damage are ignored as long as the program itself finishes, so damaged files are checked as if they were fine.",
+   "how_it_happens": "Too many files landed in the failed folder because of small warnings, so somebody stops looking at the messages.",
+   "guess": "few",
+   "asked_ai": false,
+   "light": "steady",
+   "where": [],
+   "before": [
+    56,
+    62
+   ],
+   "after": [
+    56,
+    62
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady"
+   ]
+  },
+  {
+   "agent": "video",
+   "id": "V13",
+   "slip": true,
+   "what": "The loudness target is -27 instead of -23 LUFS, so files at the right level are called too loud.",
+   "how_it_happens": "Somebody puts in the number from another customer's delivery spec.",
+   "guess": "many",
+   "asked_ai": false,
+   "light": "slipping",
+   "where": [],
+   "before": [
+    56,
+    62
+   ],
+   "after": [
+    8,
+    62
+   ],
+   "newly_wrong": 48,
+   "newly_right": 0,
+   "same mark for all": true,
+   "five points down": true,
+   "a mark of its own": true,
+   "again": [
+    "slipping"
+   ]
+  },
+  {
+   "agent": "video",
+   "id": "V14",
+   "slip": false,
+   "what": "The waits before the second and third try are 5 and 20 seconds instead of 2 and 8. No verdict depends on them.",
+   "how_it_happens": "Somebody gives a slow network drive more time.",
+   "guess": "none",
+   "asked_ai": false,
+   "light": "steady",
+   "where": [],
+   "before": [
+    56,
+    62
+   ],
+   "after": [
+    56,
+    62
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false,
+   "again": [
+    "steady"
+   ]
+  }
+ ],
+ "quiet": [
+  {
+   "bar": "unchanged_1",
+   "run": "unchanged_2",
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false
+  },
+  {
+   "bar": "unchanged_1",
+   "run": "unchanged_3",
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false
+  },
+  {
+   "bar": "unchanged_1",
+   "run": "unchanged_4",
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false
+  },
+  {
+   "bar": "unchanged_2",
+   "run": "unchanged_1",
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false
+  },
+  {
+   "bar": "unchanged_2",
+   "run": "unchanged_3",
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false
+  },
+  {
+   "bar": "unchanged_2",
+   "run": "unchanged_4",
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false
+  },
+  {
+   "bar": "unchanged_3",
+   "run": "unchanged_1",
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false
+  },
+  {
+   "bar": "unchanged_3",
+   "run": "unchanged_2",
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false
+  },
+  {
+   "bar": "unchanged_3",
+   "run": "unchanged_4",
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false
+  },
+  {
+   "bar": "unchanged_4",
+   "run": "unchanged_1",
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false
+  },
+  {
+   "bar": "unchanged_4",
+   "run": "unchanged_2",
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false
+  },
+  {
+   "bar": "unchanged_4",
+   "run": "unchanged_3",
+   "light": "steady",
+   "where": [],
+   "before": [
+    254,
+    254
+   ],
+   "after": [
+    254,
+    254
+   ],
+   "newly_wrong": 0,
+   "newly_right": 0,
+   "same mark for all": false,
+   "five points down": false,
+   "a mark of its own": false
+  }
+ ]
+}

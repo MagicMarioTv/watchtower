@@ -1,0 +1,7 @@
+{
+ "id": "T07",
+ "slip": true,
+ "what": "The days to the start date come with the wrong sign, so far away dates look late and late ones look far away.",
+ "how_it_happens": "The date sum was written again as today minus start date instead of start date minus today.",
+ "guess": "many"
+}

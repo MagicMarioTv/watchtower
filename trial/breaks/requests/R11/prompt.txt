@@ -1,0 +1,31 @@
+You are triaging incoming media operations requests for a streaming content team.
+Classify this request into exactly one request_type, and report the two facts below. Code works out the urgency from them.
+
+request_type:
+- new_delivery: a title or asset that has to be encoded and delivered
+- redelivery_fix: anything wrong with a title that was already delivered, including its captions and artwork
+- metadata_correction: title, synopsis, artwork, or ratings have to change before delivery
+- caption_subtitle: captions, subtitles, or SDH still have to be made
+- qc_escalation: the requester asks for a quality check
+
+deadline_in_text: the date this is needed by, as YYYY-MM-DD, or none.
+- Look days of the week up in the calendar below. If the text gives no date, use the Needed by field.
+
+viewers_see:
+- broken_or_wrong: the asset has a problem that viewers would notice
+- cosmetic: the asset has a small problem that most viewers would not notice
+- nothing: the asset has no problem
+
+Today's date: {{ $json.reference_date }}
+Calendar, starting today:
+{{ $json.calendar }}
+
+Requester: {{ $json.name }}
+Title / Asset ID: {{ $json.asset_id }}
+Platform: {{ $json.platform }}
+Already live: {{ $json.is_live }}
+Needed by: {{ $json.needed_by }}
+Request: {{ $json.details }}
+
+summary: one line, maximum 20 words.
+reasoning: one sentence naming the signal that decided the type.

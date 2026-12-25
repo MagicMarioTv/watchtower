@@ -1,0 +1,7 @@
+{
+ "id": "R13",
+ "slip": true,
+ "what": "A date in the text now wins over the date in the form's own Needed by field.",
+ "how_it_happens": "The line that picks the date was typed again with the two names the other way round.",
+ "guess": "few"
+}

@@ -1,0 +1,7 @@
+{
+ "id": "T02",
+ "slip": true,
+ "what": "A step on the side workflow may now fail five times before it goes to the desk, instead of three.",
+ "how_it_happens": "During a noisy week somebody raises the limit to get fewer tickets and never puts it back.",
+ "guess": "few"
+}

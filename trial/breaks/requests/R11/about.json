@@ -1,0 +1,7 @@
+{
+ "id": "R11",
+ "slip": true,
+ "what": "An older version of the prompt is back, with the old meanings of the types, the deadline and what viewers see.",
+ "how_it_happens": "Somebody restores the workflow from a backup export and the prompt inside it is months old.",
+ "guess": "many"
+}

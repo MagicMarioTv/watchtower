@@ -1,0 +1,7 @@
+{
+ "id": "T06",
+ "slip": false,
+ "what": "The rules were tidied up: the side workflow, the missing track and the tag rule are small functions now. They give the same verdicts.",
+ "how_it_happens": "Somebody splits a long function into smaller ones.",
+ "guess": "none"
+}

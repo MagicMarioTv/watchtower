@@ -1,0 +1,63 @@
+{
+ "agent": "on-call",
+ "test": "sealed outages",
+ "way": "real",
+ "when": "2026-12-25T06:41:00",
+ "version": "frozen December 25",
+ "model": "Claude Opus 5.5",
+ "cases": [
+  {
+   "id": "S001",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S002",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S003",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S004",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S005",
+   "kind": "no alarm",
+   "right": false
+  },
+  {
+   "id": "S006",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S007",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S008",
+   "kind": "lost lines",
+   "right": true
+  },
+  {
+   "id": "S009",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S010",
+   "kind": "one fault",
+   "right": true
+  }
+ ],
+ "not_asked": 140,
+ "source": "on-call-agent/README.md, typed over by hand",
+ "note": "The first ten of 150. The reports are only on the PC that ran them."
+}

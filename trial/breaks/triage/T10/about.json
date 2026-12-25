@@ -1,0 +1,7 @@
+{
+ "id": "T10",
+ "slip": true,
+ "what": "Lookups are remembered per error code, so every later row with the same code gets the facts of the first one.",
+ "how_it_happens": "Somebody adds a memory to save lookups and uses the error code as the key instead of the title.",
+ "guess": "many"
+}

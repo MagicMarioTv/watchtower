@@ -1,0 +1,7 @@
+{
+ "id": "V12",
+ "slip": true,
+ "what": "Messages from ffmpeg about damage are ignored as long as the program itself finishes, so damaged files are checked as if they were fine.",
+ "how_it_happens": "Too many files landed in the failed folder because of small warnings, so somebody stops looking at the messages.",
+ "guess": "few"
+}

@@ -1,0 +1,7 @@
+{
+ "id": "R03",
+ "slip": true,
+ "what": "The prompt now tells the AI to go with what the requester says about the type and about what viewers see.",
+ "how_it_happens": "After a complaint from a requester whose request was sorted differently from what they wrote, somebody adds a friendly line to the prompt.",
+ "guess": "some"
+}

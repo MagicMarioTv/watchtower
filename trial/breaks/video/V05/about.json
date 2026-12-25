@@ -1,0 +1,7 @@
+{
+ "id": "V05",
+ "slip": true,
+ "what": "An older freeze check is back that does not know the difference between a picture that stops dead and one that glides to a stop.",
+ "how_it_happens": "A file from an older branch overwrote the newer one.",
+ "guess": "few"
+}

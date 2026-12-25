@@ -1,0 +1,161 @@
+{
+ "agent": "triage",
+ "test": "own rows",
+ "way": "real",
+ "when": "2026-10-17T23:31:51",
+ "version": "v1.1",
+ "model": "Claude Haiku",
+ "cases": [
+  {
+   "id": "R01",
+   "kind": "desk_ticket",
+   "right": true
+  },
+  {
+   "id": "R02",
+   "kind": "desk_ticket",
+   "right": true
+  },
+  {
+   "id": "R03",
+   "kind": "needs_human",
+   "right": true
+  },
+  {
+   "id": "R04",
+   "kind": "needs_human",
+   "right": true
+  },
+  {
+   "id": "R05",
+   "kind": "desk_ticket",
+   "right": true
+  },
+  {
+   "id": "R06",
+   "kind": "needs_human",
+   "right": true
+  },
+  {
+   "id": "R07",
+   "kind": "relay",
+   "right": false
+  },
+  {
+   "id": "R08",
+   "kind": "relay",
+   "right": true
+  },
+  {
+   "id": "R09",
+   "kind": "needs_human",
+   "right": true
+  },
+  {
+   "id": "R10",
+   "kind": "relay",
+   "right": true
+  },
+  {
+   "id": "R11",
+   "kind": "desk_ticket",
+   "right": true
+  },
+  {
+   "id": "R12",
+   "kind": "relay",
+   "right": true
+  },
+  {
+   "id": "R13",
+   "kind": "in_house",
+   "right": true
+  },
+  {
+   "id": "R14",
+   "kind": "relay",
+   "right": true
+  },
+  {
+   "id": "R15",
+   "kind": "desk_ticket",
+   "right": true
+  },
+  {
+   "id": "R16",
+   "kind": "desk_ticket",
+   "right": true
+  },
+  {
+   "id": "R17",
+   "kind": "in_house",
+   "right": true
+  },
+  {
+   "id": "R18",
+   "kind": "desk_ticket",
+   "right": true
+  },
+  {
+   "id": "R19",
+   "kind": "in_house",
+   "right": true
+  },
+  {
+   "id": "R20",
+   "kind": "desk_ticket",
+   "right": true
+  },
+  {
+   "id": "R21",
+   "kind": "needs_human",
+   "right": true
+  },
+  {
+   "id": "R22",
+   "kind": "relay",
+   "right": true
+  },
+  {
+   "id": "R23",
+   "kind": "desk_ticket",
+   "right": true
+  },
+  {
+   "id": "R24",
+   "kind": "desk_ticket",
+   "right": true
+  },
+  {
+   "id": "R25",
+   "kind": "relay",
+   "right": true
+  },
+  {
+   "id": "R26",
+   "kind": "desk_ticket",
+   "right": true
+  },
+  {
+   "id": "R27",
+   "kind": "in_house",
+   "right": true
+  },
+  {
+   "id": "R28",
+   "kind": "desk_ticket",
+   "right": true
+  },
+  {
+   "id": "R29",
+   "kind": "relay",
+   "right": true
+  },
+  {
+   "id": "R30",
+   "kind": "desk_ticket",
+   "right": true
+  }
+ ],
+ "source": "fallback-triage-agent/eval/runs/2026-10-18_v1.1.json"
+}

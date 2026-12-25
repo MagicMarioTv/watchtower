@@ -1,0 +1,7 @@
+{
+ "id": "V01",
+ "slip": true,
+ "what": "The checker looks for captions named .en.srt, so it does not find the .srt files beside the videos.",
+ "how_it_happens": "The caption supplier announced new file names, and the change went in before the files did.",
+ "guess": "many"
+}

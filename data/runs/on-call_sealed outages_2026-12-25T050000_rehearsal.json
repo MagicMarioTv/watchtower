@@ -1,0 +1,761 @@
+{
+ "agent": "on-call",
+ "test": "sealed outages",
+ "way": "rehearsal",
+ "when": "2026-12-25T05:00:00",
+ "version": "frozen December 25",
+ "model": "stand-ins",
+ "cases": [
+  {
+   "id": "S001",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S002",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S003",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S004",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S005",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S006",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S007",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S008",
+   "kind": "lost lines",
+   "right": true
+  },
+  {
+   "id": "S009",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S010",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S011",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S012",
+   "kind": "can't tell",
+   "right": true
+  },
+  {
+   "id": "S013",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S015",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S016",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S017",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S018",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S019",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S020",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S021",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S022",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S023",
+   "kind": "can't tell",
+   "right": true
+  },
+  {
+   "id": "S024",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S025",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S026",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S027",
+   "kind": "can't tell",
+   "right": true
+  },
+  {
+   "id": "S028",
+   "kind": "lost lines",
+   "right": true
+  },
+  {
+   "id": "S029",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S030",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S031",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S032",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S033",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S034",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S035",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S036",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S037",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S038",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S039",
+   "kind": "lost lines",
+   "right": true
+  },
+  {
+   "id": "S040",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S041",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S042",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S043",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S044",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S045",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S046",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S047",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S048",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S049",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S050",
+   "kind": "lost lines",
+   "right": true
+  },
+  {
+   "id": "S051",
+   "kind": "lost lines",
+   "right": true
+  },
+  {
+   "id": "S052",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S053",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S054",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S055",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S056",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S057",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S058",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S059",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S060",
+   "kind": "can't tell",
+   "right": false
+  },
+  {
+   "id": "S061",
+   "kind": "lost lines",
+   "right": true
+  },
+  {
+   "id": "S062",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S063",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S064",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S065",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S066",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S067",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S068",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S069",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S070",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S071",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S072",
+   "kind": "can't tell",
+   "right": true
+  },
+  {
+   "id": "S073",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S074",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S075",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S076",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S077",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S078",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S079",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S080",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S081",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S082",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S083",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S084",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S085",
+   "kind": "can't tell",
+   "right": true
+  },
+  {
+   "id": "S086",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S087",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S088",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S089",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S090",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S091",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S092",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S093",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S094",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S095",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S096",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S097",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S098",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S099",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S100",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S101",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S102",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S103",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S104",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S105",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S106",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S107",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S108",
+   "kind": "can't tell",
+   "right": true
+  },
+  {
+   "id": "S109",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S110",
+   "kind": "can't tell",
+   "right": true
+  },
+  {
+   "id": "S111",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S112",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S113",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S114",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S115",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S116",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S117",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S118",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S119",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S120",
+   "kind": "can't tell",
+   "right": true
+  },
+  {
+   "id": "S121",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S122",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S123",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S124",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S125",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S126",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S127",
+   "kind": "two faults",
+   "right": true
+  },
+  {
+   "id": "S128",
+   "kind": "lost lines",
+   "right": true
+  },
+  {
+   "id": "S129",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S130",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S131",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S132",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S133",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S134",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S135",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S136",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S137",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S138",
+   "kind": "can't tell",
+   "right": false
+  },
+  {
+   "id": "S139",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S140",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S141",
+   "kind": "lost lines",
+   "right": true
+  },
+  {
+   "id": "S142",
+   "kind": "one fault",
+   "right": true
+  },
+  {
+   "id": "S143",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S144",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S145",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S146",
+   "kind": "no alarm",
+   "right": true
+  },
+  {
+   "id": "S147",
+   "kind": "loud elsewhere",
+   "right": true
+  },
+  {
+   "id": "S148",
+   "kind": "innocent change",
+   "right": true
+  },
+  {
+   "id": "S149",
+   "kind": "nothing wrong",
+   "right": true
+  },
+  {
+   "id": "S150",
+   "kind": "nothing wrong",
+   "right": true
+  }
+ ],
+ "not_asked": 1,
+ "tricks": [
+  27,
+  27
+ ],
+ "source": "on-call-agent/results/rehearsal/sealed_full"
+}

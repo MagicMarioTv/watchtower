@@ -1,0 +1,7 @@
+{
+ "id": "R08",
+ "slip": true,
+ "what": "The days to the deadline are counted in working days, so a deadline after a weekend looks closer than it is.",
+ "how_it_happens": "Somebody means well: the team does not work weekends, so weekends should not count.",
+ "guess": "some"
+}

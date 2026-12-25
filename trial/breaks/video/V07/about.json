@@ -1,0 +1,7 @@
+{
+ "id": "V07",
+ "slip": true,
+ "what": "The sound is read at 44,100 samples a second and still counted as 48,000, so every sound time drifts.",
+ "how_it_happens": "Somebody changes the rate in the ffmpeg command and misses the constant at the top of the file.",
+ "guess": "some"
+}

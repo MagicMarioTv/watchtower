@@ -1,0 +1,7 @@
+{
+ "id": "T14",
+ "slip": true,
+ "what": "The source lookup answers whether the title has a catalog record, not whether it has a source file.",
+ "how_it_happens": "Two similar fields in the catalog answer were mixed up when the lookup was written again.",
+ "guess": "some"
+}

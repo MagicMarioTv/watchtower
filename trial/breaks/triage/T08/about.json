@@ -1,0 +1,7 @@
+{
+ "id": "T08",
+ "slip": true,
+ "what": "A missing track with a blank region goes to a person again, as in rule table v2.3, instead of being relayed.",
+ "how_it_happens": "An older copy of the rules was put back during a merge.",
+ "guess": "few"
+}

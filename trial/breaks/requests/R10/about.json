@@ -1,0 +1,7 @@
+{
+ "id": "R10",
+ "slip": true,
+ "what": "The prompt was shortened: every explanation of the types, the deadline and what viewers see is gone, only the names are left.",
+ "how_it_happens": "Somebody trims the prompt to save tokens and thinks the names speak for themselves.",
+ "guess": "some"
+}

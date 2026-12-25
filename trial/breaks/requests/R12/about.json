@@ -1,0 +1,7 @@
+{
+ "id": "R12",
+ "slip": true,
+ "what": "The calendar given to the AI pairs every weekday with the date of the day after it.",
+ "how_it_happens": "Somebody wanted the calendar to begin with tomorrow and moved the date by one day, but forgot to move the weekday with it.",
+ "guess": "some"
+}

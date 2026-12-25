@@ -1,0 +1,7 @@
+{
+ "id": "V04",
+ "slip": true,
+ "what": "The share of a drop that counts as one step went from 0.5 to 0.03, so soft fades and slow stops look like sudden ones.",
+ "how_it_happens": "Somebody tunes the limit until one missed blackout is found and does not try the other clips again.",
+ "guess": "few"
+}

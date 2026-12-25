@@ -1,0 +1,7 @@
+{
+ "id": "T12",
+ "slip": false,
+ "what": "The list of missing tracks is sorted and has no doubles any more. No rule reads that list.",
+ "how_it_happens": "Somebody makes the list easier to read in the reply.",
+ "guess": "none"
+}

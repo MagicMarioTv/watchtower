@@ -1,0 +1,7 @@
+{
+ "id": "V02",
+ "slip": true,
+ "what": "The step that keeps black stretches out of the freeze check is gone, so black is reported as frozen as well.",
+ "how_it_happens": "The line looked like a leftover during a cleanup, because the black check is somewhere else.",
+ "guess": "some"
+}

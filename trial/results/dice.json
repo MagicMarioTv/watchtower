@@ -1,0 +1,5405 @@
+{
+ "lives": 300,
+ "weeks": 12,
+ "table": {
+  "all": {
+   "unchanged": {
+    "watchtower": [
+     1073,
+     4555,
+     75600
+    ],
+    "same mark for all": [
+     20876,
+     20876,
+     75600
+    ],
+    "five points down": [
+     5044,
+     5044,
+     75600
+    ],
+    "a mark of its own": [
+     1334,
+     1334,
+     75600
+    ],
+    "with one repeat": [
+     126,
+     244,
+     6300
+    ],
+    "with one repeat and a bar of two runs": [
+     179,
+     265,
+     6300
+    ]
+   },
+   "3 points, all over": {
+    "watchtower": [
+     1389,
+     2666,
+     6300
+    ],
+    "same mark for all": [
+     3059,
+     3059,
+     6300
+    ],
+    "five points down": [
+     1439,
+     1439,
+     6300
+    ],
+    "a mark of its own": [
+     1201,
+     1201,
+     6300
+    ],
+    "with one repeat": [
+     1635,
+     2114,
+     6300
+    ],
+    "with one repeat and a bar of two runs": [
+     2373,
+     2776,
+     6300
+    ]
+   },
+   "5 points, all over": {
+    "watchtower": [
+     2594,
+     3808,
+     6300
+    ],
+    "same mark for all": [
+     4123,
+     4123,
+     6300
+    ],
+    "five points down": [
+     3010,
+     3010,
+     6300
+    ],
+    "a mark of its own": [
+     2453,
+     2453,
+     6300
+    ],
+    "with one repeat": [
+     2898,
+     3350,
+     6300
+    ],
+    "with one repeat and a bar of two runs": [
+     3649,
+     3957,
+     6300
+    ]
+   },
+   "10 points, all over": {
+    "watchtower": [
+     4157,
+     5004,
+     6300
+    ],
+    "same mark for all": [
+     5898,
+     5898,
+     6300
+    ],
+    "five points down": [
+     5513,
+     5513,
+     6300
+    ],
+    "a mark of its own": [
+     4158,
+     4158,
+     6300
+    ],
+    "with one repeat": [
+     4368,
+     4723,
+     6300
+    ],
+    "with one repeat and a bar of two runs": [
+     4907,
+     5146,
+     6300
+    ]
+   },
+   "20 points, all over": {
+    "watchtower": [
+     5441,
+     5995,
+     6300
+    ],
+    "same mark for all": [
+     6264,
+     6264,
+     6300
+    ],
+    "five points down": [
+     6222,
+     6222,
+     6300
+    ],
+    "a mark of its own": [
+     5535,
+     5535,
+     6300
+    ],
+    "with one repeat": [
+     5678,
+     5869,
+     6300
+    ],
+    "with one repeat and a bar of two runs": [
+     6035,
+     6118,
+     6300
+    ]
+   },
+   "one kind, half of it": {
+    "watchtower": [
+     3116,
+     4172,
+     6300
+    ],
+    "same mark for all": [
+     4379,
+     4379,
+     6300
+    ],
+    "five points down": [
+     2959,
+     2959,
+     6300
+    ],
+    "a mark of its own": [
+     2392,
+     2392,
+     6300
+    ],
+    "with one repeat": [
+     3479,
+     3881,
+     6300
+    ],
+    "with one repeat and a bar of two runs": [
+     4101,
+     4388,
+     6300
+    ]
+   },
+   "one kind, all of it": {
+    "watchtower": [
+     4374,
+     5583,
+     6300
+    ],
+    "same mark for all": [
+     5873,
+     5873,
+     6300
+    ],
+    "five points down": [
+     5044,
+     5044,
+     6300
+    ],
+    "a mark of its own": [
+     3914,
+     3914,
+     6300
+    ],
+    "with one repeat": [
+     4908,
+     5511,
+     6300
+    ],
+    "with one repeat and a bar of two runs": [
+     5840,
+     5968,
+     6300
+    ]
+   },
+   "1 point every week, week 1": {
+    "watchtower": [
+     326,
+     1121,
+     6300
+    ],
+    "same mark for all": [
+     2110,
+     2110,
+     6300
+    ],
+    "five points down": [
+     632,
+     632,
+     6300
+    ],
+    "a mark of its own": [
+     283,
+     283,
+     6300
+    ]
+   },
+   "1 point every week, week 2": {
+    "watchtower": [
+     592,
+     1466,
+     6300
+    ],
+    "same mark for all": [
+     2511,
+     2511,
+     6300
+    ],
+    "five points down": [
+     885,
+     885,
+     6300
+    ],
+    "a mark of its own": [
+     650,
+     650,
+     6300
+    ]
+   },
+   "1 point every week, week 3": {
+    "watchtower": [
+     1147,
+     2237,
+     6300
+    ],
+    "same mark for all": [
+     3042,
+     3042,
+     6300
+    ],
+    "five points down": [
+     1452,
+     1452,
+     6300
+    ],
+    "a mark of its own": [
+     1222,
+     1222,
+     6300
+    ]
+   },
+   "1 point every week, week 4": {
+    "watchtower": [
+     1817,
+     2992,
+     6300
+    ],
+    "same mark for all": [
+     3602,
+     3602,
+     6300
+    ],
+    "five points down": [
+     2151,
+     2151,
+     6300
+    ],
+    "a mark of its own": [
+     1814,
+     1814,
+     6300
+    ]
+   },
+   "1 point every week, week 5": {
+    "watchtower": [
+     2457,
+     3581,
+     6300
+    ],
+    "same mark for all": [
+     4122,
+     4122,
+     6300
+    ],
+    "five points down": [
+     3036,
+     3036,
+     6300
+    ],
+    "a mark of its own": [
+     2415,
+     2415,
+     6300
+    ]
+   },
+   "1 point every week, week 6": {
+    "watchtower": [
+     3016,
+     3982,
+     6300
+    ],
+    "same mark for all": [
+     4683,
+     4683,
+     6300
+    ],
+    "five points down": [
+     3821,
+     3821,
+     6300
+    ],
+    "a mark of its own": [
+     2909,
+     2909,
+     6300
+    ]
+   },
+   "1 point every week, week 7": {
+    "watchtower": [
+     3412,
+     4297,
+     6300
+    ],
+    "same mark for all": [
+     5096,
+     5096,
+     6300
+    ],
+    "five points down": [
+     4457,
+     4457,
+     6300
+    ],
+    "a mark of its own": [
+     3368,
+     3368,
+     6300
+    ]
+   },
+   "1 point every week, week 8": {
+    "watchtower": [
+     3750,
+     4581,
+     6300
+    ],
+    "same mark for all": [
+     5536,
+     5536,
+     6300
+    ],
+    "five points down": [
+     4975,
+     4975,
+     6300
+    ],
+    "a mark of its own": [
+     3737,
+     3737,
+     6300
+    ]
+   },
+   "1 point every week, week 9": {
+    "watchtower": [
+     3984,
+     4804,
+     6300
+    ],
+    "same mark for all": [
+     5784,
+     5784,
+     6300
+    ],
+    "five points down": [
+     5303,
+     5303,
+     6300
+    ],
+    "a mark of its own": [
+     3934,
+     3934,
+     6300
+    ]
+   },
+   "1 point every week, week 10": {
+    "watchtower": [
+     4155,
+     4944,
+     6300
+    ],
+    "same mark for all": [
+     5913,
+     5913,
+     6300
+    ],
+    "five points down": [
+     5501,
+     5501,
+     6300
+    ],
+    "a mark of its own": [
+     4144,
+     4144,
+     6300
+    ]
+   },
+   "1 point every week, week 11": {
+    "watchtower": [
+     4361,
+     5149,
+     6300
+    ],
+    "same mark for all": [
+     6038,
+     6038,
+     6300
+    ],
+    "five points down": [
+     5688,
+     5688,
+     6300
+    ],
+    "a mark of its own": [
+     4357,
+     4357,
+     6300
+    ]
+   },
+   "1 point every week, week 12": {
+    "watchtower": [
+     4528,
+     5308,
+     6300
+    ],
+    "same mark for all": [
+     6085,
+     6085,
+     6300
+    ],
+    "five points down": [
+     5796,
+     5796,
+     6300
+    ],
+    "a mark of its own": [
+     4488,
+     4488,
+     6300
+    ]
+   }
+  },
+  "triage, own rows": {
+   "unchanged": {
+    "watchtower": [
+     18,
+     206,
+     10800
+    ],
+    "same mark for all": [
+     918,
+     918,
+     10800
+    ],
+    "five points down": [
+     1338,
+     1338,
+     10800
+    ],
+    "a mark of its own": [
+     86,
+     86,
+     10800
+    ],
+    "with one repeat": [
+     1,
+     9,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     17,
+     19,
+     900
+    ]
+   },
+   "3 points, all over": {
+    "watchtower": [
+     16,
+     109,
+     900
+    ],
+    "same mark for all": [
+     223,
+     223,
+     900
+    ],
+    "five points down": [
+     295,
+     295,
+     900
+    ],
+    "a mark of its own": [
+     28,
+     28,
+     900
+    ],
+    "with one repeat": [
+     24,
+     63,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     73,
+     104,
+     900
+    ]
+   },
+   "5 points, all over": {
+    "watchtower": [
+     36,
+     195,
+     900
+    ],
+    "same mark for all": [
+     360,
+     360,
+     900
+    ],
+    "five points down": [
+     436,
+     436,
+     900
+    ],
+    "a mark of its own": [
+     74,
+     74,
+     900
+    ],
+    "with one repeat": [
+     41,
+     110,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     151,
+     210,
+     900
+    ]
+   },
+   "10 points, all over": {
+    "watchtower": [
+     154,
+     427,
+     900
+    ],
+    "same mark for all": [
+     608,
+     608,
+     900
+    ],
+    "five points down": [
+     665,
+     665,
+     900
+    ],
+    "a mark of its own": [
+     212,
+     212,
+     900
+    ],
+    "with one repeat": [
+     195,
+     319,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     435,
+     512,
+     900
+    ]
+   },
+   "20 points, all over": {
+    "watchtower": [
+     552,
+     785,
+     900
+    ],
+    "same mark for all": [
+     864,
+     864,
+     900
+    ],
+    "five points down": [
+     872,
+     872,
+     900
+    ],
+    "a mark of its own": [
+     636,
+     636,
+     900
+    ],
+    "with one repeat": [
+     634,
+     718,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     805,
+     832,
+     900
+    ]
+   },
+   "one kind, half of it": {
+    "watchtower": [
+     306,
+     503,
+     900
+    ],
+    "same mark for all": [
+     604,
+     604,
+     900
+    ],
+    "five points down": [
+     661,
+     661,
+     900
+    ],
+    "a mark of its own": [
+     310,
+     310,
+     900
+    ],
+    "with one repeat": [
+     366,
+     451,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     496,
+     547,
+     900
+    ]
+   },
+   "one kind, all of it": {
+    "watchtower": [
+     523,
+     750,
+     900
+    ],
+    "same mark for all": [
+     854,
+     854,
+     900
+    ],
+    "five points down": [
+     852,
+     852,
+     900
+    ],
+    "a mark of its own": [
+     551,
+     551,
+     900
+    ],
+    "with one repeat": [
+     639,
+     746,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     818,
+     858,
+     900
+    ]
+   },
+   "1 point every week, week 1": {
+    "watchtower": [
+     7,
+     57,
+     900
+    ],
+    "same mark for all": [
+     139,
+     139,
+     900
+    ],
+    "five points down": [
+     168,
+     168,
+     900
+    ],
+    "a mark of its own": [
+     13,
+     13,
+     900
+    ]
+   },
+   "1 point every week, week 2": {
+    "watchtower": [
+     7,
+     48,
+     900
+    ],
+    "same mark for all": [
+     156,
+     156,
+     900
+    ],
+    "five points down": [
+     205,
+     205,
+     900
+    ],
+    "a mark of its own": [
+     24,
+     24,
+     900
+    ]
+   },
+   "1 point every week, week 3": {
+    "watchtower": [
+     12,
+     79,
+     900
+    ],
+    "same mark for all": [
+     211,
+     211,
+     900
+    ],
+    "five points down": [
+     298,
+     298,
+     900
+    ],
+    "a mark of its own": [
+     44,
+     44,
+     900
+    ]
+   },
+   "1 point every week, week 4": {
+    "watchtower": [
+     10,
+     109,
+     900
+    ],
+    "same mark for all": [
+     291,
+     291,
+     900
+    ],
+    "five points down": [
+     374,
+     374,
+     900
+    ],
+    "a mark of its own": [
+     48,
+     48,
+     900
+    ]
+   },
+   "1 point every week, week 5": {
+    "watchtower": [
+     12,
+     140,
+     900
+    ],
+    "same mark for all": [
+     353,
+     353,
+     900
+    ],
+    "five points down": [
+     441,
+     441,
+     900
+    ],
+    "a mark of its own": [
+     67,
+     67,
+     900
+    ]
+   },
+   "1 point every week, week 6": {
+    "watchtower": [
+     27,
+     176,
+     900
+    ],
+    "same mark for all": [
+     416,
+     416,
+     900
+    ],
+    "five points down": [
+     484,
+     484,
+     900
+    ],
+    "a mark of its own": [
+     76,
+     76,
+     900
+    ]
+   },
+   "1 point every week, week 7": {
+    "watchtower": [
+     42,
+     241,
+     900
+    ],
+    "same mark for all": [
+     490,
+     490,
+     900
+    ],
+    "five points down": [
+     544,
+     544,
+     900
+    ],
+    "a mark of its own": [
+     129,
+     129,
+     900
+    ]
+   },
+   "1 point every week, week 8": {
+    "watchtower": [
+     80,
+     313,
+     900
+    ],
+    "same mark for all": [
+     547,
+     547,
+     900
+    ],
+    "five points down": [
+     601,
+     601,
+     900
+    ],
+    "a mark of its own": [
+     157,
+     157,
+     900
+    ]
+   },
+   "1 point every week, week 9": {
+    "watchtower": [
+     93,
+     359,
+     900
+    ],
+    "same mark for all": [
+     605,
+     605,
+     900
+    ],
+    "five points down": [
+     667,
+     667,
+     900
+    ],
+    "a mark of its own": [
+     171,
+     171,
+     900
+    ]
+   },
+   "1 point every week, week 10": {
+    "watchtower": [
+     131,
+     397,
+     900
+    ],
+    "same mark for all": [
+     621,
+     621,
+     900
+    ],
+    "five points down": [
+     672,
+     672,
+     900
+    ],
+    "a mark of its own": [
+     223,
+     223,
+     900
+    ]
+   },
+   "1 point every week, week 11": {
+    "watchtower": [
+     179,
+     472,
+     900
+    ],
+    "same mark for all": [
+     683,
+     683,
+     900
+    ],
+    "five points down": [
+     718,
+     718,
+     900
+    ],
+    "a mark of its own": [
+     261,
+     261,
+     900
+    ]
+   },
+   "1 point every week, week 12": {
+    "watchtower": [
+     216,
+     529,
+     900
+    ],
+    "same mark for all": [
+     709,
+     709,
+     900
+    ],
+    "five points down": [
+     751,
+     751,
+     900
+    ],
+    "a mark of its own": [
+     289,
+     289,
+     900
+    ]
+   }
+  },
+  "waver hardly": {
+   "unchanged": {
+    "watchtower": [
+     201,
+     1077,
+     25200
+    ],
+    "same mark for all": [
+     6908,
+     6908,
+     25200
+    ],
+    "five points down": [
+     522,
+     522,
+     25200
+    ],
+    "a mark of its own": [
+     8,
+     8,
+     25200
+    ],
+    "with one repeat": [
+     21,
+     50,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     37,
+     58,
+     2100
+    ]
+   },
+   "3 points, all over": {
+    "watchtower": [
+     650,
+     1046,
+     2100
+    ],
+    "same mark for all": [
+     1020,
+     1020,
+     2100
+    ],
+    "five points down": [
+     356,
+     356,
+     2100
+    ],
+    "a mark of its own": [
+     330,
+     330,
+     2100
+    ],
+    "with one repeat": [
+     747,
+     903,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     1054,
+     1160,
+     2100
+    ]
+   },
+   "5 points, all over": {
+    "watchtower": [
+     1076,
+     1377,
+     2100
+    ],
+    "same mark for all": [
+     1371,
+     1371,
+     2100
+    ],
+    "five points down": [
+     966,
+     966,
+     2100
+    ],
+    "a mark of its own": [
+     792,
+     792,
+     2100
+    ],
+    "with one repeat": [
+     1173,
+     1281,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     1375,
+     1465,
+     2100
+    ]
+   },
+   "10 points, all over": {
+    "watchtower": [
+     1475,
+     1767,
+     2100
+    ],
+    "same mark for all": [
+     1978,
+     1978,
+     2100
+    ],
+    "five points down": [
+     1902,
+     1902,
+     2100
+    ],
+    "a mark of its own": [
+     1353,
+     1353,
+     2100
+    ],
+    "with one repeat": [
+     1537,
+     1666,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     1788,
+     1846,
+     2100
+    ]
+   },
+   "20 points, all over": {
+    "watchtower": [
+     1906,
+     2046,
+     2100
+    ],
+    "same mark for all": [
+     2086,
+     2086,
+     2100
+    ],
+    "five points down": [
+     2093,
+     2093,
+     2100
+    ],
+    "a mark of its own": [
+     1838,
+     1838,
+     2100
+    ],
+    "with one repeat": [
+     2007,
+     2045,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     2073,
+     2080,
+     2100
+    ]
+   },
+   "one kind, half of it": {
+    "watchtower": [
+     1091,
+     1437,
+     2100
+    ],
+    "same mark for all": [
+     1470,
+     1470,
+     2100
+    ],
+    "five points down": [
+     939,
+     939,
+     2100
+    ],
+    "a mark of its own": [
+     745,
+     745,
+     2100
+    ],
+    "with one repeat": [
+     1232,
+     1374,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     1451,
+     1551,
+     2100
+    ]
+   },
+   "one kind, all of it": {
+    "watchtower": [
+     1484,
+     1929,
+     2100
+    ],
+    "same mark for all": [
+     1970,
+     1970,
+     2100
+    ],
+    "five points down": [
+     1760,
+     1760,
+     2100
+    ],
+    "a mark of its own": [
+     1281,
+     1281,
+     2100
+    ],
+    "with one repeat": [
+     1794,
+     1921,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     2012,
+     2047,
+     2100
+    ]
+   },
+   "1 point every week, week 1": {
+    "watchtower": [
+     125,
+     405,
+     2100
+    ],
+    "same mark for all": [
+     699,
+     699,
+     2100
+    ],
+    "five points down": [
+     93,
+     93,
+     2100
+    ],
+    "a mark of its own": [
+     19,
+     19,
+     2100
+    ]
+   },
+   "1 point every week, week 2": {
+    "watchtower": [
+     274,
+     580,
+     2100
+    ],
+    "same mark for all": [
+     831,
+     831,
+     2100
+    ],
+    "five points down": [
+     170,
+     170,
+     2100
+    ],
+    "a mark of its own": [
+     114,
+     114,
+     2100
+    ]
+   },
+   "1 point every week, week 3": {
+    "watchtower": [
+     544,
+     918,
+     2100
+    ],
+    "same mark for all": [
+     1001,
+     1001,
+     2100
+    ],
+    "five points down": [
+     339,
+     339,
+     2100
+    ],
+    "a mark of its own": [
+     327,
+     327,
+     2100
+    ]
+   },
+   "1 point every week, week 4": {
+    "watchtower": [
+     817,
+     1180,
+     2100
+    ],
+    "same mark for all": [
+     1225,
+     1225,
+     2100
+    ],
+    "five points down": [
+     633,
+     633,
+     2100
+    ],
+    "a mark of its own": [
+     559,
+     559,
+     2100
+    ]
+   },
+   "1 point every week, week 5": {
+    "watchtower": [
+     1041,
+     1339,
+     2100
+    ],
+    "same mark for all": [
+     1367,
+     1367,
+     2100
+    ],
+    "five points down": [
+     976,
+     976,
+     2100
+    ],
+    "a mark of its own": [
+     771,
+     771,
+     2100
+    ]
+   },
+   "1 point every week, week 6": {
+    "watchtower": [
+     1174,
+     1451,
+     2100
+    ],
+    "same mark for all": [
+     1561,
+     1561,
+     2100
+    ],
+    "five points down": [
+     1288,
+     1288,
+     2100
+    ],
+    "a mark of its own": [
+     938,
+     938,
+     2100
+    ]
+   },
+   "1 point every week, week 7": {
+    "watchtower": [
+     1275,
+     1519,
+     2100
+    ],
+    "same mark for all": [
+     1693,
+     1693,
+     2100
+    ],
+    "five points down": [
+     1549,
+     1549,
+     2100
+    ],
+    "a mark of its own": [
+     1118,
+     1118,
+     2100
+    ]
+   },
+   "1 point every week, week 8": {
+    "watchtower": [
+     1345,
+     1601,
+     2100
+    ],
+    "same mark for all": [
+     1847,
+     1847,
+     2100
+    ],
+    "five points down": [
+     1728,
+     1728,
+     2100
+    ],
+    "a mark of its own": [
+     1243,
+     1243,
+     2100
+    ]
+   },
+   "1 point every week, week 9": {
+    "watchtower": [
+     1401,
+     1675,
+     2100
+    ],
+    "same mark for all": [
+     1916,
+     1916,
+     2100
+    ],
+    "five points down": [
+     1813,
+     1813,
+     2100
+    ],
+    "a mark of its own": [
+     1268,
+     1268,
+     2100
+    ]
+   },
+   "1 point every week, week 10": {
+    "watchtower": [
+     1457,
+     1728,
+     2100
+    ],
+    "same mark for all": [
+     1965,
+     1965,
+     2100
+    ],
+    "five points down": [
+     1889,
+     1889,
+     2100
+    ],
+    "a mark of its own": [
+     1352,
+     1352,
+     2100
+    ]
+   },
+   "1 point every week, week 11": {
+    "watchtower": [
+     1525,
+     1831,
+     2100
+    ],
+    "same mark for all": [
+     2026,
+     2026,
+     2100
+    ],
+    "five points down": [
+     1957,
+     1957,
+     2100
+    ],
+    "a mark of its own": [
+     1422,
+     1422,
+     2100
+    ]
+   },
+   "1 point every week, week 12": {
+    "watchtower": [
+     1597,
+     1879,
+     2100
+    ],
+    "same mark for all": [
+     2017,
+     2017,
+     2100
+    ],
+    "five points down": [
+     1964,
+     1964,
+     2100
+    ],
+    "a mark of its own": [
+     1472,
+     1472,
+     2100
+    ]
+   }
+  },
+  "waver some": {
+   "unchanged": {
+    "watchtower": [
+     394,
+     1586,
+     25200
+    ],
+    "same mark for all": [
+     6963,
+     6963,
+     25200
+    ],
+    "five points down": [
+     1942,
+     1942,
+     25200
+    ],
+    "a mark of its own": [
+     424,
+     424,
+     25200
+    ],
+    "with one repeat": [
+     43,
+     92,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     69,
+     99,
+     2100
+    ]
+   },
+   "3 points, all over": {
+    "watchtower": [
+     402,
+     841,
+     2100
+    ],
+    "same mark for all": [
+     1019,
+     1019,
+     2100
+    ],
+    "five points down": [
+     506,
+     506,
+     2100
+    ],
+    "a mark of its own": [
+     416,
+     416,
+     2100
+    ],
+    "with one repeat": [
+     475,
+     645,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     708,
+     857,
+     2100
+    ]
+   },
+   "5 points, all over": {
+    "watchtower": [
+     786,
+     1237,
+     2100
+    ],
+    "same mark for all": [
+     1369,
+     1369,
+     2100
+    ],
+    "five points down": [
+     1004,
+     1004,
+     2100
+    ],
+    "a mark of its own": [
+     814,
+     814,
+     2100
+    ],
+    "with one repeat": [
+     886,
+     1065,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     1157,
+     1256,
+     2100
+    ]
+   },
+   "10 points, all over": {
+    "watchtower": [
+     1356,
+     1638,
+     2100
+    ],
+    "same mark for all": [
+     1956,
+     1956,
+     2100
+    ],
+    "five points down": [
+     1815,
+     1815,
+     2100
+    ],
+    "a mark of its own": [
+     1394,
+     1394,
+     2100
+    ],
+    "with one repeat": [
+     1422,
+     1545,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     1600,
+     1685,
+     2100
+    ]
+   },
+   "20 points, all over": {
+    "watchtower": [
+     1783,
+     1994,
+     2100
+    ],
+    "same mark for all": [
+     2087,
+     2087,
+     2100
+    ],
+    "five points down": [
+     2071,
+     2071,
+     2100
+    ],
+    "a mark of its own": [
+     1854,
+     1854,
+     2100
+    ],
+    "with one repeat": [
+     1864,
+     1937,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     1996,
+     2022,
+     2100
+    ]
+   },
+   "one kind, half of it": {
+    "watchtower": [
+     1054,
+     1390,
+     2100
+    ],
+    "same mark for all": [
+     1465,
+     1465,
+     2100
+    ],
+    "five points down": [
+     1005,
+     1005,
+     2100
+    ],
+    "a mark of its own": [
+     811,
+     811,
+     2100
+    ],
+    "with one repeat": [
+     1119,
+     1251,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     1344,
+     1436,
+     2100
+    ]
+   },
+   "one kind, all of it": {
+    "watchtower": [
+     1434,
+     1844,
+     2100
+    ],
+    "same mark for all": [
+     1965,
+     1965,
+     2100
+    ],
+    "five points down": [
+     1675,
+     1675,
+     2100
+    ],
+    "a mark of its own": [
+     1304,
+     1304,
+     2100
+    ],
+    "with one repeat": [
+     1583,
+     1811,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     1930,
+     1985,
+     2100
+    ]
+   },
+   "1 point every week, week 1": {
+    "watchtower": [
+     93,
+     342,
+     2100
+    ],
+    "same mark for all": [
+     688,
+     688,
+     2100
+    ],
+    "five points down": [
+     233,
+     233,
+     2100
+    ],
+    "a mark of its own": [
+     98,
+     98,
+     2100
+    ]
+   },
+   "1 point every week, week 2": {
+    "watchtower": [
+     174,
+     454,
+     2100
+    ],
+    "same mark for all": [
+     838,
+     838,
+     2100
+    ],
+    "five points down": [
+     350,
+     350,
+     2100
+    ],
+    "a mark of its own": [
+     241,
+     241,
+     2100
+    ]
+   },
+   "1 point every week, week 3": {
+    "watchtower": [
+     299,
+     685,
+     2100
+    ],
+    "same mark for all": [
+     1019,
+     1019,
+     2100
+    ],
+    "five points down": [
+     527,
+     527,
+     2100
+    ],
+    "a mark of its own": [
+     413,
+     413,
+     2100
+    ]
+   },
+   "1 point every week, week 4": {
+    "watchtower": [
+     525,
+     956,
+     2100
+    ],
+    "same mark for all": [
+     1211,
+     1211,
+     2100
+    ],
+    "five points down": [
+     760,
+     760,
+     2100
+    ],
+    "a mark of its own": [
+     617,
+     617,
+     2100
+    ]
+   },
+   "1 point every week, week 5": {
+    "watchtower": [
+     749,
+     1161,
+     2100
+    ],
+    "same mark for all": [
+     1376,
+     1376,
+     2100
+    ],
+    "five points down": [
+     1042,
+     1042,
+     2100
+    ],
+    "a mark of its own": [
+     811,
+     811,
+     2100
+    ]
+   },
+   "1 point every week, week 6": {
+    "watchtower": [
+     968,
+     1295,
+     2100
+    ],
+    "same mark for all": [
+     1549,
+     1549,
+     2100
+    ],
+    "five points down": [
+     1257,
+     1257,
+     2100
+    ],
+    "a mark of its own": [
+     975,
+     975,
+     2100
+    ]
+   },
+   "1 point every week, week 7": {
+    "watchtower": [
+     1105,
+     1410,
+     2100
+    ],
+    "same mark for all": [
+     1692,
+     1692,
+     2100
+    ],
+    "five points down": [
+     1458,
+     1458,
+     2100
+    ],
+    "a mark of its own": [
+     1104,
+     1104,
+     2100
+    ]
+   },
+   "1 point every week, week 8": {
+    "watchtower": [
+     1219,
+     1508,
+     2100
+    ],
+    "same mark for all": [
+     1837,
+     1837,
+     2100
+    ],
+    "five points down": [
+     1614,
+     1614,
+     2100
+    ],
+    "a mark of its own": [
+     1238,
+     1238,
+     2100
+    ]
+   },
+   "1 point every week, week 9": {
+    "watchtower": [
+     1304,
+     1583,
+     2100
+    ],
+    "same mark for all": [
+     1933,
+     1933,
+     2100
+    ],
+    "five points down": [
+     1752,
+     1752,
+     2100
+    ],
+    "a mark of its own": [
+     1319,
+     1319,
+     2100
+    ]
+   },
+   "1 point every week, week 10": {
+    "watchtower": [
+     1353,
+     1615,
+     2100
+    ],
+    "same mark for all": [
+     1968,
+     1968,
+     2100
+    ],
+    "five points down": [
+     1806,
+     1806,
+     2100
+    ],
+    "a mark of its own": [
+     1373,
+     1373,
+     2100
+    ]
+   },
+   "1 point every week, week 11": {
+    "watchtower": [
+     1419,
+     1670,
+     2100
+    ],
+    "same mark for all": [
+     2013,
+     2013,
+     2100
+    ],
+    "five points down": [
+     1878,
+     1878,
+     2100
+    ],
+    "a mark of its own": [
+     1455,
+     1455,
+     2100
+    ]
+   },
+   "1 point every week, week 12": {
+    "watchtower": [
+     1467,
+     1714,
+     2100
+    ],
+    "same mark for all": [
+     2029,
+     2029,
+     2100
+    ],
+    "five points down": [
+     1915,
+     1915,
+     2100
+    ],
+    "a mark of its own": [
+     1476,
+     1476,
+     2100
+    ]
+   }
+  },
+  "waver a lot": {
+   "unchanged": {
+    "watchtower": [
+     478,
+     1892,
+     25200
+    ],
+    "same mark for all": [
+     7005,
+     7005,
+     25200
+    ],
+    "five points down": [
+     2580,
+     2580,
+     25200
+    ],
+    "a mark of its own": [
+     902,
+     902,
+     25200
+    ],
+    "with one repeat": [
+     62,
+     102,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     73,
+     108,
+     2100
+    ]
+   },
+   "3 points, all over": {
+    "watchtower": [
+     337,
+     779,
+     2100
+    ],
+    "same mark for all": [
+     1020,
+     1020,
+     2100
+    ],
+    "five points down": [
+     577,
+     577,
+     2100
+    ],
+    "a mark of its own": [
+     455,
+     455,
+     2100
+    ],
+    "with one repeat": [
+     413,
+     566,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     611,
+     759,
+     2100
+    ]
+   },
+   "5 points, all over": {
+    "watchtower": [
+     732,
+     1194,
+     2100
+    ],
+    "same mark for all": [
+     1383,
+     1383,
+     2100
+    ],
+    "five points down": [
+     1040,
+     1040,
+     2100
+    ],
+    "a mark of its own": [
+     847,
+     847,
+     2100
+    ],
+    "with one repeat": [
+     839,
+     1004,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     1117,
+     1236,
+     2100
+    ]
+   },
+   "10 points, all over": {
+    "watchtower": [
+     1326,
+     1599,
+     2100
+    ],
+    "same mark for all": [
+     1964,
+     1964,
+     2100
+    ],
+    "five points down": [
+     1796,
+     1796,
+     2100
+    ],
+    "a mark of its own": [
+     1411,
+     1411,
+     2100
+    ],
+    "with one repeat": [
+     1409,
+     1512,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     1519,
+     1615,
+     2100
+    ]
+   },
+   "20 points, all over": {
+    "watchtower": [
+     1752,
+     1955,
+     2100
+    ],
+    "same mark for all": [
+     2091,
+     2091,
+     2100
+    ],
+    "five points down": [
+     2058,
+     2058,
+     2100
+    ],
+    "a mark of its own": [
+     1843,
+     1843,
+     2100
+    ],
+    "with one repeat": [
+     1807,
+     1887,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     1966,
+     2016,
+     2100
+    ]
+   },
+   "one kind, half of it": {
+    "watchtower": [
+     971,
+     1345,
+     2100
+    ],
+    "same mark for all": [
+     1444,
+     1444,
+     2100
+    ],
+    "five points down": [
+     1015,
+     1015,
+     2100
+    ],
+    "a mark of its own": [
+     836,
+     836,
+     2100
+    ],
+    "with one repeat": [
+     1128,
+     1256,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     1306,
+     1401,
+     2100
+    ]
+   },
+   "one kind, all of it": {
+    "watchtower": [
+     1456,
+     1810,
+     2100
+    ],
+    "same mark for all": [
+     1938,
+     1938,
+     2100
+    ],
+    "five points down": [
+     1609,
+     1609,
+     2100
+    ],
+    "a mark of its own": [
+     1329,
+     1329,
+     2100
+    ],
+    "with one repeat": [
+     1531,
+     1779,
+     2100
+    ],
+    "with one repeat and a bar of two runs": [
+     1898,
+     1936,
+     2100
+    ]
+   },
+   "1 point every week, week 1": {
+    "watchtower": [
+     108,
+     374,
+     2100
+    ],
+    "same mark for all": [
+     723,
+     723,
+     2100
+    ],
+    "five points down": [
+     306,
+     306,
+     2100
+    ],
+    "a mark of its own": [
+     166,
+     166,
+     2100
+    ]
+   },
+   "1 point every week, week 2": {
+    "watchtower": [
+     144,
+     432,
+     2100
+    ],
+    "same mark for all": [
+     842,
+     842,
+     2100
+    ],
+    "five points down": [
+     365,
+     365,
+     2100
+    ],
+    "a mark of its own": [
+     295,
+     295,
+     2100
+    ]
+   },
+   "1 point every week, week 3": {
+    "watchtower": [
+     304,
+     634,
+     2100
+    ],
+    "same mark for all": [
+     1022,
+     1022,
+     2100
+    ],
+    "five points down": [
+     586,
+     586,
+     2100
+    ],
+    "a mark of its own": [
+     482,
+     482,
+     2100
+    ]
+   },
+   "1 point every week, week 4": {
+    "watchtower": [
+     475,
+     856,
+     2100
+    ],
+    "same mark for all": [
+     1166,
+     1166,
+     2100
+    ],
+    "five points down": [
+     758,
+     758,
+     2100
+    ],
+    "a mark of its own": [
+     638,
+     638,
+     2100
+    ]
+   },
+   "1 point every week, week 5": {
+    "watchtower": [
+     667,
+     1081,
+     2100
+    ],
+    "same mark for all": [
+     1379,
+     1379,
+     2100
+    ],
+    "five points down": [
+     1018,
+     1018,
+     2100
+    ],
+    "a mark of its own": [
+     833,
+     833,
+     2100
+    ]
+   },
+   "1 point every week, week 6": {
+    "watchtower": [
+     874,
+     1236,
+     2100
+    ],
+    "same mark for all": [
+     1573,
+     1573,
+     2100
+    ],
+    "five points down": [
+     1276,
+     1276,
+     2100
+    ],
+    "a mark of its own": [
+     996,
+     996,
+     2100
+    ]
+   },
+   "1 point every week, week 7": {
+    "watchtower": [
+     1032,
+     1368,
+     2100
+    ],
+    "same mark for all": [
+     1711,
+     1711,
+     2100
+    ],
+    "five points down": [
+     1450,
+     1450,
+     2100
+    ],
+    "a mark of its own": [
+     1146,
+     1146,
+     2100
+    ]
+   },
+   "1 point every week, week 8": {
+    "watchtower": [
+     1186,
+     1472,
+     2100
+    ],
+    "same mark for all": [
+     1852,
+     1852,
+     2100
+    ],
+    "five points down": [
+     1633,
+     1633,
+     2100
+    ],
+    "a mark of its own": [
+     1256,
+     1256,
+     2100
+    ]
+   },
+   "1 point every week, week 9": {
+    "watchtower": [
+     1279,
+     1546,
+     2100
+    ],
+    "same mark for all": [
+     1935,
+     1935,
+     2100
+    ],
+    "five points down": [
+     1738,
+     1738,
+     2100
+    ],
+    "a mark of its own": [
+     1347,
+     1347,
+     2100
+    ]
+   },
+   "1 point every week, week 10": {
+    "watchtower": [
+     1345,
+     1601,
+     2100
+    ],
+    "same mark for all": [
+     1980,
+     1980,
+     2100
+    ],
+    "five points down": [
+     1806,
+     1806,
+     2100
+    ],
+    "a mark of its own": [
+     1419,
+     1419,
+     2100
+    ]
+   },
+   "1 point every week, week 11": {
+    "watchtower": [
+     1417,
+     1648,
+     2100
+    ],
+    "same mark for all": [
+     1999,
+     1999,
+     2100
+    ],
+    "five points down": [
+     1853,
+     1853,
+     2100
+    ],
+    "a mark of its own": [
+     1480,
+     1480,
+     2100
+    ]
+   },
+   "1 point every week, week 12": {
+    "watchtower": [
+     1464,
+     1715,
+     2100
+    ],
+    "same mark for all": [
+     2039,
+     2039,
+     2100
+    ],
+    "five points down": [
+     1917,
+     1917,
+     2100
+    ],
+    "a mark of its own": [
+     1540,
+     1540,
+     2100
+    ]
+   }
+  },
+  "requests, lab": {
+   "unchanged": {
+    "watchtower": [
+     187,
+     703,
+     10800
+    ],
+    "same mark for all": [
+     1642,
+     1642,
+     10800
+    ],
+    "five points down": [
+     81,
+     81,
+     10800
+    ],
+    "a mark of its own": [
+     178,
+     178,
+     10800
+    ],
+    "with one repeat": [
+     24,
+     37,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     23,
+     37,
+     900
+    ]
+   },
+   "3 points, all over": {
+    "watchtower": [
+     242,
+     505,
+     900
+    ],
+    "same mark for all": [
+     673,
+     673,
+     900
+    ],
+    "five points down": [
+     144,
+     144,
+     900
+    ],
+    "a mark of its own": [
+     177,
+     177,
+     900
+    ],
+    "with one repeat": [
+     302,
+     401,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     440,
+     528,
+     900
+    ]
+   },
+   "5 points, all over": {
+    "watchtower": [
+     549,
+     737,
+     900
+    ],
+    "same mark for all": [
+     842,
+     842,
+     900
+    ],
+    "five points down": [
+     447,
+     447,
+     900
+    ],
+    "a mark of its own": [
+     492,
+     492,
+     900
+    ],
+    "with one repeat": [
+     607,
+     687,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     742,
+     779,
+     900
+    ]
+   },
+   "10 points, all over": {
+    "watchtower": [
+     873,
+     894,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     876,
+     876,
+     900
+    ],
+    "a mark of its own": [
+     877,
+     877,
+     900
+    ],
+    "with one repeat": [
+     884,
+     890,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     900,
+     900,
+     900
+    ]
+   },
+   "20 points, all over": {
+    "watchtower": [
+     900,
+     900,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     900,
+     900,
+     900
+    ],
+    "a mark of its own": [
+     900,
+     900,
+     900
+    ],
+    "with one repeat": [
+     900,
+     900,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     900,
+     900,
+     900
+    ]
+   },
+   "one kind, half of it": {
+    "watchtower": [
+     586,
+     756,
+     900
+    ],
+    "same mark for all": [
+     694,
+     694,
+     900
+    ],
+    "five points down": [
+     277,
+     277,
+     900
+    ],
+    "a mark of its own": [
+     323,
+     323,
+     900
+    ],
+    "with one repeat": [
+     668,
+     727,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     795,
+     820,
+     900
+    ]
+   },
+   "one kind, all of it": {
+    "watchtower": [
+     894,
+     900,
+     900
+    ],
+    "same mark for all": [
+     881,
+     881,
+     900
+    ],
+    "five points down": [
+     654,
+     654,
+     900
+    ],
+    "a mark of its own": [
+     682,
+     682,
+     900
+    ],
+    "with one repeat": [
+     899,
+     900,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     900,
+     900,
+     900
+    ]
+   },
+   "1 point every week, week 1": {
+    "watchtower": [
+     74,
+     210,
+     900
+    ],
+    "same mark for all": [
+     308,
+     308,
+     900
+    ],
+    "five points down": [
+     30,
+     30,
+     900
+    ],
+    "a mark of its own": [
+     44,
+     44,
+     900
+    ]
+   },
+   "1 point every week, week 2": {
+    "watchtower": [
+     117,
+     277,
+     900
+    ],
+    "same mark for all": [
+     501,
+     501,
+     900
+    ],
+    "five points down": [
+     64,
+     64,
+     900
+    ],
+    "a mark of its own": [
+     99,
+     99,
+     900
+    ]
+   },
+   "1 point every week, week 3": {
+    "watchtower": [
+     216,
+     419,
+     900
+    ],
+    "same mark for all": [
+     659,
+     659,
+     900
+    ],
+    "five points down": [
+     144,
+     144,
+     900
+    ],
+    "a mark of its own": [
+     198,
+     198,
+     900
+    ]
+   },
+   "1 point every week, week 4": {
+    "watchtower": [
+     362,
+     574,
+     900
+    ],
+    "same mark for all": [
+     786,
+     786,
+     900
+    ],
+    "five points down": [
+     272,
+     272,
+     900
+    ],
+    "a mark of its own": [
+     322,
+     322,
+     900
+    ]
+   },
+   "1 point every week, week 5": {
+    "watchtower": [
+     511,
+     708,
+     900
+    ],
+    "same mark for all": [
+     846,
+     846,
+     900
+    ],
+    "five points down": [
+     429,
+     429,
+     900
+    ],
+    "a mark of its own": [
+     489,
+     489,
+     900
+    ]
+   },
+   "1 point every week, week 6": {
+    "watchtower": [
+     640,
+     790,
+     900
+    ],
+    "same mark for all": [
+     879,
+     879,
+     900
+    ],
+    "five points down": [
+     570,
+     570,
+     900
+    ],
+    "a mark of its own": [
+     596,
+     596,
+     900
+    ]
+   },
+   "1 point every week, week 7": {
+    "watchtower": [
+     749,
+     839,
+     900
+    ],
+    "same mark for all": [
+     895,
+     895,
+     900
+    ],
+    "five points down": [
+     719,
+     719,
+     900
+    ],
+    "a mark of its own": [
+     730,
+     730,
+     900
+    ]
+   },
+   "1 point every week, week 8": {
+    "watchtower": [
+     812,
+     868,
+     900
+    ],
+    "same mark for all": [
+     898,
+     898,
+     900
+    ],
+    "five points down": [
+     795,
+     795,
+     900
+    ],
+    "a mark of its own": [
+     795,
+     795,
+     900
+    ]
+   },
+   "1 point every week, week 9": {
+    "watchtower": [
+     854,
+     886,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     840,
+     840,
+     900
+    ],
+    "a mark of its own": [
+     841,
+     841,
+     900
+    ]
+   },
+   "1 point every week, week 10": {
+    "watchtower": [
+     885,
+     897,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     876,
+     876,
+     900
+    ],
+    "a mark of its own": [
+     874,
+     874,
+     900
+    ]
+   },
+   "1 point every week, week 11": {
+    "watchtower": [
+     892,
+     897,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     888,
+     888,
+     900
+    ],
+    "a mark of its own": [
+     889,
+     889,
+     900
+    ]
+   },
+   "1 point every week, week 12": {
+    "watchtower": [
+     899,
+     900,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     895,
+     895,
+     900
+    ],
+    "a mark of its own": [
+     893,
+     893,
+     900
+    ]
+   }
+  },
+  "sop, lab": {
+   "unchanged": {
+    "watchtower": [
+     158,
+     749,
+     10800
+    ],
+    "same mark for all": [
+     349,
+     349,
+     10800
+    ],
+    "five points down": [
+     59,
+     59,
+     10800
+    ],
+    "a mark of its own": [
+     156,
+     156,
+     10800
+    ],
+    "with one repeat": [
+     23,
+     45,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     31,
+     47,
+     900
+    ]
+   },
+   "3 points, all over": {
+    "watchtower": [
+     280,
+     520,
+     900
+    ],
+    "same mark for all": [
+     427,
+     427,
+     900
+    ],
+    "five points down": [
+     132,
+     132,
+     900
+    ],
+    "a mark of its own": [
+     173,
+     173,
+     900
+    ],
+    "with one repeat": [
+     322,
+     426,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     509,
+     580,
+     900
+    ]
+   },
+   "5 points, all over": {
+    "watchtower": [
+     547,
+     771,
+     900
+    ],
+    "same mark for all": [
+     724,
+     724,
+     900
+    ],
+    "five points down": [
+     394,
+     394,
+     900
+    ],
+    "a mark of its own": [
+     419,
+     419,
+     900
+    ],
+    "with one repeat": [
+     621,
+     702,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     801,
+     821,
+     900
+    ]
+   },
+   "10 points, all over": {
+    "watchtower": [
+     880,
+     897,
+     900
+    ],
+    "same mark for all": [
+     899,
+     899,
+     900
+    ],
+    "five points down": [
+     869,
+     869,
+     900
+    ],
+    "a mark of its own": [
+     864,
+     864,
+     900
+    ],
+    "with one repeat": [
+     893,
+     898,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     899,
+     899,
+     900
+    ]
+   },
+   "20 points, all over": {
+    "watchtower": [
+     900,
+     900,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     900,
+     900,
+     900
+    ],
+    "a mark of its own": [
+     900,
+     900,
+     900
+    ],
+    "with one repeat": [
+     900,
+     900,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     900,
+     900,
+     900
+    ]
+   },
+   "one kind, half of it": {
+    "watchtower": [
+     668,
+     813,
+     900
+    ],
+    "same mark for all": [
+     655,
+     655,
+     900
+    ],
+    "five points down": [
+     396,
+     396,
+     900
+    ],
+    "a mark of its own": [
+     431,
+     431,
+     900
+    ],
+    "with one repeat": [
+     732,
+     786,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     818,
+     835,
+     900
+    ]
+   },
+   "one kind, all of it": {
+    "watchtower": [
+     900,
+     900,
+     900
+    ],
+    "same mark for all": [
+     892,
+     892,
+     900
+    ],
+    "five points down": [
+     797,
+     797,
+     900
+    ],
+    "a mark of its own": [
+     794,
+     794,
+     900
+    ],
+    "with one repeat": [
+     900,
+     900,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     900,
+     900,
+     900
+    ]
+   },
+   "1 point every week, week 1": {
+    "watchtower": [
+     52,
+     191,
+     900
+    ],
+    "same mark for all": [
+     103,
+     103,
+     900
+    ],
+    "five points down": [
+     20,
+     20,
+     900
+    ],
+    "a mark of its own": [
+     34,
+     34,
+     900
+    ]
+   },
+   "1 point every week, week 2": {
+    "watchtower": [
+     90,
+     249,
+     900
+    ],
+    "same mark for all": [
+     211,
+     211,
+     900
+    ],
+    "five points down": [
+     46,
+     46,
+     900
+    ],
+    "a mark of its own": [
+     71,
+     71,
+     900
+    ]
+   },
+   "1 point every week, week 3": {
+    "watchtower": [
+     220,
+     443,
+     900
+    ],
+    "same mark for all": [
+     442,
+     442,
+     900
+    ],
+    "five points down": [
+     148,
+     148,
+     900
+    ],
+    "a mark of its own": [
+     185,
+     185,
+     900
+    ]
+   },
+   "1 point every week, week 4": {
+    "watchtower": [
+     364,
+     629,
+     900
+    ],
+    "same mark for all": [
+     601,
+     601,
+     900
+    ],
+    "five points down": [
+     239,
+     239,
+     900
+    ],
+    "a mark of its own": [
+     293,
+     293,
+     900
+    ]
+   },
+   "1 point every week, week 5": {
+    "watchtower": [
+     528,
+     756,
+     900
+    ],
+    "same mark for all": [
+     725,
+     725,
+     900
+    ],
+    "five points down": [
+     394,
+     394,
+     900
+    ],
+    "a mark of its own": [
+     428,
+     428,
+     900
+    ]
+   },
+   "1 point every week, week 6": {
+    "watchtower": [
+     673,
+     831,
+     900
+    ],
+    "same mark for all": [
+     802,
+     802,
+     900
+    ],
+    "five points down": [
+     562,
+     562,
+     900
+    ],
+    "a mark of its own": [
+     574,
+     574,
+     900
+    ]
+   },
+   "1 point every week, week 7": {
+    "watchtower": [
+     783,
+     876,
+     900
+    ],
+    "same mark for all": [
+     855,
+     855,
+     900
+    ],
+    "five points down": [
+     689,
+     689,
+     900
+    ],
+    "a mark of its own": [
+     700,
+     700,
+     900
+    ]
+   },
+   "1 point every week, week 8": {
+    "watchtower": [
+     854,
+     890,
+     900
+    ],
+    "same mark for all": [
+     882,
+     882,
+     900
+    ],
+    "five points down": [
+     787,
+     787,
+     900
+    ],
+    "a mark of its own": [
+     791,
+     791,
+     900
+    ]
+   },
+   "1 point every week, week 9": {
+    "watchtower": [
+     874,
+     898,
+     900
+    ],
+    "same mark for all": [
+     896,
+     896,
+     900
+    ],
+    "five points down": [
+     823,
+     823,
+     900
+    ],
+    "a mark of its own": [
+     818,
+     818,
+     900
+    ]
+   },
+   "1 point every week, week 10": {
+    "watchtower": [
+     892,
+     899,
+     900
+    ],
+    "same mark for all": [
+     898,
+     898,
+     900
+    ],
+    "five points down": [
+     866,
+     866,
+     900
+    ],
+    "a mark of its own": [
+     864,
+     864,
+     900
+    ]
+   },
+   "1 point every week, week 11": {
+    "watchtower": [
+     895,
+     900,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     876,
+     876,
+     900
+    ],
+    "a mark of its own": [
+     875,
+     875,
+     900
+    ]
+   },
+   "1 point every week, week 12": {
+    "watchtower": [
+     900,
+     900,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     889,
+     889,
+     900
+    ],
+    "a mark of its own": [
+     885,
+     885,
+     900
+    ]
+   }
+  },
+  "triage, lab": {
+   "unchanged": {
+    "watchtower": [
+     256,
+     921,
+     10800
+    ],
+    "same mark for all": [
+     0,
+     0,
+     10800
+    ],
+    "five points down": [
+     6,
+     6,
+     10800
+    ],
+    "a mark of its own": [
+     303,
+     303,
+     10800
+    ],
+    "with one repeat": [
+     18,
+     44,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     30,
+     49,
+     900
+    ]
+   },
+   "3 points, all over": {
+    "watchtower": [
+     487,
+     695,
+     900
+    ],
+    "same mark for all": [
+     9,
+     9,
+     900
+    ],
+    "five points down": [
+     90,
+     90,
+     900
+    ],
+    "a mark of its own": [
+     486,
+     486,
+     900
+    ],
+    "with one repeat": [
+     563,
+     638,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     718,
+     759,
+     900
+    ]
+   },
+   "5 points, all over": {
+    "watchtower": [
+     767,
+     856,
+     900
+    ],
+    "same mark for all": [
+     179,
+     179,
+     900
+    ],
+    "five points down": [
+     434,
+     434,
+     900
+    ],
+    "a mark of its own": [
+     793,
+     793,
+     900
+    ],
+    "with one repeat": [
+     824,
+     856,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     870,
+     880,
+     900
+    ]
+   },
+   "10 points, all over": {
+    "watchtower": [
+     900,
+     900,
+     900
+    ],
+    "same mark for all": [
+     875,
+     875,
+     900
+    ],
+    "five points down": [
+     899,
+     899,
+     900
+    ],
+    "a mark of its own": [
+     900,
+     900,
+     900
+    ],
+    "with one repeat": [
+     900,
+     900,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     900,
+     900,
+     900
+    ]
+   },
+   "20 points, all over": {
+    "watchtower": [
+     900,
+     900,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     900,
+     900,
+     900
+    ],
+    "a mark of its own": [
+     900,
+     900,
+     900
+    ],
+    "with one repeat": [
+     900,
+     900,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     900,
+     900,
+     900
+    ]
+   },
+   "one kind, half of it": {
+    "watchtower": [
+     802,
+     867,
+     900
+    ],
+    "same mark for all": [
+     345,
+     345,
+     900
+    ],
+    "five points down": [
+     456,
+     456,
+     900
+    ],
+    "a mark of its own": [
+     705,
+     705,
+     900
+    ],
+    "with one repeat": [
+     847,
+     869,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     879,
+     881,
+     900
+    ]
+   },
+   "one kind, all of it": {
+    "watchtower": [
+     900,
+     900,
+     900
+    ],
+    "same mark for all": [
+     729,
+     729,
+     900
+    ],
+    "five points down": [
+     775,
+     775,
+     900
+    ],
+    "a mark of its own": [
+     865,
+     865,
+     900
+    ],
+    "with one repeat": [
+     900,
+     900,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     900,
+     900,
+     900
+    ]
+   },
+   "1 point every week, week 1": {
+    "watchtower": [
+     113,
+     297,
+     900
+    ],
+    "same mark for all": [
+     0,
+     0,
+     900
+    ],
+    "five points down": [
+     3,
+     3,
+     900
+    ],
+    "a mark of its own": [
+     99,
+     99,
+     900
+    ]
+   },
+   "1 point every week, week 2": {
+    "watchtower": [
+     238,
+     448,
+     900
+    ],
+    "same mark for all": [
+     2,
+     2,
+     900
+    ],
+    "five points down": [
+     20,
+     20,
+     900
+    ],
+    "a mark of its own": [
+     263,
+     263,
+     900
+    ]
+   },
+   "1 point every week, week 3": {
+    "watchtower": [
+     430,
+     632,
+     900
+    ],
+    "same mark for all": [
+     11,
+     11,
+     900
+    ],
+    "five points down": [
+     89,
+     89,
+     900
+    ],
+    "a mark of its own": [
+     458,
+     458,
+     900
+    ]
+   },
+   "1 point every week, week 4": {
+    "watchtower": [
+     623,
+     778,
+     900
+    ],
+    "same mark for all": [
+     58,
+     58,
+     900
+    ],
+    "five points down": [
+     238,
+     238,
+     900
+    ],
+    "a mark of its own": [
+     664,
+     664,
+     900
+    ]
+   },
+   "1 point every week, week 5": {
+    "watchtower": [
+     754,
+     846,
+     900
+    ],
+    "same mark for all": [
+     166,
+     166,
+     900
+    ],
+    "five points down": [
+     439,
+     439,
+     900
+    ],
+    "a mark of its own": [
+     768,
+     768,
+     900
+    ]
+   },
+   "1 point every week, week 6": {
+    "watchtower": [
+     840,
+     892,
+     900
+    ],
+    "same mark for all": [
+     375,
+     375,
+     900
+    ],
+    "five points down": [
+     653,
+     653,
+     900
+    ],
+    "a mark of its own": [
+     858,
+     858,
+     900
+    ]
+   },
+   "1 point every week, week 7": {
+    "watchtower": [
+     871,
+     897,
+     900
+    ],
+    "same mark for all": [
+     532,
+     532,
+     900
+    ],
+    "five points down": [
+     758,
+     758,
+     900
+    ],
+    "a mark of its own": [
+     878,
+     878,
+     900
+    ]
+   },
+   "1 point every week, week 8": {
+    "watchtower": [
+     889,
+     899,
+     900
+    ],
+    "same mark for all": [
+     728,
+     728,
+     900
+    ],
+    "five points down": [
+     839,
+     839,
+     900
+    ],
+    "a mark of its own": [
+     890,
+     890,
+     900
+    ]
+   },
+   "1 point every week, week 9": {
+    "watchtower": [
+     898,
+     900,
+     900
+    ],
+    "same mark for all": [
+     826,
+     826,
+     900
+    ],
+    "five points down": [
+     883,
+     883,
+     900
+    ],
+    "a mark of its own": [
+     900,
+     900,
+     900
+    ]
+   },
+   "1 point every week, week 10": {
+    "watchtower": [
+     900,
+     900,
+     900
+    ],
+    "same mark for all": [
+     867,
+     867,
+     900
+    ],
+    "five points down": [
+     892,
+     892,
+     900
+    ],
+    "a mark of its own": [
+     898,
+     898,
+     900
+    ]
+   },
+   "1 point every week, week 11": {
+    "watchtower": [
+     900,
+     900,
+     900
+    ],
+    "same mark for all": [
+     891,
+     891,
+     900
+    ],
+    "five points down": [
+     900,
+     900,
+     900
+    ],
+    "a mark of its own": [
+     900,
+     900,
+     900
+    ]
+   },
+   "1 point every week, week 12": {
+    "watchtower": [
+     900,
+     900,
+     900
+    ],
+    "same mark for all": [
+     899,
+     899,
+     900
+    ],
+    "five points down": [
+     898,
+     898,
+     900
+    ],
+    "a mark of its own": [
+     900,
+     900,
+     900
+    ]
+   }
+  },
+  "second-brain, kept-aside questions": {
+   "unchanged": {
+    "watchtower": [
+     134,
+     607,
+     10800
+    ],
+    "same mark for all": [
+     8011,
+     8011,
+     10800
+    ],
+    "five points down": [
+     1618,
+     1618,
+     10800
+    ],
+    "a mark of its own": [
+     188,
+     188,
+     10800
+    ],
+    "with one repeat": [
+     15,
+     32,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     30,
+     41,
+     900
+    ]
+   },
+   "3 points, all over": {
+    "watchtower": [
+     47,
+     178,
+     900
+    ],
+    "same mark for all": [
+     790,
+     790,
+     900
+    ],
+    "five points down": [
+     291,
+     291,
+     900
+    ],
+    "a mark of its own": [
+     49,
+     49,
+     900
+    ],
+    "with one repeat": [
+     45,
+     76,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     97,
+     140,
+     900
+    ]
+   },
+   "5 points, all over": {
+    "watchtower": [
+     87,
+     249,
+     900
+    ],
+    "same mark for all": [
+     832,
+     832,
+     900
+    ],
+    "five points down": [
+     401,
+     401,
+     900
+    ],
+    "a mark of its own": [
+     80,
+     80,
+     900
+    ],
+    "with one repeat": [
+     104,
+     157,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     181,
+     249,
+     900
+    ]
+   },
+   "10 points, all over": {
+    "watchtower": [
+     238,
+     489,
+     900
+    ],
+    "same mark for all": [
+     886,
+     886,
+     900
+    ],
+    "five points down": [
+     654,
+     654,
+     900
+    ],
+    "a mark of its own": [
+     225,
+     225,
+     900
+    ],
+    "with one repeat": [
+     304,
+     420,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     426,
+     504,
+     900
+    ]
+   },
+   "20 points, all over": {
+    "watchtower": [
+     633,
+     797,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     870,
+     870,
+     900
+    ],
+    "a mark of its own": [
+     641,
+     641,
+     900
+    ],
+    "with one repeat": [
+     716,
+     769,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     805,
+     838,
+     900
+    ]
+   },
+   "one kind, half of it": {
+    "watchtower": [
+     48,
+     219,
+     900
+    ],
+    "same mark for all": [
+     823,
+     823,
+     900
+    ],
+    "five points down": [
+     336,
+     336,
+     900
+    ],
+    "a mark of its own": [
+     50,
+     50,
+     900
+    ],
+    "with one repeat": [
+     75,
+     141,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     155,
+     241,
+     900
+    ]
+   },
+   "one kind, all of it": {
+    "watchtower": [
+     150,
+     650,
+     900
+    ],
+    "same mark for all": [
+     898,
+     898,
+     900
+    ],
+    "five points down": [
+     602,
+     602,
+     900
+    ],
+    "a mark of its own": [
+     124,
+     124,
+     900
+    ],
+    "with one repeat": [
+     354,
+     615,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     731,
+     773,
+     900
+    ]
+   },
+   "1 point every week, week 1": {
+    "watchtower": [
+     10,
+     99,
+     900
+    ],
+    "same mark for all": [
+     722,
+     722,
+     900
+    ],
+    "five points down": [
+     200,
+     200,
+     900
+    ],
+    "a mark of its own": [
+     20,
+     20,
+     900
+    ]
+   },
+   "1 point every week, week 2": {
+    "watchtower": [
+     19,
+     85,
+     900
+    ],
+    "same mark for all": [
+     759,
+     759,
+     900
+    ],
+    "five points down": [
+     207,
+     207,
+     900
+    ],
+    "a mark of its own": [
+     38,
+     38,
+     900
+    ]
+   },
+   "1 point every week, week 3": {
+    "watchtower": [
+     29,
+     114,
+     900
+    ],
+    "same mark for all": [
+     784,
+     784,
+     900
+    ],
+    "five points down": [
+     293,
+     293,
+     900
+    ],
+    "a mark of its own": [
+     48,
+     48,
+     900
+    ]
+   },
+   "1 point every week, week 4": {
+    "watchtower": [
+     47,
+     153,
+     900
+    ],
+    "same mark for all": [
+     811,
+     811,
+     900
+    ],
+    "five points down": [
+     336,
+     336,
+     900
+    ],
+    "a mark of its own": [
+     46,
+     46,
+     900
+    ]
+   },
+   "1 point every week, week 5": {
+    "watchtower": [
+     70,
+     197,
+     900
+    ],
+    "same mark for all": [
+     843,
+     843,
+     900
+    ],
+    "five points down": [
+     421,
+     421,
+     900
+    ],
+    "a mark of its own": [
+     71,
+     71,
+     900
+    ]
+   },
+   "1 point every week, week 6": {
+    "watchtower": [
+     93,
+     249,
+     900
+    ],
+    "same mark for all": [
+     868,
+     868,
+     900
+    ],
+    "five points down": [
+     467,
+     467,
+     900
+    ],
+    "a mark of its own": [
+     100,
+     100,
+     900
+    ]
+   },
+   "1 point every week, week 7": {
+    "watchtower": [
+     115,
+     308,
+     900
+    ],
+    "same mark for all": [
+     870,
+     870,
+     900
+    ],
+    "five points down": [
+     519,
+     519,
+     900
+    ],
+    "a mark of its own": [
+     116,
+     116,
+     900
+    ]
+   },
+   "1 point every week, week 8": {
+    "watchtower": [
+     148,
+     352,
+     900
+    ],
+    "same mark for all": [
+     871,
+     871,
+     900
+    ],
+    "five points down": [
+     566,
+     566,
+     900
+    ],
+    "a mark of its own": [
+     148,
+     148,
+     900
+    ]
+   },
+   "1 point every week, week 9": {
+    "watchtower": [
+     204,
+     427,
+     900
+    ],
+    "same mark for all": [
+     880,
+     880,
+     900
+    ],
+    "five points down": [
+     625,
+     625,
+     900
+    ],
+    "a mark of its own": [
+     191,
+     191,
+     900
+    ]
+   },
+   "1 point every week, week 10": {
+    "watchtower": [
+     226,
+     469,
+     900
+    ],
+    "same mark for all": [
+     888,
+     888,
+     900
+    ],
+    "five points down": [
+     650,
+     650,
+     900
+    ],
+    "a mark of its own": [
+     220,
+     220,
+     900
+    ]
+   },
+   "1 point every week, week 11": {
+    "watchtower": [
+     303,
+     542,
+     900
+    ],
+    "same mark for all": [
+     893,
+     893,
+     900
+    ],
+    "five points down": [
+     702,
+     702,
+     900
+    ],
+    "a mark of its own": [
+     293,
+     293,
+     900
+    ]
+   },
+   "1 point every week, week 12": {
+    "watchtower": [
+     367,
+     588,
+     900
+    ],
+    "same mark for all": [
+     896,
+     896,
+     900
+    ],
+    "five points down": [
+     722,
+     722,
+     900
+    ],
+    "a mark of its own": [
+     328,
+     328,
+     900
+    ]
+   }
+  },
+  "on-call, sealed outages": {
+   "unchanged": {
+    "watchtower": [
+     126,
+     617,
+     10800
+    ],
+    "same mark for all": [
+     1,
+     1,
+     10800
+    ],
+    "five points down": [
+     32,
+     32,
+     10800
+    ],
+    "a mark of its own": [
+     194,
+     194,
+     10800
+    ],
+    "with one repeat": [
+     23,
+     40,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     18,
+     28,
+     900
+    ]
+   },
+   "3 points, all over": {
+    "watchtower": [
+     260,
+     500,
+     900
+    ],
+    "same mark for all": [
+     61,
+     61,
+     900
+    ],
+    "five points down": [
+     167,
+     167,
+     900
+    ],
+    "a mark of its own": [
+     244,
+     244,
+     900
+    ],
+    "with one repeat": [
+     313,
+     395,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     427,
+     521,
+     900
+    ]
+   },
+   "5 points, all over": {
+    "watchtower": [
+     505,
+     719,
+     900
+    ],
+    "same mark for all": [
+     295,
+     295,
+     900
+    ],
+    "five points down": [
+     464,
+     464,
+     900
+    ],
+    "a mark of its own": [
+     517,
+     517,
+     900
+    ],
+    "with one repeat": [
+     576,
+     657,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     740,
+     785,
+     900
+    ]
+   },
+   "10 points, all over": {
+    "watchtower": [
+     843,
+     890,
+     900
+    ],
+    "same mark for all": [
+     832,
+     832,
+     900
+    ],
+    "five points down": [
+     862,
+     862,
+     900
+    ],
+    "a mark of its own": [
+     857,
+     857,
+     900
+    ],
+    "with one repeat": [
+     876,
+     886,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     898,
+     899,
+     900
+    ]
+   },
+   "20 points, all over": {
+    "watchtower": [
+     900,
+     900,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     900,
+     900,
+     900
+    ],
+    "a mark of its own": [
+     900,
+     900,
+     900
+    ],
+    "with one repeat": [
+     900,
+     900,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     900,
+     900,
+     900
+    ]
+   },
+   "one kind, half of it": {
+    "watchtower": [
+     647,
+     790,
+     900
+    ],
+    "same mark for all": [
+     372,
+     372,
+     900
+    ],
+    "five points down": [
+     481,
+     481,
+     900
+    ],
+    "a mark of its own": [
+     519,
+     519,
+     900
+    ],
+    "with one repeat": [
+     714,
+     769,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     814,
+     835,
+     900
+    ]
+   },
+   "one kind, all of it": {
+    "watchtower": [
+     877,
+     898,
+     900
+    ],
+    "same mark for all": [
+     719,
+     719,
+     900
+    ],
+    "five points down": [
+     783,
+     783,
+     900
+    ],
+    "a mark of its own": [
+     796,
+     796,
+     900
+    ],
+    "with one repeat": [
+     897,
+     899,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     900,
+     900,
+     900
+    ]
+   },
+   "1 point every week, week 1": {
+    "watchtower": [
+     46,
+     174,
+     900
+    ],
+    "same mark for all": [
+     1,
+     1,
+     900
+    ],
+    "five points down": [
+     19,
+     19,
+     900
+    ],
+    "a mark of its own": [
+     50,
+     50,
+     900
+    ]
+   },
+   "1 point every week, week 2": {
+    "watchtower": [
+     94,
+     258,
+     900
+    ],
+    "same mark for all": [
+     19,
+     19,
+     900
+    ],
+    "five points down": [
+     69,
+     69,
+     900
+    ],
+    "a mark of its own": [
+     120,
+     120,
+     900
+    ]
+   },
+   "1 point every week, week 3": {
+    "watchtower": [
+     194,
+     408,
+     900
+    ],
+    "same mark for all": [
+     66,
+     66,
+     900
+    ],
+    "five points down": [
+     158,
+     158,
+     900
+    ],
+    "a mark of its own": [
+     238,
+     238,
+     900
+    ]
+   },
+   "1 point every week, week 4": {
+    "watchtower": [
+     340,
+     565,
+     900
+    ],
+    "same mark for all": [
+     173,
+     173,
+     900
+    ],
+    "five points down": [
+     309,
+     309,
+     900
+    ],
+    "a mark of its own": [
+     372,
+     372,
+     900
+    ]
+   },
+   "1 point every week, week 5": {
+    "watchtower": [
+     494,
+     704,
+     900
+    ],
+    "same mark for all": [
+     300,
+     300,
+     900
+    ],
+    "five points down": [
+     467,
+     467,
+     900
+    ],
+    "a mark of its own": [
+     504,
+     504,
+     900
+    ]
+   },
+   "1 point every week, week 6": {
+    "watchtower": [
+     627,
+     772,
+     900
+    ],
+    "same mark for all": [
+     450,
+     450,
+     900
+    ],
+    "five points down": [
+     581,
+     581,
+     900
+    ],
+    "a mark of its own": [
+     599,
+     599,
+     900
+    ]
+   },
+   "1 point every week, week 7": {
+    "watchtower": [
+     707,
+     823,
+     900
+    ],
+    "same mark for all": [
+     558,
+     558,
+     900
+    ],
+    "five points down": [
+     676,
+     676,
+     900
+    ],
+    "a mark of its own": [
+     687,
+     687,
+     900
+    ]
+   },
+   "1 point every week, week 8": {
+    "watchtower": [
+     782,
+     871,
+     900
+    ],
+    "same mark for all": [
+     714,
+     714,
+     900
+    ],
+    "five points down": [
+     777,
+     777,
+     900
+    ],
+    "a mark of its own": [
+     782,
+     782,
+     900
+    ]
+   },
+   "1 point every week, week 9": {
+    "watchtower": [
+     835,
+     888,
+     900
+    ],
+    "same mark for all": [
+     778,
+     778,
+     900
+    ],
+    "five points down": [
+     829,
+     829,
+     900
+    ],
+    "a mark of its own": [
+     827,
+     827,
+     900
+    ]
+   },
+   "1 point every week, week 10": {
+    "watchtower": [
+     861,
+     892,
+     900
+    ],
+    "same mark for all": [
+     839,
+     839,
+     900
+    ],
+    "five points down": [
+     858,
+     858,
+     900
+    ],
+    "a mark of its own": [
+     848,
+     848,
+     900
+    ]
+   },
+   "1 point every week, week 11": {
+    "watchtower": [
+     888,
+     896,
+     900
+    ],
+    "same mark for all": [
+     872,
+     872,
+     900
+    ],
+    "five points down": [
+     882,
+     882,
+     900
+    ],
+    "a mark of its own": [
+     877,
+     877,
+     900
+    ]
+   },
+   "1 point every week, week 12": {
+    "watchtower": [
+     893,
+     900,
+     900
+    ],
+    "same mark for all": [
+     881,
+     881,
+     900
+    ],
+    "five points down": [
+     889,
+     889,
+     900
+    ],
+    "a mark of its own": [
+     882,
+     882,
+     900
+    ]
+   }
+  },
+  "support, kept-aside customers": {
+   "unchanged": {
+    "watchtower": [
+     194,
+     752,
+     10800
+    ],
+    "same mark for all": [
+     9955,
+     9955,
+     10800
+    ],
+    "five points down": [
+     1910,
+     1910,
+     10800
+    ],
+    "a mark of its own": [
+     229,
+     229,
+     10800
+    ],
+    "with one repeat": [
+     22,
+     37,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     30,
+     44,
+     900
+    ]
+   },
+   "3 points, all over": {
+    "watchtower": [
+     57,
+     159,
+     900
+    ],
+    "same mark for all": [
+     876,
+     876,
+     900
+    ],
+    "five points down": [
+     320,
+     320,
+     900
+    ],
+    "a mark of its own": [
+     44,
+     44,
+     900
+    ],
+    "with one repeat": [
+     66,
+     115,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     109,
+     144,
+     900
+    ]
+   },
+   "5 points, all over": {
+    "watchtower": [
+     103,
+     281,
+     900
+    ],
+    "same mark for all": [
+     891,
+     891,
+     900
+    ],
+    "five points down": [
+     434,
+     434,
+     900
+    ],
+    "a mark of its own": [
+     78,
+     78,
+     900
+    ],
+    "with one repeat": [
+     125,
+     181,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     164,
+     233,
+     900
+    ]
+   },
+   "10 points, all over": {
+    "watchtower": [
+     269,
+     507,
+     900
+    ],
+    "same mark for all": [
+     898,
+     898,
+     900
+    ],
+    "five points down": [
+     688,
+     688,
+     900
+    ],
+    "a mark of its own": [
+     223,
+     223,
+     900
+    ],
+    "with one repeat": [
+     316,
+     410,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     449,
+     532,
+     900
+    ]
+   },
+   "20 points, all over": {
+    "watchtower": [
+     656,
+     813,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     880,
+     880,
+     900
+    ],
+    "a mark of its own": [
+     658,
+     658,
+     900
+    ],
+    "with one repeat": [
+     728,
+     782,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     825,
+     848,
+     900
+    ]
+   },
+   "one kind, half of it": {
+    "watchtower": [
+     59,
+     224,
+     900
+    ],
+    "same mark for all": [
+     886,
+     886,
+     900
+    ],
+    "five points down": [
+     352,
+     352,
+     900
+    ],
+    "a mark of its own": [
+     54,
+     54,
+     900
+    ],
+    "with one repeat": [
+     77,
+     138,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     144,
+     229,
+     900
+    ]
+   },
+   "one kind, all of it": {
+    "watchtower": [
+     130,
+     585,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     581,
+     581,
+     900
+    ],
+    "a mark of its own": [
+     102,
+     102,
+     900
+    ],
+    "with one repeat": [
+     319,
+     551,
+     900
+    ],
+    "with one repeat and a bar of two runs": [
+     691,
+     737,
+     900
+    ]
+   },
+   "1 point every week, week 1": {
+    "watchtower": [
+     24,
+     93,
+     900
+    ],
+    "same mark for all": [
+     837,
+     837,
+     900
+    ],
+    "five points down": [
+     192,
+     192,
+     900
+    ],
+    "a mark of its own": [
+     23,
+     23,
+     900
+    ]
+   },
+   "1 point every week, week 2": {
+    "watchtower": [
+     27,
+     101,
+     900
+    ],
+    "same mark for all": [
+     863,
+     863,
+     900
+    ],
+    "five points down": [
+     274,
+     274,
+     900
+    ],
+    "a mark of its own": [
+     35,
+     35,
+     900
+    ]
+   },
+   "1 point every week, week 3": {
+    "watchtower": [
+     46,
+     142,
+     900
+    ],
+    "same mark for all": [
+     869,
+     869,
+     900
+    ],
+    "five points down": [
+     322,
+     322,
+     900
+    ],
+    "a mark of its own": [
+     51,
+     51,
+     900
+    ]
+   },
+   "1 point every week, week 4": {
+    "watchtower": [
+     71,
+     184,
+     900
+    ],
+    "same mark for all": [
+     882,
+     882,
+     900
+    ],
+    "five points down": [
+     383,
+     383,
+     900
+    ],
+    "a mark of its own": [
+     69,
+     69,
+     900
+    ]
+   },
+   "1 point every week, week 5": {
+    "watchtower": [
+     88,
+     230,
+     900
+    ],
+    "same mark for all": [
+     889,
+     889,
+     900
+    ],
+    "five points down": [
+     445,
+     445,
+     900
+    ],
+    "a mark of its own": [
+     88,
+     88,
+     900
+    ]
+   },
+   "1 point every week, week 6": {
+    "watchtower": [
+     116,
+     272,
+     900
+    ],
+    "same mark for all": [
+     893,
+     893,
+     900
+    ],
+    "five points down": [
+     504,
+     504,
+     900
+    ],
+    "a mark of its own": [
+     106,
+     106,
+     900
+    ]
+   },
+   "1 point every week, week 7": {
+    "watchtower": [
+     145,
+     313,
+     900
+    ],
+    "same mark for all": [
+     896,
+     896,
+     900
+    ],
+    "five points down": [
+     552,
+     552,
+     900
+    ],
+    "a mark of its own": [
+     128,
+     128,
+     900
+    ]
+   },
+   "1 point every week, week 8": {
+    "watchtower": [
+     185,
+     388,
+     900
+    ],
+    "same mark for all": [
+     896,
+     896,
+     900
+    ],
+    "five points down": [
+     610,
+     610,
+     900
+    ],
+    "a mark of its own": [
+     174,
+     174,
+     900
+    ]
+   },
+   "1 point every week, week 9": {
+    "watchtower": [
+     226,
+     446,
+     900
+    ],
+    "same mark for all": [
+     899,
+     899,
+     900
+    ],
+    "five points down": [
+     636,
+     636,
+     900
+    ],
+    "a mark of its own": [
+     186,
+     186,
+     900
+    ]
+   },
+   "1 point every week, week 10": {
+    "watchtower": [
+     260,
+     490,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     687,
+     687,
+     900
+    ],
+    "a mark of its own": [
+     217,
+     217,
+     900
+    ]
+   },
+   "1 point every week, week 11": {
+    "watchtower": [
+     304,
+     542,
+     900
+    ],
+    "same mark for all": [
+     899,
+     899,
+     900
+    ],
+    "five points down": [
+     722,
+     722,
+     900
+    ],
+    "a mark of its own": [
+     262,
+     262,
+     900
+    ]
+   },
+   "1 point every week, week 12": {
+    "watchtower": [
+     353,
+     591,
+     900
+    ],
+    "same mark for all": [
+     900,
+     900,
+     900
+    ],
+    "five points down": [
+     752,
+     752,
+     900
+    ],
+    "a mark of its own": [
+     311,
+     311,
+     900
+    ]
+   }
+  }
+ },
+ "notice": {
+  "triage, own rows": 26,
+  "requests, lab": 7,
+  "sop, lab": 7,
+  "triage, lab": 5,
+  "second-brain, kept-aside questions": 24,
+  "on-call, sealed outages": 9,
+  "support, kept-aside customers": 23
+ }
+}

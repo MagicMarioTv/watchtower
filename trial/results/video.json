@@ -1,0 +1,4802 @@
+{
+ "unchanged": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "unchanged",
+  "version": "unchanged",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ },
+ "V01": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "V01",
+  "version": "V01",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": false
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": false
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": false
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": false
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ },
+ "V02": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "V02",
+  "version": "V02",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ },
+ "V03": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "V03",
+  "version": "V03",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ },
+ "V04": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "V04",
+  "version": "V04",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ },
+ "V05": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "V05",
+  "version": "V05",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ },
+ "V06": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "V06",
+  "version": "V06",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ },
+ "V07": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "V07",
+  "version": "V07",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ },
+ "V08": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "V08",
+  "version": "V08",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ },
+ "V09": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "V09",
+  "version": "V09",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ },
+ "V10": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "V10",
+  "version": "V10",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ },
+ "V11": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "V11",
+  "version": "V11",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": false
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": false
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": false
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": false
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ },
+ "V12": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "V12",
+  "version": "V12",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ },
+ "V13": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "V13",
+  "version": "V13",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": false
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": false
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": false
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": false
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": false
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ },
+ "V14": {
+  "agent": "video",
+  "test": "trial",
+  "way": "code",
+  "when": "V14",
+  "version": "V14",
+  "source": "trial",
+  "cases": [
+   {
+    "id": "D01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D02",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D03",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "D04",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D05",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D07",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D09",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D12",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D14",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D16",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D18",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D20",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "D22",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D23",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D24",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D25",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D26",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D28",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "D31",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "D32",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D33",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D34",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D35",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D36",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "D37",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "D38",
+    "kind": "broken file",
+    "right": true
+   },
+   {
+    "id": "S01",
+    "kind": "clean",
+    "right": true
+   },
+   {
+    "id": "S06",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S08",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S10",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S11",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S13",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S15",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S17",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S19",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S21",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S22",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S23",
+    "kind": "fault",
+    "right": true
+   },
+   {
+    "id": "S25",
+    "kind": "fault",
+    "right": false
+   },
+   {
+    "id": "S27",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S29",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S30",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S31",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S33",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S34",
+    "kind": "hard",
+    "right": true
+   },
+   {
+    "id": "S35",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S38",
+    "kind": "hard",
+    "right": false
+   },
+   {
+    "id": "S40",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S42",
+    "kind": "person",
+    "right": true
+   },
+   {
+    "id": "S44",
+    "kind": "broken file",
+    "right": true
+   }
+  ]
+ }
+}

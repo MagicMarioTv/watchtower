@@ -1,0 +1,7 @@
+{
+ "id": "R06",
+ "slip": true,
+ "what": "The request text is cut off after 80 characters before the AI sees it.",
+ "how_it_happens": "The form's list view hands out a short preview of the text, and somebody wired the preview into the agent instead of the full text.",
+ "guess": "many"
+}

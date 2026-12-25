@@ -1,0 +1,7 @@
+{
+ "id": "R07",
+ "slip": true,
+ "what": "The line that tells the AI whether the title is already live is missing from the prompt.",
+ "how_it_happens": "The block with the form fields was pasted again after an edit, and one line did not make it.",
+ "guess": "many"
+}

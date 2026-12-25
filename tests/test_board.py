@@ -1,0 +1,97 @@
+"""The records, the board and the page: nothing gets mixed up, dropped or guessed."""
+import json
+import re
+import tempfile
+import unittest
+from pathlib import Path
+
+from tower import board, compare, page, readers, records
+
+
+def run(agent="support", test="kept-aside customers", way="real", when="2026-01-01T00:00:00", right=45, total=50, **more):
+    return {"agent": agent, "test": test, "way": way, "when": when, "version": "1", "source": "test", "cases": [{"id": str(n), "kind": "return", "right": n < right} for n in range(total)], **more}
+
+
+def row(runs, name="support"):
+    return next(r for r in board.rows(runs) if r["id"] == name)
+
+
+class Records(unittest.TestCase):
+    def test_bad_records_are_named_and_not_guessed(self):
+        self.assertEqual(records.problems(run()), [])
+        self.assertTrue(records.problems({**run(), "way": "maybe"}))
+        self.assertTrue(records.problems({**run(), "counts": {"a": [1, 2]}}))
+        self.assertTrue(records.problems({**run(), "cases": [{"id": "1", "kind": "a", "right": 1}]}))
+        self.assertTrue(records.problems({k: v for k, v in run().items() if k != "cases"} | {"counts": {"a": [3, 2]}}))
+        twice = run()
+        twice["cases"].append(twice["cases"][0])
+        self.assertIn("the same case is in it twice", records.problems(twice))
+
+    def test_every_run_on_file_can_be_read(self):
+        good, bad = records.load_all()
+        self.assertEqual(bad, [])
+        self.assertGreaterEqual(len(good), 42)
+
+    def test_a_new_agent_only_has_to_write_the_shape(self):
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / "one.json").write_text(json.dumps(run(agent="ops", test="sealed days")), encoding="utf-8")
+            got = readers.standard(folder)
+        self.assertEqual(row(got, "ops")["real"][0]["right"], 45)
+
+
+class Board(unittest.TestCase):
+    def test_a_rehearsal_is_never_compared_with_a_real_run(self):
+        r = row([run(way="rehearsal", right=50), run(when="2026-01-02T00:00:00", right=20)])
+        self.assertEqual((r["light"], len(r["real"]), len(r["rehearsed"])), ("first", 1, 1))
+
+    def test_two_different_tests_are_never_compared(self):
+        r = row([run(right=50), run(test="another", when="2026-01-02T00:00:00", right=20)])
+        self.assertEqual({t["light"] for t in r["real"]}, {"first"})
+
+    def test_a_slip_in_any_test_shows_on_the_agent(self):
+        r = row([run(right=48), run(when="2026-01-02T00:00:00", right=25), run(test="another", right=300, total=300)])
+        self.assertEqual(r["light"], "slipping")
+        self.assertIn("48 of 50 to 25 of 50", r["real"][1]["why"])
+
+    def test_under_thirty_cases_is_called_a_sample(self):
+        r = row([run(right=9, total=10)])
+        self.assertEqual((r["light"], r["real"][0]["small"]), ("few", True))
+
+    def test_no_runs_means_no_data(self):
+        r = row([])
+        self.assertEqual(r["light"], "none")
+        self.assertTrue(r["no_data"])
+
+    def test_the_weakest_is_judged_on_real_scores_with_enough_cases(self):
+        rows = board.rows([run(right=9, total=10), run(agent="sop", test="lab", way="rehearsal", right=10), run(agent="triage", test="lab", right=40)])
+        self.assertEqual(board.weakest(rows)[0]["id"], "triage")
+
+    def test_likely_range(self):
+        low, high = compare.likely_range(9, 10)
+        self.assertAlmostEqual(low, 0.596, places=2)
+        self.assertAlmostEqual(high, 0.982, places=2)
+
+
+class Page(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        with tempfile.TemporaryDirectory() as folder:
+            cls.html = page.write(Path(folder) / "board.html").read_text(encoding="utf-8")
+
+    def test_nothing_is_left_blank_and_every_agent_is_there(self):
+        self.assertNotIn("{{", self.html)
+        for agent in records.agents():
+            self.assertIn(agent["name"], self.html)
+
+    def test_no_dashes_and_nothing_personal(self):
+        self.assertIsNone(re.search("[\u2013\u2014]", self.html))
+        self.assertIsNone(re.search(r"@|gmail|c:\\|/home/|/mnt/", re.sub(r"@media|@import|wdth,wght@", "", self.html), re.I))
+
+    def test_every_score_on_the_page_is_the_score_on_file(self):
+        for r in board.rows():
+            for t in r["real"] + r["rehearsed"]:
+                self.assertIn(f"<b>{t['right']} of {t['total']}</b>", self.html)
+
+
+if __name__ == "__main__":
+    unittest.main()

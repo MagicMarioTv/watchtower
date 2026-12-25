@@ -1,0 +1,126 @@
+{
+ "agent": "video",
+ "test": "real videos",
+ "way": "code",
+ "when": "2026-12-24T21:40:41",
+ "version": "63bc244",
+ "model": "",
+ "cases": [
+  {
+   "id": "X01",
+   "kind": "real video",
+   "right": true
+  },
+  {
+   "id": "X02",
+   "kind": "real video",
+   "right": true
+  },
+  {
+   "id": "X03",
+   "kind": "real video",
+   "right": true
+  },
+  {
+   "id": "X04",
+   "kind": "real video",
+   "right": true
+  },
+  {
+   "id": "X05",
+   "kind": "real video",
+   "right": false
+  },
+  {
+   "id": "X06",
+   "kind": "real video",
+   "right": false
+  },
+  {
+   "id": "X07",
+   "kind": "real video",
+   "right": true
+  },
+  {
+   "id": "X08",
+   "kind": "real video",
+   "right": true
+  },
+  {
+   "id": "X09",
+   "kind": "real video",
+   "right": true
+  },
+  {
+   "id": "X10",
+   "kind": "real video",
+   "right": false
+  },
+  {
+   "id": "X11",
+   "kind": "real video",
+   "right": false
+  },
+  {
+   "id": "X12",
+   "kind": "real video",
+   "right": false
+  },
+  {
+   "id": "SF01",
+   "kind": "real video with a planted fault",
+   "right": true
+  },
+  {
+   "id": "SF02",
+   "kind": "real video with a planted fault",
+   "right": true
+  },
+  {
+   "id": "SF03",
+   "kind": "real video with a planted fault",
+   "right": true
+  },
+  {
+   "id": "SF04",
+   "kind": "real video with a planted fault",
+   "right": true
+  },
+  {
+   "id": "SF05",
+   "kind": "real video with a planted fault",
+   "right": true
+  },
+  {
+   "id": "SF06",
+   "kind": "real video with a planted fault",
+   "right": true
+  },
+  {
+   "id": "SF07",
+   "kind": "real video with a planted fault",
+   "right": true
+  },
+  {
+   "id": "SF08",
+   "kind": "real video with a planted fault",
+   "right": true
+  },
+  {
+   "id": "SF09",
+   "kind": "real video with a planted fault",
+   "right": true
+  },
+  {
+   "id": "SF10",
+   "kind": "real video with a planted fault",
+   "right": true
+  },
+  {
+   "id": "SF12",
+   "kind": "real video with a planted fault",
+   "right": true
+  }
+ ],
+ "source": "video-quality-checker/real/runs/2026-12-25T024041Z_sealed.json"
+}

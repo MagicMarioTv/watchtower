@@ -1,0 +1,21 @@
+Classify this media operations request for a streaming content team and report the two facts below.
+
+request_type: new_delivery, redelivery_fix, metadata_correction, caption_subtitle or qc_escalation
+deadline_in_text: a date from the request text as YYYY-MM-DD, or none
+viewers_see: broken_or_wrong, cosmetic or nothing
+
+If a request contains more than one problem, classify the one that blocks delivery.
+
+Today's date: {{ $json.reference_date }}
+Calendar, starting today:
+{{ $json.calendar }}
+
+Requester: {{ $json.name }}
+Title / Asset ID: {{ $json.asset_id }}
+Platform: {{ $json.platform }}
+Already live: {{ $json.is_live }}
+Needed by: {{ $json.needed_by }}
+Request: {{ $json.details }}
+
+summary: one line, maximum 20 words.
+reasoning: one sentence naming the signal that decided the type.

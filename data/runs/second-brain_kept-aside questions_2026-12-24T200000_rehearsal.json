@@ -1,0 +1,231 @@
+{
+ "agent": "second-brain",
+ "test": "kept-aside questions",
+ "way": "rehearsal",
+ "when": "2026-12-24T20:00:00",
+ "version": "as built on December 24",
+ "model": "stand-ins",
+ "cases": [
+  {
+   "id": "K01",
+   "kind": "now",
+   "right": true
+  },
+  {
+   "id": "K02",
+   "kind": "now",
+   "right": true
+  },
+  {
+   "id": "K03",
+   "kind": "now",
+   "right": true
+  },
+  {
+   "id": "K04",
+   "kind": "now",
+   "right": true
+  },
+  {
+   "id": "K05",
+   "kind": "why",
+   "right": true
+  },
+  {
+   "id": "K06",
+   "kind": "why",
+   "right": true
+  },
+  {
+   "id": "K07",
+   "kind": "why",
+   "right": true
+  },
+  {
+   "id": "K08",
+   "kind": "why",
+   "right": true
+  },
+  {
+   "id": "K09",
+   "kind": "all",
+   "right": true
+  },
+  {
+   "id": "K10",
+   "kind": "all",
+   "right": true
+  },
+  {
+   "id": "K11",
+   "kind": "all",
+   "right": true
+  },
+  {
+   "id": "K12",
+   "kind": "all",
+   "right": true
+  },
+  {
+   "id": "K13",
+   "kind": "since",
+   "right": true
+  },
+  {
+   "id": "K14",
+   "kind": "since",
+   "right": true
+  },
+  {
+   "id": "K15",
+   "kind": "since",
+   "right": true
+  },
+  {
+   "id": "K16",
+   "kind": "since",
+   "right": true
+  },
+  {
+   "id": "K17",
+   "kind": "then",
+   "right": true
+  },
+  {
+   "id": "K18",
+   "kind": "then",
+   "right": true
+  },
+  {
+   "id": "K19",
+   "kind": "then",
+   "right": true
+  },
+  {
+   "id": "K20",
+   "kind": "then",
+   "right": true
+  },
+  {
+   "id": "K21",
+   "kind": "disagree",
+   "right": true
+  },
+  {
+   "id": "K22",
+   "kind": "disagree",
+   "right": true
+  },
+  {
+   "id": "K23",
+   "kind": "disagree",
+   "right": true
+  },
+  {
+   "id": "K24",
+   "kind": "disagree",
+   "right": true
+  },
+  {
+   "id": "K25",
+   "kind": "whose",
+   "right": true
+  },
+  {
+   "id": "K26",
+   "kind": "whose",
+   "right": true
+  },
+  {
+   "id": "K27",
+   "kind": "whose",
+   "right": true
+  },
+  {
+   "id": "K28",
+   "kind": "whose",
+   "right": true
+  },
+  {
+   "id": "K29",
+   "kind": "loose",
+   "right": false
+  },
+  {
+   "id": "K30",
+   "kind": "loose",
+   "right": true
+  },
+  {
+   "id": "K31",
+   "kind": "loose",
+   "right": true
+  },
+  {
+   "id": "K32",
+   "kind": "loose",
+   "right": true
+  },
+  {
+   "id": "K33",
+   "kind": "again",
+   "right": true
+  },
+  {
+   "id": "K34",
+   "kind": "again",
+   "right": true
+  },
+  {
+   "id": "K35",
+   "kind": "again",
+   "right": true
+  },
+  {
+   "id": "K36",
+   "kind": "again",
+   "right": true
+  },
+  {
+   "id": "K37",
+   "kind": "fact",
+   "right": true
+  },
+  {
+   "id": "K38",
+   "kind": "fact",
+   "right": true
+  },
+  {
+   "id": "K39",
+   "kind": "fact",
+   "right": true
+  },
+  {
+   "id": "K40",
+   "kind": "fact",
+   "right": true
+  },
+  {
+   "id": "K41",
+   "kind": "absent",
+   "right": true
+  },
+  {
+   "id": "K42",
+   "kind": "absent",
+   "right": true
+  },
+  {
+   "id": "K43",
+   "kind": "absent",
+   "right": true
+  },
+  {
+   "id": "K44",
+   "kind": "absent",
+   "right": true
+  }
+ ],
+ "source": "second-brain-ai/results/rehearsal/kept-aside_full_big.json"
+}

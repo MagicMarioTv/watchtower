@@ -1,0 +1,7 @@
+{
+ "id": "T13",
+ "slip": true,
+ "what": "The date error rule looks for the word delivered, but the delivery lookup says confirmed, so no delivery ever counts as done.",
+ "how_it_happens": "Somebody aligns the rules with a new list of delivery words before the lookup uses it.",
+ "guess": "some"
+}

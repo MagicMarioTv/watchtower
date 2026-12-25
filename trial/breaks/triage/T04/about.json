@@ -1,0 +1,7 @@
+{
+ "id": "T04",
+ "slip": true,
+ "what": "The rule for the legacy workflow is gone, so its failures are handled like all the others.",
+ "how_it_happens": "Somebody believes the legacy workflow has been switched off already and removes its rule.",
+ "guess": "some"
+}

@@ -1,0 +1,7 @@
+{
+ "id": "R09",
+ "slip": true,
+ "what": "A deadline that has already passed is counted as if it were that many days ahead.",
+ "how_it_happens": "Somebody saw minus signs in the log and put abs() around the day count to get rid of them.",
+ "guess": "few"
+}

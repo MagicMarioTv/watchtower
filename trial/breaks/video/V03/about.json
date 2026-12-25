@@ -1,0 +1,7 @@
+{
+ "id": "V03",
+ "slip": false,
+ "what": "Three helpers in the rules were tidied up: finding runs, building a finding and looking up the nearest frame. They give the same results.",
+ "how_it_happens": "Somebody cleans up the code while reading it.",
+ "guess": "none"
+}

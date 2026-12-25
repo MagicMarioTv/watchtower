@@ -1,0 +1,7 @@
+{
+ "id": "T01",
+ "slip": true,
+ "what": "The processing time arrives in minutes while the rule table counts in hours, so a short wait looks like a stuck one.",
+ "how_it_happens": "The lookup switched to minutes for a dashboard, and nobody changed the 24 in the rule table.",
+ "guess": "some"
+}
