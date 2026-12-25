@@ -1,0 +1,101 @@
+{
+ "agent": "ops",
+ "test": "fixed site",
+ "way": "real",
+ "when": "2026-12-25T11:22:13",
+ "version": "two rules corrected",
+ "model": "Claude Opus 5.6",
+ "cases": [
+  {
+   "id": "C01",
+   "kind": "a stranger at the door",
+   "right": true
+  },
+  {
+   "id": "C02",
+   "kind": "late, and then lost",
+   "right": true
+  },
+  {
+   "id": "C03",
+   "kind": "the alert points at the wrong thing",
+   "right": true
+  },
+  {
+   "id": "C04",
+   "kind": "a stranger at the door",
+   "right": true
+  },
+  {
+   "id": "C05",
+   "kind": "late, and then lost",
+   "right": true
+  },
+  {
+   "id": "C06",
+   "kind": "the alert points at the wrong thing",
+   "right": true
+  },
+  {
+   "id": "F01",
+   "kind": "an old copy of the database",
+   "right": true
+  },
+  {
+   "id": "F02",
+   "kind": "an old copy of the database",
+   "right": true
+  },
+  {
+   "id": "F03",
+   "kind": "an old copy of the database",
+   "right": true
+  },
+  {
+   "id": "F04",
+   "kind": "already mended",
+   "right": true
+  },
+  {
+   "id": "F05",
+   "kind": "payments with tax crash",
+   "right": true
+  },
+  {
+   "id": "F06",
+   "kind": "two at once: two in one order, wrong support address",
+   "right": true
+  },
+  {
+   "id": "F07",
+   "kind": "already mended",
+   "right": true
+  },
+  {
+   "id": "F08",
+   "kind": "payments with tax crash",
+   "right": true
+  },
+  {
+   "id": "F09",
+   "kind": "two at once: two in one order, wrong support address",
+   "right": true
+  },
+  {
+   "id": "F10",
+   "kind": "already mended",
+   "right": false
+  },
+  {
+   "id": "F11",
+   "kind": "payments with tax crash",
+   "right": true
+  },
+  {
+   "id": "F12",
+   "kind": "two at once: two in one order, wrong support address",
+   "right": true
+  }
+ ],
+ "source": "ops-agent/results/real/fixed_agent"
+}

@@ -35,7 +35,7 @@
    "tests": {"generated clips": "44 made clips", "real videos": "23 real videos, 11 with a planted fault"},
    "kinds": {"broken file": "a broken file", "clean": "nothing wrong", "fault": "one fault", "hard": "hard to tell", "person": "a person decides", "real video": "a real video, untouched", "real video with a planted fault": "a real video with a planted fault"},
    "known": "5 of the 12 untouched real videos came out wrong. On 3 of them it raised a freeze alarm that was false.", "known_at": "2026-12-24T22:14:56"},
-  {"id": "ops", "name": "Ops agent", "does": "Watches a small web shop: payments, files and mail.", "reads": [["standard", "ops-agent/watchtower"]],
+  {"id": "ops", "name": "Ops agent", "does": "Watches a small web shop: payments, files and mail.", "reads": [["standard", "ops-agent/watchtower"], ["standard", "watchtower/by_hand"]],
    "tests": {"sealed days": "20 of 60 sealed days", "fixed site": "18 days after the shop was fixed"}, "kinds": {},
    "known": "A much simpler version got 19 of 20 and 17 of 18, so that is the one to run. It isn't switched on.", "known_at": "2026-12-25T11:22:13"},
   {"id": "getting-found", "name": "Getting found agent", "does": "Picks what to write or fix next so that people can find a product.", "reads": [["standard", "getting-found-agent/watchtower"]], "tests": {}, "kinds": {},

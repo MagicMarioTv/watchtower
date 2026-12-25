@@ -185,7 +185,7 @@ The first line asks three questions, to see that it works. The second asks 1,524
 - **Four of the big tests have been taken once.** A second run of each would turn "First score" into a real answer.
 - **It doesn't run the tests by itself.** The lamp is as old as the newest run, and the board shows the date.
 - **The test with a real, wavering AI covers one agent, one model and one run of each copy.** Only one unchanged copy was held against the bar.
-- **The ten real cases of the on-call agent were typed over by hand** from its README, because the reports are only on the PC that ran them.
+- **The ten real cases of the on-call agent were typed over by hand** from its README, because the reports are only on the PC that ran them. The ops agent's two tests were scored from its saved reports with its own scorer, once, and kept in `by_hand/`. A newer test of it has to be added the same way.
 - **The scheduled checks aren't on the board.** Their log says that they ran. Nothing says if what they reported was right.
 - **Claude thought up the broken copies.** Mistakes that people really make could look different.
 
@@ -194,6 +194,6 @@ The first line asks three questions, to see that it works. The second asks 1,524
 - **Mario** asked for it on December 25, 2026, and the agents on the board come from his projects. So far, that is his part.
 - **Claude** wrote the watchtower, the changed copies, the proof and this page, that same morning.
 - **Mario** gave the go for the test with a real AI, and Claude ran it on his PC the same day.
-- **Still Mario's:** whether this goes on his site.
+- **Still Mario's:** whether the GitHub repo goes public, and whether this goes on his site.
 
 Built with Python and its standard library. There is no database and no other company's service, with one exception: the page gets its two typefaces from Google Fonts when it opens. Without them it uses the ones on your computer.
