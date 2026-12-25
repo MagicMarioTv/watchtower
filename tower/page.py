@@ -10,7 +10,6 @@ HERE = Path(__file__).resolve().parent
 RESULTS = records.ROOT / "trial" / "results"
 WAY = {"real": "Real AI", "code": "Code only", "rehearsal": "Rehearsal"}
 RANK = ["slipping", "watch", "steady", "better", "first", "few", "none"]                 # for "worst news first"
-LOW = 40                      # the left end of the scale, in percent
 RULES = ["watchtower", "a mark of its own", "same mark for all", "five points down"]
 NAMES = {"watchtower": "The watchtower", "a mark of its own": "The smartest pass mark", "same mark for all": "The same 90% mark for all", "five points down": "Five points down"}
 FALLS = [("5 points, all over", "5 points lower on everything"), ("10 points, all over", "10 points lower on everything"), ("20 points, all over", "20 points lower on everything"),
@@ -22,8 +21,14 @@ def number(n):
     return COUNT[n] if n < len(COUNT) else str(n)
 
 
-def at(share):
-    return max(0.0, (share * 100 - LOW) / (100 - LOW) * 100)
+def left_end(rows):
+    """Where the scale starts, in percent: at 40, or at 0 when anything on the board goes lower than that."""
+    tracks = [t for r in rows for t in r["real"] + r["rehearsed"]]
+    return 40 if min([t["low"] for t in tracks] + [h["right"] / h["total"] for t in tracks for h in t["history"]], default=1) >= 0.4 else 0
+
+
+def at(share, low):
+    return max(0.0, (share * 100 - low) / (100 - low) * 100)
 
 
 def names(rows):
@@ -45,6 +50,8 @@ def under(rows):
     scored = [r for r in rows if not r["no_data"]]
     compared = [r for r in scored if r["light"] in ("steady", "better", "watch", "slipping")]
     early, silent = len(scored) - len(compared), len(rows) - len(scored)
+    if not scored:
+        return "No agent has a score yet, so every lamp is dark."
     out = [f"{number(len(compared))} of the {len(scored)} agents with a score could be compared with an earlier run of their own."]
     if early:
         out.append(f"For the other {number(early).lower() + ' ' if early > 1 else ''}it's too early to say, because there's one full run or only a sample.")
@@ -102,18 +109,18 @@ def waiting(rows):
         left = max((t["not_asked"] for t in r["real"]), default=0)
         out.append(("few", r["name"], f"Ask at least {compare.FEW} cases." + (f" {left} cases of its test haven't been asked yet." if left else "")))
     if of("none"):
-        out.append(("none", names(of("none")), "They need results from a test with known right answers." if len(of("none")) > 1 else "It needs results from a test with known right answers."))
+        out.append(("none", names(of("none")), "No test results yet. Each row says why." if len(of("none")) > 1 else "No test results yet. Its row says why."))
     return "".join(f"<li>{scene.lantern(light)}<div><b>{e(who)}.</b> {e(what)}</div></li>" for light, who, what in out)
 
 
 # ------------------------------------------------------------------ the board
-def trend(track):
+def trend(track, low):
     """Every run of this test as a small line, oldest on the left."""
     some = track["history"][-12:]
     if len(some) < 2:
         return '<span class="soft">one run, no trend yet</span>'
     x = [6 + n * 108 / (len(some) - 1) for n in range(len(some))]
-    y = [31 - at(h["right"] / h["total"]) * 0.27 for h in some]
+    y = [31 - at(h["right"] / h["total"], low) * 0.27 for h in some]
     line = " ".join(f"{a:.1f},{b:.1f}" for a, b in zip(x, y))
     dots = "".join(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="{3.5 if n == len(some) - 1 else 2.2}"/>' for n, (a, b) in enumerate(zip(x, y)))
     words = ", ".join(f"{h['day']}: {h['right']} of {h['total']}" for h in some)
@@ -124,12 +131,12 @@ def span(t):
     return f"{t['low'] * 100:.0f} to {t['high'] * 100:.0f}%"
 
 
-def track_row(t):
+def track_row(t, low):
     share, likely = t["right"] / t["total"], span(t)
     marks = [WAY[t["way"]]] + (["small sample"] if t["small"] else [])
     return (f'<div class="track {t["way"]}{" small" if t["small"] else ""}"><div class="what"><b>{" &middot; ".join(marks)}</b><span class="soft">{e(t["about"])}, <time datetime="{t["when"][:10]}">{t["day"].replace(" ", "&nbsp;")}</time></span></div>'
-            f'<div class="scale" role="img" aria-label="{t["right"]} of {t["total"]} right. Likely between {likely}" title="{t["right"]} of {t["total"]} right. Likely between {likely}"><u style="left:{at(t["low"]):.1f}%;right:{100 - at(t["high"]):.1f}%"></u><s style="left:{at(share):.1f}%"></s></div>'
-            f'<div class="score"><b>{t["right"]} of {t["total"]}</b><span class="soft">likely {likely}</span></div><div class="line">{trend(t)}</div></div>')
+            f'<div class="scale" role="img" aria-label="{t["right"]} of {t["total"]} right. Likely between {likely}" title="{t["right"]} of {t["total"]} right. Likely between {likely}"><u style="left:{at(t["low"], low):.1f}%;right:{100 - at(t["high"], low):.1f}%"></u><s style="left:{at(share, low):.1f}%"></s></div>'
+            f'<div class="score"><b>{t["right"]} of {t["total"]}</b><span class="soft">likely {likely}</span></div><div class="line">{trend(t, low)}</div></div>')
 
 
 def runs(t):
@@ -157,8 +164,15 @@ def inside(row):
     return "".join(out)
 
 
-def agent_row(row):
-    head = f'<div class="who">{scene.lantern(row["light"])}<div><h3>{e(row["name"])}</h3><p>{e(row["does"])}</p><p class="state">{status.LIGHTS[row["light"]]}</p></div></div>'
+def rests_on(row):
+    """Which test gave the agent its lamp. Said only when its other tests have a lamp of their own."""
+    some = row["real"] or row["rehearsed"]
+    those = [t["about"] for t in some if t["light"] == row["light"]]
+    return f'<p class="soft">The lamp comes from the test with {e(" and ".join(those))}.</p>' if 0 < len(those) < len(some) else ""
+
+
+def agent_row(row, low=40):
+    head = f'<div class="who">{scene.lantern(row["light"])}<div><h3>{e(row["name"])}</h3><p>{e(row["does"])}</p><p class="state">{status.LIGHTS[row["light"]]}</p>{rests_on(row)}</div></div>'
     # what the tools above the board sort and search by. The lowest likely rate is judged like in board.weakest
     lows = [t["low"] for t in row["real"] if not t["small"]] or [t["low"] + 1 for t in row["real"]] or [9]
     seen = max((t["when"] for t in row["real"] + row["rehearsed"]), default="")
@@ -166,7 +180,7 @@ def agent_row(row):
     if row["no_data"]:
         return f'<article {keys} class="dark">{head}<div class="tracks"><p>{e(row["no_data"])}</p></div></article>'
     known = f'<p class="known">{e(row["known"])}</p>' if row["known"] else ""
-    return (f'<article {keys}{"" if row["real"] else " class=only"}>{head}<div class="tracks">{"".join(track_row(t) for t in row["real"] + row["rehearsed"])}{known}'
+    return (f'<article {keys}{"" if row["real"] else " class=only"}>{head}<div class="tracks">{"".join(track_row(t, low) for t in row["real"] + row["rehearsed"])}{known}'
             f'<details><summary>Where it goes wrong, and every run</summary><div class="deeper">{inside(row)}</div></details></div></article>')
 
 
@@ -176,18 +190,19 @@ def weakest(rows):
         return f"<h2>Too early to say who is weakest</h2><p>No agent has a real score with at least {compare.FEW} cases yet.</p>"
     ai = [r for r in rows if not r["code_only"]]
     second, s = board.weakest(ai)
-    second = second or row                                     # no agent that thinks with AI has a full score
     others = [x for x in row["real"] if x is not t]
     also = f" In its other test it got {others[0]['right']} of {others[0]['total']}." if others else ""
-    low = s["kinds"][0]
-    more = "" if second is row else (f"<p>Of the agents that think with AI, the {e(second['name'][0].lower() + second['name'][1:])} has the lowest floor: {s['right']} of {s['total']}, so its true rate could be as low as {s['low'] * 100:.0f}%. "
-                                     f"{'Its test is small, and that is most of the reason.' if s['total'] < 100 else ''} The weakest single kind of case with at least ten tries is {weakest_kind(ai)}.</p>")
+    kind = weakest_kind(ai)
+    more = "" if s is None or second is row else (f"<p>Of the agents that think with AI, the {e(second['name'][0].lower() + second['name'][1:])} has the lowest floor: {s['right']} of {s['total']}, so its true rate could be as low as {s['low'] * 100:.0f}%. "
+                                     f"{'Its test is small, and that is most of the reason.' if s['total'] < 100 else ''} {f'The weakest single kind of case with at least ten tries is {kind}.' if kind else ''}</p>")
     return (f"<h2>The weakest right now is the {e(row['name'][0].lower() + row['name'][1:])}</h2><p>It got {t['right']} of {t['total']} fully right ({e(t['about'])}), so its true rate is likely between {t['low'] * 100:.0f} and {t['high'] * 100:.0f}%.{also} "
             f"{e(row['known'])}</p>{more}<p>The tests differ in how hard they are. So this says where to look first, and not which agent is best.</p>")
 
 
 def weakest_kind(rows):
     found = [(k["right"] / k["total"], k, r) for r in rows for t in r["real"] for k in t["kinds"] if k["total"] >= 10]
+    if not found:
+        return ""
     share, kind, row = min(found, key=lambda x: x[0])
     return f"\"{e(kind['name'])}\" at the {e(row['name'][0].lower() + row['name'][1:])}, {kind['right']} of {kind['total']}"
 
@@ -214,7 +229,7 @@ def counts(rows):
 def matrix(rows):
     slips, hurt, trace, calm = counts(rows)
     split = lambda n: " gap" if n in (len(hurt), len(slips)) else ""
-    bars = "".join(f'<button type="button" data-n="{n}" class="col{split(n)}" tabindex="-1" aria-label="Copy {n + 1}"><i style="height:{max(2, r["newly_wrong"] / r["after"][1] * 100):.0f}%"></i></button>' for n, r in enumerate(rows))
+    bars = "".join(f'<button type="button" data-n="{n}" class="col{split(n)}" tabindex="-1" aria-label="Copy {n + 1}"><i style="height:{r["newly_wrong"] / r["after"][1] * 100:.1f}%"></i></button>' for n, r in enumerate(rows))
     lines = ""
     for rule in RULES:
         cells = "".join(f'<i class="{said(r, rule)}{split(n)}"></i>' for n, r in enumerate(rows))
@@ -226,7 +241,7 @@ def matrix(rows):
 def each(rows):
     names = {"requests": "Media request agent", "triage": "Triage agent", "video": "Video checker"}
     word = {"slipping": "Slipping", "watch": "Run it again"}
-    return [{"agent": names[r["agent"]], "slip": r["slip"], "what": r["what"], "before": r["before"], "after": r["after"], "wrong": r["newly_wrong"], "says": word.get(r["light"], "No slip seen")} for r in rows]
+    return [{"agent": names[r["agent"]], "slip": r["slip"], "what": r["what"], "before": r["before"], "after": r["after"], "wrong": r["newly_wrong"], "says": word.get(r["light"], "No slip seen") + (". This agent is all code, so one newly wrong answer is enough" if r["agent"] == "video" and r["light"] == "slipping" and r["after"][0] >= r["before"][0] else "")} for r in rows]
 
 
 def share(cell, both=False):
@@ -251,17 +266,19 @@ def today():
 def write(path, rows=None):
     """The page for the runs on file, or for made-up rows when a test wants to see another day."""
     rows, copies = board.rows() if rows is None else rows, planted()
+    low = left_end(rows)
     slips, hurt, trace, calm_copies = counts(copies)
     calm, falls, table = dice()
     got = sum(r["light"] == "slipping" for r in hurt)
-    fill = {"HEADLINE": headline(rows), "UNDER": under(rows), "DAY": today(), "DRAWN": f"{datetime.now():%Y-%m-%d}", "BEACON": beacon(rows)[0], "BURNS": beacon(rows)[1], "CHIPS": chips(rows), "WAITING": waiting(rows),
-            "REPORT": json.dumps(report(rows), ensure_ascii=False).replace("<", "\\u003c"), "SKY": scene.sky(), "BEHIND": scene.tower()[0], "FRONT": scene.tower()[1], "SYMBOLS": scene.symbols(), "WALL": scene.wall(), "TOP": scene.battlement(), "LAMPS": lamps(rows), "ROWS": "".join(map(agent_row, rows)), "WEAKEST": weakest(rows),
+    fill = {"HEADLINE": e(headline(rows), quote=False), "UNDER": e(under(rows), quote=False), "DAY": today(), "DRAWN": f"{datetime.now():%Y-%m-%d}", "BEACON": beacon(rows)[0], "BURNS": beacon(rows)[1], "CHIPS": chips(rows), "WAITING": waiting(rows),
+            "REPORT": json.dumps(report(rows), ensure_ascii=False).replace("<", "\\u003c"), "SKY": scene.sky(), "BEHIND": scene.tower()[0], "FRONT": scene.tower()[1], "SYMBOLS": scene.symbols(), "WALL": scene.wall(), "TOP": scene.battlement(), "LAMPS": lamps(rows), "ROWS": "".join(agent_row(r, low) for r in rows), "AXIS": "".join(f"<span>{n}%</span>" for n in ((0, 25, 50, 75, 100) if low == 0 else (40, 60, 80, 100))), "FROM": f"{low}%", "GRID": "25%" if low == 0 else "33.333%", "WEAKEST": weakest(rows),
             "MATRIX": matrix(copies), "COPIES": json.dumps(each(copies), ensure_ascii=False).replace("<", "\\u003c"), "ALL": str(len(copies)), "SLIPS": str(len(slips)), "HURT": str(len(hurt)), "GOT": str(got),
-            "TRACE": str(len(trace)), "CALM_COPIES": str(len(calm_copies)), "OWN": str(sum(r["a mark of its own"] for r in hurt)), "CALM": calm, "FALLS": falls,
-            "FALSE": f"{share(table['unchanged']['watchtower']):.1f}", "AGAIN": f"{share(table['unchanged']['watchtower'], True):.0f}",
+            "TRACE": str(len(trace)), "CALM_COPIES": str(len(calm_copies)), "CALM": calm, "FALLS": falls,
+            "AGAIN": f"{share(table['unchanged']['watchtower'], True):.0f}",
             "TWICE": f"{share(table['10 points, all over']['with one repeat and a bar of two runs']):.0f}", "ONCE": f"{share(table['10 points, all over']['watchtower']):.0f}",
+            "CRY": f"{share(table['unchanged']['watchtower']):.1f}", "CRY_TWICE": f"{share(table['unchanged']['with one repeat and a bar of two runs']):.1f}", "STAND_IN": "{} of {}".format(*next(r["before"] for r in copies if r["agent"] == "requests")),
             "KEY": "".join(f"<li>{scene.lantern(k)}<div><b>{status.LIGHTS[k]}.</b> {e(board.MEANS[k])}</div></li>" for k in board.ORDER),
-            "LIST": "".join(f'<li><b>{e(c["agent"])}{"" if c["slip"] else ", harmless change"}.</b> {e(c["what"])} {c["before"][0]} right before, {c["after"][0]} of {c["after"][1]} after. {c["says"]}.</li>' for c in each(copies))}
+            "LIST": "".join(f'<li><b>{e(c["agent"])}{"" if c["slip"] else ", harmless change"}.</b> {e(c["what"])} {c["before"][0]} right before, {c["after"][0]} of {c["after"][1]} after, {c["wrong"]} newly wrong. {c["says"]}.</li>' for c in each(copies))}
     html = (HERE / "page.html").read_text(encoding="utf-8")
     for name, value in fill.items():
         html = html.replace("{{" + name + "}}", value)

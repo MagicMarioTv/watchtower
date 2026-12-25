@@ -165,6 +165,29 @@ class AnotherDay(unittest.TestCase):
         self.says(text, "calm", "No agent is slipping")
         self.assertIn("Too early to say who is weakest", text)
 
+    def test_days_with_few_scores_still_give_a_page(self):
+        only_code = [r for r in records.load_all()[0] if r["agent"] == "video"]
+        self.assertIn("The weakest right now is the video checker", self.page(board.rows(only_code)))
+        self.assertIn("No agent has a score yet", self.page(board.rows([])))
+        self.page(board.rows([run(right=9, total=10)]))
+
+    def test_a_score_below_forty_percent_is_drawn_where_it_is(self):
+        text = self.page(board.rows([run(right=53, total=201)]))
+        self.assertIn('<s style="left:26.4%"', text)
+        self.assertIn("<span>0%</span><span>25%</span>", text)
+
+    def test_a_note_older_than_the_newest_run_says_so(self):
+        agent = {"known": "It was fine.", "known_at": "2026-01-02T00:00:00"}
+        self.assertEqual(board.note(agent, [{"when": "2026-01-02T00:00:00"}]), "It was fine.")
+        self.assertEqual(board.note(agent, [{"when": "2026-01-03T00:00:00"}]), "Written on Jan 2, before the newest run: It was fine.")
+
+    def test_a_name_is_text_and_never_code(self):
+        rows = copy.deepcopy(board.rows())
+        rows[0].update(name="<b>Beta</b>", light="slipping")
+        text = self.page(rows)
+        self.assertNotIn("<b>Beta</b>", text)
+        self.assertIn("&lt;b&gt;Beta&lt;/b&gt; is slipping", text)
+
     def test_every_dot_is_where_its_score_is(self):
         rows, text = self.draw()
         dots = [float(x) for x in re.findall(r'<s style="left:([\d.]+)%"', text)]
@@ -182,6 +205,11 @@ class AnotherDay(unittest.TestCase):
             self.assertEqual(text.count(f'id="{name}"'), 1, name)
         ids = re.findall(r' id="([^"]+)"', text[:text.rindex("<script>")])
         self.assertEqual(len(ids), len(set(ids)))
+
+    def test_the_beacon_has_its_class_names_to_itself(self):
+        """Its states are classes on the header. A style for something else with the same name would reach the whole top."""
+        used = [name for some in re.findall(r'class="([^"]*)"', self.draw()[1]) for name in some.split()]
+        self.assertEqual(used.count("calm"), 1)
 
     def test_a_sample_promises_nothing(self):
         for r in board.rows():

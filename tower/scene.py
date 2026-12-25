@@ -226,4 +226,4 @@ def lantern(light):
 def niche(light):
     """A lantern in its arch."""
     icon = f'<use href="#i-{light}" {PLACE}/>' if light in ICONS else ""
-    return f'<svg class="lamp {light} big" viewBox="0 0 110 128" aria-hidden="true" focusable="false"><use href="#arch"/><g clip-path="url(#hole)"><rect class="shine" width="110" height="128" fill="currentColor" mask="url(#soft)"/></g><g class="hang"><use href="#lantern" {PLACE}/>{icon}</g></svg>'
+    return f'<svg class="lamp {light} big" viewBox="0 0 110 128" aria-hidden="true" focusable="false"><use href="#arch"/><g clip-path="url(#hole)"><rect class="shine" width="110" height="128" fill="currentColor" mask="url(#soft)"/></g><g class="hang"><g class="push"><use href="#lantern" {PLACE}/>{icon}</g></g></svg>'

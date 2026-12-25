@@ -45,6 +45,8 @@ The ops agent and the getting found agent already have one. For any other agent,
 
 If no AI has a say in the score, add `"code_only": true`. Then a single case that newly goes wrong is enough for a red lamp, because code doesn't have bad luck.
 
+You can also leave a note under the scores with `"known": "..."`. Put the time of the newest run beside it as `"known_at"`. Once a newer run comes in, the board says that the note is older.
+
 ## 3. Read it and draw the page
 
 ```

@@ -107,6 +107,14 @@ def why(agent, now, how_many):
     return f"{start}{after} now, {before} before. Luck alone makes a dip like that {times(here['worse'])}, so it proves nothing."
 
 
+def note(agent, mine):
+    """What a person wrote about these scores. When a newer run came in since, it says so."""
+    words, wrote = agent.get("known", ""), agent.get("known_at", "")
+    if words and wrote and any(t["when"] > wrote for t in mine):
+        return f"Written on {day(wrote)}, before the newest run: {words}"
+    return words
+
+
 def rows(runs=None):
     """One row per agent, in the order of agents.json."""
     agents = records.agents()
@@ -117,7 +125,7 @@ def rows(runs=None):
         real = sorted((t for t in mine if t["way"] != "rehearsal"), key=lambda t: (t["small"], -t["total"], t["test"]))
         rehearsed = [t for t in mine if t["way"] == "rehearsal"]
         light = min((t["light"] for t in real or rehearsed), key=ORDER.index, default="none")
-        out.append({"id": agent["id"], "name": agent["name"], "does": agent["does"], "light": light, "real": real, "rehearsed": rehearsed, "known": agent.get("known", ""),
+        out.append({"id": agent["id"], "name": agent["name"], "does": agent["does"], "light": light, "real": real, "rehearsed": rehearsed, "known": note(agent, mine),
                     "no_data": agent.get("no_data", "No results found.") if not mine else "", "code_only": agent.get("code_only", False)})
     return out
 
