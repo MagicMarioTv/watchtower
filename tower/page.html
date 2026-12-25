@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0c0c13">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,400..800&family=Grenze:wght@600;700&display=swap">
 <style>
-:root{color-scheme:dark;--night:#0c0c13;--bg:#121118;--stone:#1b1a22;--raised:#25232d;--rule:#34313d;--ink:#eeeae3;--soft:#aca7b3;--data:#a9c4f0;--pale:#40506f;--ember:#ffa65e;
+:root{color-scheme:dark;--night:#0c0c13;--bg:#121118;--stone:#1b1a22;--raised:#25232d;--rule:#34313d;--ink:#eeeae3;--soft:#aca7b3;--data:#a9c4f0;--pale:#586d95;--ember:#ffa65e;
 --good:#4fd564;--warn:#ffd23f;--bad:#ff6a5e;--wall:{{WALL}};--top:{{TOP}};
 --head:Grenze,"Iowan Old Style",Georgia,serif;--text:Archivo,"Segoe UI",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
@@ -37,18 +37,20 @@ header.watch{--f1:#d99100;--f2:#ffe04a;--f3:#fffbe0;--glow:255,214,70}
 .say p{text-wrap:pretty;max-width:58ch;margin-top:18px;font-size:17px;color:#d9d4dc}
 .say .burns{margin-top:12px;color:var(--soft);font-size:15px}
 .keep{position:relative}
-.box{position:absolute;top:18px;left:0;width:330px;aspect-ratio:420/720}
+.box{position:absolute;bottom:-132px;left:0;width:330px;aspect-ratio:420/720}
 .box svg,.box canvas{position:absolute;left:0;top:0;width:100%;height:100%}
 .box canvas{left:19.05%;width:61.9%;height:30.55%;display:none}
 .lit .box canvas{display:block}.lit .flame{display:none}
 .flame path:nth-child(1){fill:var(--f1)}.flame path:nth-child(2){fill:var(--f2)}.flame path:nth-child(3){fill:var(--f3)}
-.glow{position:absolute;left:50%;top:18%;width:900px;height:900px;margin:-450px 0 0 -450px;border-radius:50%;background:radial-gradient(closest-side,rgba(var(--glow),.34),rgba(var(--glow),.12) 32%,rgba(var(--glow),.03) 64%,transparent);opacity:var(--fire,.9);pointer-events:none}
+.glow{position:absolute;left:50%;top:18%;width:900px;height:900px;margin:-450px 0 0 -450px;border-radius:50%;background:radial-gradient(closest-side,rgba(var(--glow),.34),rgba(var(--glow),.12) 32%,rgba(var(--glow),.03) 64%,transparent);opacity:var(--fire,.9);pointer-events:none;will-change:opacity}
 .firelight{opacity:var(--fire,.9)}
+.slipping .tower{filter:hue-rotate(-20deg) saturate(1.35)}.watch .tower{filter:hue-rotate(14deg)}
 .mist{position:absolute;left:-14%;right:-14%;bottom:-20px;height:150px;pointer-events:none;background:radial-gradient(38% 60% at 22% 70%,#8f95b826,transparent),radial-gradient(46% 50% at 70% 80%,#8f95b820,transparent)}.mist+.mist{bottom:10px;height:120px;background:radial-gradient(30% 60% at 46% 60%,#8f95b81c,transparent),radial-gradient(28% 50% at 88% 60%,#8f95b81f,transparent)}
 .rampart{position:relative;z-index:1;background:var(--wall);padding:20px 0 30px;box-shadow:0 18px 30px -18px #000}
 .rampart::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:30px;background:var(--top) repeat-x}
 .lamps{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:20px 8px}
 .lamps a{color:var(--ink);text-decoration:none;text-align:center;display:block;border-radius:4px}
+.lamps b,.lamps span{overflow-wrap:break-word}
 .lamps b{display:block;margin-top:8px;font-size:15px;line-height:1.2;font-weight:700}
 .lamps span{display:block;font-size:13px;color:#c0bbc7;margin-top:3px}
 .lamps a:hover b{text-decoration:underline;text-decoration-color:var(--ember);text-underline-offset:3px}
@@ -61,7 +63,7 @@ header.watch{--f1:#d99100;--f2:#ffe04a;--f3:#fffbe0;--glow:255,214,70}
 .big.steady,.big.better{color:var(--good)}.big.watch{color:var(--warn)}.big.slipping{color:var(--bad)}
 
 /* buttons and fields */
-.btn,.tools button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid #5a5566;border-radius:6px;background:var(--stone);cursor:pointer;font-size:15px;font-weight:600;line-height:1.2}
+.btn,.tools button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid #757083;border-radius:6px;background:var(--stone);cursor:pointer;font-size:15px;font-weight:600;line-height:1.2}
 .btn:hover,.tools button:hover{background:var(--raised);border-color:#8a8496}
 .btn:active,.tools button:active{background:#302d39}
 .say .btn{background:#0c0c13cc;margin-top:20px}
@@ -71,7 +73,7 @@ header.watch{--f1:#d99100;--f2:#ffe04a;--f3:#fffbe0;--glow:255,214,70}
 .chips b{font-variant-numeric:tabular-nums;color:var(--soft);font-weight:600}
 .tools button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#17151d}.tools button[aria-pressed=true] b{color:#4b4655}
 .tools label{display:flex;align-items:center;gap:8px;font-size:15px}
-.tools input[type=search],.tools select{min-height:44px;border:1px solid #5a5566;border-radius:6px;background:var(--stone);padding:8px 12px;font-size:15px}
+.tools input[type=search],.tools select{min-height:44px;border:1px solid #757083;border-radius:6px;background:var(--stone);padding:8px 12px;font-size:15px}
 .tools input[type=search]{width:190px}.tools input::placeholder{color:var(--soft);opacity:1}
 .tools input[type=checkbox]{width:20px;height:20px;accent-color:var(--ember)}
 .tools .push{margin-left:auto}
@@ -121,7 +123,7 @@ em{display:block;height:10px;background:#353240;border-radius:0 4px 4px 0}q{disp
 .figure{border:1px solid var(--rule);border-radius:6px;padding:22px}
 .cells{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:2px}
 .cells i{display:block;height:22px;border-radius:2px}.cells .gap{margin-left:7px}
-.cells .yes{background:var(--data)}.cells .half{background:linear-gradient(0deg,var(--data) 50%,var(--pale) 50%)}.cells .no{background:none;border:1px solid #474353}
+.cells .yes{background:var(--data)}.cells .half{background:linear-gradient(0deg,var(--data) 50%,var(--pale) 50%)}.cells .no{background:none;border:1px solid #726c80}
 .tall{height:110px;align-items:stretch}.col{all:unset;box-sizing:border-box;display:flex;align-items:flex-end;height:110px;cursor:pointer}.col i{width:100%;background:#807a8c;border-radius:2px 2px 0 0;height:auto}
 .col:hover i{background:#b3adbf}.col.on i{background:var(--ember)}.col.on{background:var(--raised)}
 .under{display:grid;gap:7px;font-size:13px;color:var(--soft);border-top:1px solid var(--rule);padding:6px 0 4px;line-height:1.25}
@@ -141,14 +143,14 @@ td{border-top:1px solid var(--rule);padding:9px 0 9px 12px;text-align:right;font
 /* motion. Everything is in its final place without it. .moving is only there when nobody asked for less motion */
 :root{--quick:.15s;--fast:.25s;--slow:.4s;--long:.7s;--smooth:cubic-bezier(.22,1,.36,1);interpolate-size:allow-keywords}
 .moving{scroll-behavior:smooth}
-.moving .stars g{animation:twinkle 5s ease-in-out infinite alternate}.moving .stars g:nth-child(2){animation-duration:7.3s;animation-delay:-3s}.moving .stars g:nth-child(3){animation-duration:9.1s;animation-delay:-5s}
-.moving .mist{animation:drift 46s ease-in-out infinite alternate}.moving .mist+.mist{animation-duration:71s;animation-direction:alternate-reverse}
-.moving .window{animation:candle 4.7s ease-in-out infinite}
+.moving .stars g{animation:twinkle 5s steps(8) infinite alternate}.moving .stars g:nth-child(2){animation-duration:7.3s;animation-delay:-3s}.moving .stars g:nth-child(3){animation-duration:9.1s;animation-delay:-5s}
+.moving .mist{will-change:transform;animation:drift 46s ease-in-out infinite alternate}.moving .mist+.mist{animation-duration:71s;animation-direction:alternate-reverse}
+.moving .window{animation:candle 4.7s steps(3) infinite}
 .moving .lamps .lamp{animation:kindle .6s var(--smooth) backwards;animation-delay:calc(.45s + var(--n)*.07s)}
-.moving .lamps .shine{animation:flicker 3.1s ease-in-out infinite;animation-delay:calc(var(--n)*-.83s)}
-.moving .lamps .slipping .shine{animation:alarm 1.3s ease-in-out infinite}
+.moving .lamps :is(.steady,.better,.watch) .shine{animation:flicker 3.1s steps(4) infinite;animation-delay:calc(var(--n)*-.83s)}
+.moving .lamps .slipping .shine{animation:alarm 1.4s steps(9) infinite}
 .hang{transform-origin:55px 28px}
-.moving .hang{animation:sway 6.5s ease-in-out infinite;animation-delay:calc(var(--n)*-1.37s)}
+.moving .lamps .hang{animation:sway 6.5s steps(20) infinite;animation-delay:calc(var(--n)*-1.37s)}
 .moving .lamps a:hover .hang,.moving .lamps a:focus-visible .hang{animation:swing 1.5s ease-in-out infinite}
 .moving .away *{animation-play-state:paused!important}
 .moving .grow .scale s{animation:slide var(--long) var(--smooth)}.moving .grow .scale u{animation:spread var(--long) var(--smooth)}
@@ -178,15 +180,16 @@ td{border-top:1px solid var(--rule);padding:9px 0 9px 12px;text-align:right;font
 @keyframes rise{from{transform:scaleY(0)}}
 @keyframes arrive{from{background-color:#ffa65e40}}
 @keyframes swap{from{opacity:0;transform:translateY(4px)}}
-@media(max-width:1000px){.scene{grid-template-columns:minmax(0,1fr) 250px;gap:0 24px;min-height:380px}.box{width:250px}h1{font-size:56px}
+@media(max-width:1000px){.scene{grid-template-columns:minmax(0,1fr) 250px;gap:0 24px;min-height:380px}.box{width:250px;bottom:-66px}h1{font-size:56px}
 .axis div{grid-column:1}.lamps{grid-template-columns:repeat(5,minmax(0,1fr))}.lamp.big{max-width:92px}article,.axis{grid-template-columns:minmax(0,1fr)}.axis p{margin-inline:0}.track,.axis div{grid-template-columns:170px minmax(100px,1fr) 118px 124px;gap:4px 14px}.weak .in,.plain .in,.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){h1{font-size:46px}h2{font-size:34px}.scene{grid-template-columns:minmax(0,1fr);min-height:0}.say{padding:34px 0 0}.keep{height:236px}.box{left:50%;margin-left:-115px;width:230px;top:4px}.glow{width:620px;height:620px;margin:-310px 0 0 -310px}
+@media(max-width:640px){h1{font-size:46px}h2{font-size:34px}.scene{grid-template-columns:minmax(0,1fr);min-height:0}.say{padding:34px 0 0}.keep{height:236px}.box{left:50%;margin-left:-115px;width:230px;top:4px;bottom:auto}.glow{width:620px;height:620px;margin:-310px 0 0 -310px}
 main section{padding:44px 0}.lamps{gap:18px 4px}.lamps b{font-size:13px;margin-top:6px}.lamps span{font-size:12px}
 .track{grid-template-columns:minmax(0,1fr) auto;gap:4px 14px}.scale{grid-column:1/3;grid-row:2}.score{text-align:right}.line{grid-column:1/3;display:flex;gap:12px;align-items:center}.track+.track{margin-top:18px}.axis{display:none}.count{margin-bottom:16px}.scale{margin-bottom:20px}.scale::before,.scale::after{position:absolute;top:31px;font-size:13px;line-height:1.2;color:var(--soft)}.scale::before{content:'40%';left:0}.scale::after{content:'100%';right:0}.figure{padding:14px}.cells{gap:1px}.cells .gap{margin-left:4px}.deeper{padding:16px}
 .step{flex-wrap:wrap}.step div{order:3;flex:1 0 100%}.tools label.find,.tools label.sort{flex:1 0 100%}.tools input[type=search],.tools select{flex:1}.tools .push{margin-left:0}}
 @media(max-width:350px){.lamps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(forced-colors:active){.scale,.trend,.cells,em,.lamp{forced-color-adjust:none}.scale,.trend,.cells{background-color:var(--bg)}}
 @media print{:root{color-scheme:light;--bg:#fff;--stone:#fff;--raised:#eee;--rule:#bbb;--ink:#000;--soft:#444;--data:#1c4f8f;--pale:#b9cde8;--ember:#000}
-header{background:none}.sky,.keep,.tools,.count,.say .btn,.step{display:none!important}.scene{display:block;min-height:0}.say{padding:0 0 16px}.say p,.say .burns,.weak p{color:#000}.rampart,.weak{background:none;box-shadow:none}.rampart::before{display:none}.lamps a,.lamps span{color:#000}
+header{background:none}.night .mist,.sky,.keep,.tools,.say .btn,.step{display:none!important}em{background:#ddd}.scene{display:block;min-height:0}.say{padding:0 0 16px}.say p,.say .burns,.weak p{color:#000}.rampart,.weak{background:none;box-shadow:none}.rampart::before{display:none}.lamps a,.lamps span{color:#000}
 .lamp{print-color-adjust:exact;-webkit-print-color-adjust:exact}.scale *,.cells *,em,q{print-color-adjust:exact;-webkit-print-color-adjust:exact}article,.figure,.deep{break-inside:avoid}main section{padding:20px 0}}
 </style>
 </head>
@@ -211,7 +214,7 @@ header{background:none}.sky,.keep,.tools,.count,.say .btn,.step{display:none!imp
 <div class="tools js-only" role="group" aria-label="Choose what the board shows">
 <div class="chips" role="group" aria-label="Show agents by lamp">{{CHIPS}}</div>
 <label class="find">Find <input type="search" id="find" placeholder="agent or test" autocomplete="off"></label>
-<label class="sort">Order <select id="sort"><option value="">as listed</option><option value="rank">worst news first</option><option value="low">lowest likely rate first</option><option value="when">newest run first</option></select></label>
+<label class="sort">Order <select id="sort"><option value="">as listed</option><option value="rank">worst news first</option><option value="low">lowest likely rate first, samples last</option><option value="when">newest run first</option></select></label>
 <label><input type="checkbox" id="real"> Hide rehearsals</label>
 <button type="button" class="push" id="open">Open every row</button>
 <button type="button" id="take">Copy as text</button>
@@ -242,9 +245,9 @@ header{background:none}.sky,.keep,.tools,.count,.say .btn,.step{display:none!imp
 <section class="plain"><div class="in">
 <div><h2>What it can't see</h2><ul class="points">
 <li><b>The work itself.</b> It reads test results. If an agent goes wrong on live work in a way its test doesn't cover, every lamp stays green.</li>
-<li><b>A slow slip in a small test.</b> With 44 to 48 cases an agent can lose about 20 points before the next run is likely to notice.</li>
+<li><b>A slow slip in a small test.</b> With 44 to 48 cases an agent can lose more than 20 points before the next run is likely to notice.</li>
 <li><b>A test that nobody runs.</b> The lamp is as old as the newest run. That's why every score has its date.</li>
-<li><b>Real wavering.</b> In the test with broken copies, the stand-ins for the AI gave the same answers every time. A real model wavers more, so the check will likely do a little worse there.</li>
+<li><b>Real wavering.</b> In the test with broken copies, the stand-ins for the AI gave the same answers every time. A real model wavers more. A first test with one is done and the README has its results, but it covers a single agent.</li>
 <li><b>Scheduled checks.</b> The regular checks that run by the clock aren't on the board. Their log says that they ran. Nothing says if what they reported was right.</li>
 </ul></div>
 <div><h2>How a lamp is decided</h2><p>Put the old answers and the new answers in one pile, like cards, and shuffle. How often does a fair shuffle make the new pile look this bad? If that's rare, bad luck is a poor excuse and the lamp goes red.</p>
@@ -268,7 +271,7 @@ document.querySelectorAll('.what time, #drawn').forEach(time => {
 
 // the tools above the board: which agents, in which order
 const rows = [...document.querySelectorAll('article')], home = rows[0].parentNode, last = $('nobody');
-const chips = [...document.querySelectorAll('.chips button')], words = rows.map(row => row.textContent.toLowerCase());
+const chips = [...document.querySelectorAll('.chips button')], words = rows.map(row => [...row.querySelectorAll('.who, .what, .known, .dark .tracks')].map(part => part.textContent).join(' ').toLowerCase());
 let light = '';
 const order = {
   '': (a, b) => rows.indexOf(a) - rows.indexOf(b),
@@ -282,7 +285,8 @@ function draw() {
   const looked = $('find').value.trim().toLowerCase();
   let shown = 0;
   rows.forEach((row, n) => { row.hidden = !((!light || row.dataset.light === light) && words[n].includes(looked)); shown += !row.hidden; });
-  [...rows].sort((a, b) => order[$('sort').value](a, b) || rows.indexOf(a) - rows.indexOf(b)).forEach(row => home.insertBefore(row, last));
+  let spot = last;
+  [...rows].sort((a, b) => order[$('sort').value](a, b) || rows.indexOf(a) - rows.indexOf(b)).reverse().forEach(row => { if (row.nextElementSibling !== spot) home.insertBefore(row, spot); spot = row; });
   home.classList.toggle('real-only', $('real').checked);
   chips.forEach(chip => chip.setAttribute('aria-pressed', chip.dataset.light === light));
   last.hidden = shown > 0;
@@ -306,8 +310,9 @@ draw();
 document.querySelectorAll('.lamps a').forEach(link => link.addEventListener('click', () => { if (document.querySelector(link.hash).hidden) everyone(); }));
 
 const folds = [...document.querySelectorAll('article details')];
-function open(all) { folds.forEach(fold => { fold.open = all; }); $('open').textContent = all ? 'Close every row' : 'Open every row'; }
-$('open').addEventListener('click', () => open(!folds.every(fold => fold.open)));
+const every = () => folds.every(fold => fold.open), label = () => { $('open').textContent = every() ? 'Close every row' : 'Open every row'; };
+$('open').addEventListener('click', () => { const all = !every(); folds.forEach(fold => { fold.open = all; }); label(); });
+folds.forEach(fold => fold.addEventListener('toggle', label));
 let before = [];
 addEventListener('beforeprint', () => { root.classList.remove('moving'); before = folds.map(fold => fold.open); folds.forEach(fold => { fold.open = true; }); });
 addEventListener('afterprint', () => folds.forEach((fold, n) => { fold.open = before[n]; }));
@@ -345,14 +350,14 @@ show(0);
 
 // marks and bars run to their place when they come into view
 document.querySelectorAll('.cells').forEach(line => [...line.children].forEach((one, n) => one.style.setProperty('--i', n)));
-const eye = new IntersectionObserver(some => some.forEach(one => { if (one.isIntersecting) { one.target.classList.add('grow'); eye.unobserve(one.target); } }));
+const eye = new IntersectionObserver(some => some.forEach(one => { if (one.isIntersecting) { one.target.classList.add('grow'); eye.unobserve(one.target); setTimeout(() => one.target.classList.remove('grow'), 2500); } }));
 document.querySelectorAll('.track, .deep, .figure, .calm').forEach(one => eye.observe(one));
 
 // the fire, and all other motion. It is there only when nobody asked for less of it, it rests while it is out of view, and one button stops it
 const pot = $('fire'), scene = document.querySelector('header'), ink = pot.getContext('2d'), still = $('still');
 const calm = matchMedia('(prefers-reduced-motion: reduce)'), wide = 260, high = 220, middle = 130, bowl = 160;
 const colour = name => getComputedStyle(scene).getPropertyValue(name).trim(), big = scene.classList.contains('slipping') ? 1.18 : 1;
-let held = kept.get('motion') === 'off', seen = true, frame = 0, sparks = [], puffs = [], past = 0, lit = 0, dabs;
+let held = kept.get('motion') === 'off', seen = true, frame = 0, sparks = [], puffs = [], past = 0, lit = 0, lately = 0, dabs;
 function dab(shade) {
   const one = document.createElement('canvas'), pen = one.getContext('2d'), blend = pen.createRadialGradient(32, 32, 0, 32, 32, 32);
   one.width = one.height = 64;
@@ -369,7 +374,7 @@ function size() {
 function burn(time) {
   frame = requestAnimationFrame(burn);
   const passed = Math.min(50, time - past);
-  if (passed < 15) return;
+  if (passed < 30) return;
   past = time;
   const t = time / 1000, step = passed / 1000;
   lit = Math.min(1, lit + step / 1.1);                      // it catches in about a second
@@ -393,7 +398,7 @@ function burn(time) {
     ink.drawImage(dabs[1], s.x - 1.8, s.y - 1.8, 3.6, 3.6);
   }
   ink.globalAlpha = 1;
-  scene.style.setProperty('--fire', ((.4 + .6 * lit) * (.86 + Math.sin(t * 7.1) * .05 + Math.sin(t * 12.7 + 1) * .04 + Math.sin(t * 2.3) * .05)).toFixed(3));
+  if (time - lately > 95) { lately = time; pot.parentNode.style.setProperty('--fire', ((.4 + .6 * lit) * (.86 + Math.sin(t * 7.1) * .05 + Math.sin(t * 12.7 + 1) * .04 + Math.sin(t * 2.3) * .05)).toFixed(2)); }
 }
 function tend() {
   const go = !held && !calm.matches;

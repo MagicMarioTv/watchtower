@@ -9,6 +9,7 @@ from tower import board, compare, records, scene, status
 HERE = Path(__file__).resolve().parent
 RESULTS = records.ROOT / "trial" / "results"
 WAY = {"real": "Real AI", "code": "Code only", "rehearsal": "Rehearsal"}
+RANK = ["slipping", "watch", "steady", "better", "first", "few", "none"]                 # for "worst news first"
 LOW = 40                      # the left end of the scale, in percent
 RULES = ["watchtower", "a mark of its own", "same mark for all", "five points down"]
 NAMES = {"watchtower": "The watchtower", "a mark of its own": "The smartest pass mark", "same mark for all": "The same 90% mark for all", "five points down": "Five points down"}
@@ -33,19 +34,26 @@ def names(rows):
 
 # ------------------------------------------------------------------ the top
 def headline(rows):
-    bad = [r["name"] for r in rows if r["light"] == "slipping"]
-    again = [r["name"] for r in rows if r["light"] == "watch"]
+    bad = [r for r in rows if r["light"] == "slipping"]
+    again = [r for r in rows if r["light"] == "watch"]
     if bad:
-        return f"{' and '.join(bad)} {'is' if len(bad) == 1 else 'are'} slipping"
-    return f"{' and '.join(again)}: run the test again" if again else "No agent is slipping"
+        return f"{names(bad)} {'is' if len(bad) == 1 else 'are'} slipping"
+    return f"{names(again)}: run the test again" if again else "No agent is slipping"
 
 
 def under(rows):
     scored = [r for r in rows if not r["no_data"]]
     compared = [r for r in scored if r["light"] in ("steady", "better", "watch", "slipping")]
-    silent = len(rows) - len(scored)
-    return (f"{number(len(compared))} of the {len(scored)} agents with a score could be compared with an earlier run of their own. For the other {number(len(scored) - len(compared)).lower()} it's too early to say, "
-            f"because there's one full run or only a sample. {number(silent)} lamps are dark: no test results yet.")
+    early, silent = len(scored) - len(compared), len(rows) - len(scored)
+    out = [f"{number(len(compared))} of the {len(scored)} agents with a score could be compared with an earlier run of their own."]
+    if early:
+        out.append(f"For the other {number(early).lower() + ' ' if early > 1 else ''}it's too early to say, because there's one full run or only a sample.")
+    if silent:
+        out.append(f"{number(silent)} {'lamp is' if silent == 1 else 'lamps are'} dark: no test results yet.")
+    worse = [r for r in rows if r["light"] != "slipping" and r["real"] and any(t["light"] == "slipping" for t in r["rehearsed"])]
+    if worse:                                                  # a rehearsal never moves a lamp, but it shouldn't go unsaid either
+        out.append(f"In a rehearsal, {names(worse)} got worse. That's no real score, so the lamp doesn't change.")
+    return " ".join(out)
 
 
 def lamps(rows):
@@ -154,7 +162,7 @@ def agent_row(row):
     # what the tools above the board sort and search by. The lowest likely rate is judged like in board.weakest
     lows = [t["low"] for t in row["real"] if not t["small"]] or [t["low"] + 1 for t in row["real"]] or [9]
     seen = max((t["when"] for t in row["real"] + row["rehearsed"]), default="")
-    keys = f'id="{row["id"]}" tabindex="-1" data-light="{row["light"]}" data-rank="{board.ORDER.index(row["light"])}" data-low="{min(lows):.4f}" data-when="{seen}"'
+    keys = f'id="{row["id"]}" tabindex="-1" data-light="{row["light"]}" data-rank="{RANK.index(row["light"])}" data-low="{min(lows):.4f}" data-when="{seen}"'
     if row["no_data"]:
         return f'<article {keys} class="dark">{head}<div class="tracks"><p>{e(row["no_data"])}</p></div></article>'
     known = f'<p class="known">{e(row["known"])}</p>' if row["known"] else ""
@@ -164,8 +172,11 @@ def agent_row(row):
 
 def weakest(rows):
     row, t = board.weakest(rows)
+    if not t:
+        return f"<h2>Too early to say who is weakest</h2><p>No agent has a real score with at least {compare.FEW} cases yet.</p>"
     ai = [r for r in rows if not r["code_only"]]
     second, s = board.weakest(ai)
+    second = second or row                                     # no agent that thinks with AI has a full score
     others = [x for x in row["real"] if x is not t]
     also = f" In its other test it got {others[0]['right']} of {others[0]['total']}." if others else ""
     low = s["kinds"][0]
@@ -237,8 +248,9 @@ def today():
     return f"{now:%B} {now.day}, {now.year}"
 
 
-def write(path):
-    rows, copies = board.rows(), planted()
+def write(path, rows=None):
+    """The page for the runs on file, or for made-up rows when a test wants to see another day."""
+    rows, copies = board.rows() if rows is None else rows, planted()
     slips, hurt, trace, calm_copies = counts(copies)
     calm, falls, table = dice()
     got = sum(r["light"] == "slipping" for r in hurt)

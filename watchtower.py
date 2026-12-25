@@ -50,7 +50,7 @@ def explain(name):
     for t in row["real"] + row["rehearsed"]:
         print(f"\n  {t['about']}, {WAY[t['way']]}: {t['right']} of {t['total']} on {t['day']}\n  {t['why']}")
         for h in t["history"]:
-            print(f"    {h['day']:<8}{h['right']:>4} of {h['total']:<5}{status.LIGHTS[h['light']]:<15}{h['version']}")
+            print(f"    {h['day']:<8}{h['right']:>4} of {h['total']:<5}{status.LIGHTS[h['seen']]:<15}{h['version']}")
         weak = [k for k in t["kinds"] if k["right"] < k["total"]]
         print("    Not all right: " + ("; ".join(f"{k['name']} {k['right']} of {k['total']}" for k in weak) or "none"))
     print(f"\n  {row['known']}\n" if row["known"] else "")

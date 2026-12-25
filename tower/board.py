@@ -14,6 +14,8 @@ MEANS = {"slipping": "It got worse, and luck doesn't explain it.", "watch": "It 
          "better": "It got better, and luck doesn't explain it.", "steady": "Compared with its own earlier run, and there's no sign of a slip.",
          "first": "One full run so far, so there's nothing to compare it with yet.", "few": "Under 30 cases. That's a sample and not a score yet.", "none": "Nothing here says if its answers are right."}
 
+SAMPLE = "One sample so far and no full run, so there's nothing to compare it with yet."
+
 
 def day(when):
     t = datetime.fromisoformat(when)
@@ -57,7 +59,9 @@ def one_track(agent, key, steps):
             "not_asked": run.get("not_asked") or 0, "source": run["source"], "note": run.get("note", ""), "small": total < compare.FEW,
             "history": [{"day": day(s["run"]["when"]), "when": s["run"]["when"], "right": records.score(s["run"])[0], "total": records.score(s["run"])[1], "light": s["light"], "seen": lamp(steps[:n + 1], code_only), "version": s["run"]["version"]} for n, s in enumerate(steps)]}
     here["why"] = why(agent, now, len(steps))
-    here["notice"] = notice(key)
+    here["notice"] = None if here["small"] else notice(key)         # it was worked out for the whole test, not for a sample of it
+    if here["small"] and here["not_asked"] and len(steps) == 1:
+        here["why"] = SAMPLE
     return here
 
 

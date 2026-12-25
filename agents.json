@@ -5,7 +5,7 @@
    "reads": [["test_lab", "ai-test-lab"], ["triage_rows", "fallback-triage-agent"]],
    "tests": {"lab": "308 made-up failures", "own rows": "its own 30 labeled rows", "own rows, blind": "rows labeled before it saw them"},
    "kinds": {"edge": "right at a limit", "plain": "plain", "messy": "messy notes", "misleading": "misleading notes", "no record": "no record in the system", "planted": "a planted order", "relay": "pass it on", "desk_ticket": "a ticket for the desk", "in_house": "fix it in house", "needs_human": "a person decides"},
-   "known": "All 5 cases with a missing track in the one region that has no contact went wrong."},
+   "known": "All 5 cases with a missing track in the one region that has no contact went wrong. The rows labeled before it saw them come in four sets. Four of those 8 runs repeat a set it had already been tested on."},
   {"id": "requests", "name": "Media request agent", "does": "Reads a request for a video problem and sets its type and how urgent it is.",
    "reads": [["test_lab", "ai-test-lab"], ["requests_v2", "ai-test-lab"]],
    "tests": {"lab": "254 made-up requests"},

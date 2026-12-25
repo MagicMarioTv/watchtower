@@ -71,7 +71,7 @@ each agent's own result files     eight kinds of file, all different         cod
 | `tower/` | The board. `readers.py` reads each agent's files, `compare.py` does the shuffle, `status.py` gives the lamp, `simple.py` has the pass marks to compare with, `page.py` draws the page and `scene.py` the tower on it |
 | `data/runs/` | Every run ever read, one small file each |
 | `trial/` | The proof: the changed copies, the dice, the lock and the test with a real AI |
-| `tests/` | 34 checks on the watchtower itself: `uv run python -m unittest` |
+| `tests/` | 40 checks on the watchtower itself: `uv run python -m unittest` |
 | `agents.json` | The list of agents. [`HOW_TO_ADD.md`](HOW_TO_ADD.md) explains how to add one |
 
 ---
@@ -191,4 +191,4 @@ The first line asks three questions, to see that it works. The second asks 1,524
 - **Mario** gave the go for the test with a real AI, and Claude ran it on his PC the same day.
 - **Still Mario's:** whether the GitHub repo goes public, and whether this goes on his site.
 
-Built with Python and its standard library. There is no database and no other company's service.
+Built with Python and its standard library. There is no database and no other company's service, with one exception: the page gets its two typefaces from Google Fonts when it opens. Without them it uses the ones on your computer.

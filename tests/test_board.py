@@ -1,4 +1,5 @@
 """The records, the board and the page: nothing gets mixed up, dropped or guessed."""
+import copy
 import html
 import json
 import re
@@ -119,6 +120,74 @@ class Page(unittest.TestCase):
         for r in board.rows():
             for t in r["real"] + r["rehearsed"]:
                 self.assertIn(f"<b>{t['right']} of {t['total']}</b>", self.html)
+
+
+
+class AnotherDay(unittest.TestCase):
+    """The page on days that haven't come yet: an agent slips, a test should be run again, there are no scores at all."""
+
+    def draw(self, **lights):
+        rows = copy.deepcopy(board.rows())
+        for r in rows:
+            r["light"] = lights.get(r["id"].replace("-", "_"), r["light"])
+        return rows, self.page(rows)
+
+    def page(self, rows):
+        with tempfile.TemporaryDirectory() as folder:
+            return page.write(Path(folder) / "board.html", rows).read_text(encoding="utf-8")
+
+    def says(self, text, light, headline):
+        self.assertIn(f'<header class="{light}">', text)
+        self.assertIn(f"<h1>{headline}</h1>", text)
+
+    def test_headline_beacon_and_lanterns_tell_the_same_story(self):
+        for lights, light, headline in (
+                ({}, "calm", "No agent is slipping"),
+                ({"support": "watch"}, "watch", "Support agent: run the test again"),
+                ({"triage": "slipping", "support": "watch"}, "slipping", "Triage agent is slipping"),
+                ({"triage": "slipping", "support": "slipping", "sop": "slipping"}, "slipping", "Triage agent, Procedure assistant and Support agent are slipping")):
+            rows, text = self.draw(**lights)
+            self.says(text, light, headline)
+            wall = text[text.index('<nav class="lamps"'):text.index("</nav>")]
+            self.assertEqual(re.findall(r'href="#([\w-]+)"[^>]*><svg class="lamp (\w+) big"', wall), [(r["id"], r["light"]) for r in rows])
+            for r in rows:
+                self.assertRegex(text, f'<article id="{r["id"]}"[^>]* data-light="{r["light"]}"')
+
+    def test_a_slip_in_a_rehearsal_is_said_and_moves_no_lamp(self):
+        rows = copy.deepcopy(board.rows())
+        next(r for r in rows if r["id"] == "on-call")["rehearsed"][0]["light"] = "slipping"
+        text = self.page(rows)
+        self.says(text, "calm", "No agent is slipping")
+        self.assertIn("In a rehearsal, On-call agent got worse.", text)
+
+    def test_a_day_without_any_score_still_gives_a_page(self):
+        text = self.page(board.rows([]))
+        self.says(text, "calm", "No agent is slipping")
+        self.assertIn("Too early to say who is weakest", text)
+
+    def test_every_dot_is_where_its_score_is(self):
+        rows, text = self.draw()
+        dots = [float(x) for x in re.findall(r'<s style="left:([\d.]+)%"', text)]
+        true = [max(0, (t["right"] / t["total"] - 0.4) / 0.6 * 100) for r in rows for t in r["real"] + r["rehearsed"]]
+        self.assertEqual(len(dots), len(true))
+        for a, b in zip(dots, true):
+            self.assertAlmostEqual(a, b, delta=0.06)
+
+    def test_everything_the_script_looks_for_is_on_the_page(self):
+        text = self.draw()[1]
+        script = text[text.rindex("<script>"):]
+        asked = set(re.findall(r"\$\('([\w-]+)'\)", script))
+        self.assertGreaterEqual(len(asked), 12)
+        for name in asked:
+            self.assertEqual(text.count(f'id="{name}"'), 1, name)
+        ids = re.findall(r' id="([^"]+)"', text[:text.rindex("<script>")])
+        self.assertEqual(len(ids), len(set(ids)))
+
+    def test_a_sample_promises_nothing(self):
+        for r in board.rows():
+            for t in r["real"] + r["rehearsed"]:
+                if t["small"]:
+                    self.assertIsNone(t["notice"], r["id"])
 
 
 if __name__ == "__main__":
